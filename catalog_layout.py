@@ -36,12 +36,18 @@ def apply_catalog_layout(out):
   head += '<link rel="stylesheet" href="/catalog-layout.css?v=20261124">'
   nav=''.join(f'<a href="/{p}">{e(t)}</a>' for p,t in [(homes[i],L[1]),(abouts[i],L[2]),(file,L[3]),(guides[i],L[4]),(requests[i],L[5])])
   switch=''.join(f'<a href="/{p}" lang="{lang}"'+(' aria-current="page"' if j==i else '')+'>'+name+'</a>' for j,(p,lang,name) in enumerate(zip(paths,langs,['ES','EN','繁中','RU','简中'])))
-  intro='<p>'+e(COMPANY_PARAGRAPHS[i][0])+'</p><details class="intro-more"><summary>'+e(L[15])+' <span>＋</span></summary>'+''.join('<p>'+e(p)+'</p>' for p in COMPANY_PARAGRAPHS[i][1:])+'</details>'
+  if i == 0:
+   intro=re.search(r'<h1>[^<]*</h1><p>[^<]*</p>',s)[0]
+   company=COMPANY_PARAGRAPHS[i]
+  else:
+   intro=f'<h1>{e(L[6])}</h1><p>{e(COMPANY_PARAGRAPHS[i][0])}</p>'
+   company=COMPANY_PARAGRAPHS[i][1:]
+  intro+='<details class="intro-more"><summary>'+e(L[15])+' <span>＋</span></summary>'+''.join('<p>'+e(p)+'</p>' for p in company)+'</details>'
   html=f'''<!doctype html><html lang="{langs[i]}"><head>{head}</head><body>
  <header><div class="topline wrap"><a class="brand" href="/{homes[i]}"><span class="brand-symbol">◎</span> RolloBase</a><p>{e(L[24])} <a href="tel:+8618588600270">+86 185 8860 0270</a></p><div class="languages">{switch}</div></div><div class="nav-band"><nav class="wrap">{nav}</nav></div></header>
  <div class="wrap breadcrumb"><a href="/{homes[i]}">{e(L[1])}</a><span> / </span>{e(L[3])}<span> / </span>{e(L[6])}</div>
  <div class="wrap layout"><aside class="sidebar"><details class="category-menu" open><summary>{e(L[7])}<span>⌄</span></summary><a class="all active" href="/{file}">{e(L[8])} <span>10</span></a><details open><summary>{e(L[6])}</summary><div class="category-links">{sidebar}</div></details><a href="/{wood[i]}#compare">{e(L[13])} →</a><a href="/{printing[i]}#ribbons-equipment">{e(L[12])} →</a></details><div class="sidebar-contact"><span class="tiny">ROLLOBASE</span><h3>{e(L[19])}</h3><p>{e(L[20])}</p><a class="button" href="/{requests[i]}?mode=sample">{e(L[21])} →</a></div></aside>
- <main><section class="intro"><div class="eyebrow">ROLLOBASE / LABEL MATERIALS</div><h1>{e(L[6])}</h1>{intro}</section><section class="products" data-product-finder><div class="section-heading"><div><h2>{e(L[17])}</h2><p>{e(L[18])}</p></div><span class="product-count">10</span></div>{original_form}<div class="finder-cards">{''.join(cards)}</div>{empty}</section><div class="catalog-guidance">{tail}</div><section class="closing"><h2>{e(L[19])}</h2><p>{e(L[20])}</p><a class="button" href="/{requests[i]}?mode=sample">{e(L[21])} →</a></section></main></div>
+ <main><section class="intro"><div class="eyebrow">ROLLOBASE / LABEL MATERIALS</div>{intro}</section><section class="products" data-product-finder><div class="section-heading"><div><h2>{e(L[17])}</h2><p>{e(L[18])}</p></div><span class="product-count">10</span></div>{original_form}<div class="finder-cards">{''.join(cards)}</div>{empty}</section><div class="catalog-guidance">{tail}</div><section class="closing"><h2>{e(L[19])}</h2><p>{e(L[20])}</p><a class="button" href="/{requests[i]}?mode=sample">{e(L[21])} →</a></section></main></div>
  <footer><div class="wrap footer-grid"><div class="footer-brand"><b>RolloBase</b><p>{e(COMPANY_PARAGRAPHS[i][0])}</p></div><div><h3>{e(L[3])}</h3><a href="/{file}">{e(L[8])}</a><a href="/{wood[i]}#compare">{e(L[13])}</a><a href="/{guides[i]}">{e(L[4])}</a></div><div><h3>{e(L[24])}</h3><a href="tel:+8618588600270">+86 185 8860 0270</a><a href="/{requests[i]}">{e(L[21])} →</a></div></div></footer><script>if(matchMedia('(max-width:760px)').matches)document.querySelector('.category-menu').open=false;</script></body></html>'''
   html=re.sub(r'href="/([^"?#]+)\.html"',lambda m:'href="'+('/' if m[1]=='index' else '/'+m[1])+'"' if (m[1]+'.html') in paths+homes else m[0],html)
   (out/file).write_text(html)

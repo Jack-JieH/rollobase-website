@@ -26,6 +26,7 @@ KEYWORD_REVIEW_DATE = '2026-11-20'
 BUYER_REVIEW_DATE = '2026-11-22'
 COATED_FAQ_DATE = '2026-11-23'
 CATALOG_REVIEW_DATE = '2026-11-23'
+LATAM_SEARCH_REVIEW_DATE = '2026-11-28'
 HOME_KEYWORD_LEADS = [
     'Material autoadhesivo sin imprimir en bobinas jumbo para fabricar etiquetas. Compare papel y película por aplicación, confirme frontal, adhesivo sensible a la presión y liner, y prepare una solicitud de muestra con las medidas de su equipo.',
     'Unprinted pressure-sensitive labelstock in jumbo rolls for label converters. Compare paper and film by application, confirm the facestock, adhesive and release liner, then prepare a sample request with your machine dimensions.',
@@ -36,10 +37,10 @@ HOME_KEYWORD_LEADS = [
 
 SPANISH_SEARCH = {
     'catalog': {
-        'title': 'Catálogo de material autoadhesivo en bobina madre',
-        'description': 'Compare papel y película autoadhesiva en bobinas jumbo sin imprimir para fabricar etiquetas. Elija material, adhesivo y liner antes de solicitar una muestra.',
-        'heading': 'Catálogo de material autoadhesivo en bobina madre',
-        'lead': 'Compare papeles y películas en bobinas jumbo sin imprimir para fabricar etiquetas. Elija el material según la aplicación y confirme el frontal, el adhesivo y el soporte de liberación (liner) antes de pedir una muestra.',
+        'title': 'Bobinas madre autoadhesivas para etiquetas',
+        'description': 'Compare papel térmico directo, papel semibrillante, opciones A–D y películas en bobinas sin imprimir. Elija el material y solicite una muestra.',
+        'heading': 'Bobinas madre de material autoadhesivo para etiquetas',
+        'lead': 'Compare papel y película en bobinas madre sin imprimir para fabricar etiquetas. En México, también puede pedir este material como rollo autoadherible e indicar el ancho y el metraje que necesita.',
     },
     'bopp': {
         'title': 'BOPP autoadhesivo blanco y transparente en bobina jumbo',
@@ -48,22 +49,22 @@ SPANISH_SEARCH = {
         'lead': 'Película de polipropileno biorientado (BOPP) sin imprimir para fabricar etiquetas de envases. Compare el BOPP blanco y el transparente sobre el envase real y confirme el espesor, el adhesivo y el liner por referencia.',
     },
     'coated': {
-        'title': 'Papel semibrillante autoadhesivo en bobina jumbo',
-        'description': 'Papel semibrillo (semigloss) autoadhesivo en bobina jumbo para etiquetas a color. Confirme gramaje, adhesivo, soporte y prueba de impresión.',
-        'heading': 'Papel semibrillante autoadhesivo en bobina jumbo',
-        'lead': 'Papel estucado semibrillo (semigloss) sin imprimir para etiquetas a color en cajas y frascos. Si el proveedor usa el término couché, confirme el acabado y la ficha técnica de la referencia antes de comparar muestras.',
+        'title': 'Papel autoadhesivo semibrillante en bobina',
+        'description': 'Papel estucado semibrillante sin imprimir para etiquetas a color en cajas y frascos. Verifique gramaje, adhesivo y acabado con una muestra.',
+        'heading': 'Papel autoadhesivo semibrillante en bobina',
+        'lead': 'Este papel estucado permite imprimir etiquetas a color para cajas y frascos. En México puede encontrarlo como papel autoadherible semibrillante o papel couché semibrillante. Confirme el acabado y el gramaje antes de pedir una muestra.',
     },
     'woodfree': {
-        'title': 'Papel autoadhesivo sin estucar en bobina madre: A–D',
-        'description': 'Compare las opciones A–D de papel autoadhesivo sin estucar en bobina madre: frontal, adhesivo hot melt y glassine. Elija una opción para pedir una muestra.',
+        'title': 'Papel autoadhesivo sin estucar en bobina madre A–D',
+        'description': 'Compare las opciones A–D de papel autoadhesivo sin estucar con respaldo de papel glassine. Revise el gramaje de cada capa y solicite una muestra.',
         'heading': 'Papel autoadhesivo sin estucar en bobina madre',
-        'lead': 'Compare las opciones A–D para fabricar etiquetas de papel sin estucar. Revise el gramaje del frontal, el adhesivo hot melt y el soporte glassine, y elija una combinación para preparar su solicitud de muestra.',
+        'lead': 'Compare cuatro combinaciones de papel autoadhesivo sin estucar con respaldo de papel glassine. Revise el gramaje del frontal, del adhesivo hot melt y del respaldo. Elija la opción A, B, C o D para preparar su solicitud de muestra.',
     },
     'thermal': {
-        'title': 'Papel térmico directo autoadhesivo en bobina jumbo',
-        'description': 'Compare papel térmico directo autoadhesivo Eco y Top en bobina jumbo para fabricar etiquetas. Verifique el adhesivo y la lectura de códigos con una muestra.',
-        'heading': 'Papel térmico directo autoadhesivo en bobina jumbo',
-        'lead': 'Bobinas sin imprimir para fabricar etiquetas térmicas de logística o de balanza. Compare los grados Eco y Top y compruebe la lectura del código con su equipo y en las condiciones de uso previstas.',
+        'title': 'Papel térmico directo para etiquetas en bobina',
+        'description': 'Papel térmico directo autoadhesivo en bobina para códigos de barras y etiquetas de envío. Compare Eco y Top y pruebe la lectura de una muestra.',
+        'heading': 'Papel térmico directo para etiquetas',
+        'lead': 'Bobinas sin imprimir para fabricar etiquetas de envío y de balanza. La impresión térmica directa no requiere cinta (ribbon). Compare los grados Eco y Top según el roce, la humedad y el tiempo de uso.',
     },
 }
 
@@ -175,7 +176,18 @@ def apply_spanish_search(dist, groups):
             }[key]
             html = replace_once(r'(<section class="questions"><h2>Prueba recomendada para esta aplicación</h2><div>)<p>[^<]*</p>',
                                 lambda m: m[1]+trial, html)
+        elif key == 'thermal':
+            html = replace_once(
+                r'<h2>Prueba recomendada para esta aplicación</h2>',
+                '<h2>Papel térmico directo autoadhesivo para códigos de barras</h2>',
+                html,
+            )
         elif key == 'woodfree':
+            html = replace_once(
+                r'<th scope="row">Soporte glassine</th>',
+                '<th scope="row">Respaldo de papel glassine</th>',
+                html,
+            )
             test_note = (
                 '<p>Compare A con B o C con D si desea estudiar el cambio de 14 a 20 g/m². Confirme que la formulación '
                 'del adhesivo sea la misma dentro de cada par. Use el mismo envase, presión, temperatura y tiempo de reposo. '
@@ -328,6 +340,10 @@ def finalize_languages(dist, groups, origin, dates, catalog_copy):
     specification_groups = ('catalog', 'coated', 'thermal', 'bopp', 'pe', 'pet', 'woodfree', 'guide', 'quality', 'request')
     reviewed.update(path for group in specification_groups for path in groups[group])
     mark_reviewed(dist, dates, reviewed, '2026-11-24')
+    mark_reviewed(
+        dist, dates, [groups[key][0] for key in ('catalog', 'thermal', 'coated', 'woodfree')],
+        LATAM_SEARCH_REVIEW_DATE,
+    )
     dates[GUIDE_FILE] = GUIDE_DATE
     entries = ''.join(
         '<url><loc>' + url(path) + '</loc><lastmod>' + dates.get(path, UPDATED) + '</lastmod></url>'

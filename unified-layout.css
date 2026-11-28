@@ -67,11 +67,18 @@ html{background:#fff;color:#163338;font:15px/1.7 Arial,'Noto Sans TC',sans-serif
     width: max-content;
     min-width: 168px;
     max-width: calc(100vw - 32px);
+    max-height: min(70vh, 32rem);
+    overflow-y: auto;
     padding: 4px;
     border: 1px solid #dce4df;
     border-radius: 8px;
     background: #fff;
     box-shadow: 0 8px 25px #16333824;
+}
+
+html[dir="rtl"] .language-options {
+    right: auto;
+    left: 0;
 }
 
 .unified-site .language-picker .language-options a {

@@ -6,6 +6,12 @@ Chinese, Russian and Japanese. Homepages are `/`, `/en`, `/zh`, `/zh-cn`,
 prefilled WhatsApp message and a downloadable copy. The Spanish mobile sample
 form keeps technical fields in an optional disclosure.
 
+The material catalog, direct thermal paper, semi-gloss paper, uncoated A–D
+comparison and sample request also have Portuguese (Portugal), Korean, Urdu
+(Pakistan), Italian and German versions. Other materials are linked from the
+new catalogs. Locale-specific page copy is in `priority-seo.tsv` and
+`priority-ui.tsv`. Their nested HTML files are served directly by Render.
+
 The refrigerated-bottle guide is available at
 `/guia-bopp-botellas-refrigeradas` and `/cold-bopp-ja`. Each links to a
 localized blank trial CSV, BOPP product and preselected sample request.

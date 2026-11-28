@@ -50,5 +50,7 @@ from professional_update import apply_professional_update
 apply_professional_update(dist)
 from japanese import add_japanese
 add_japanese(dist, os.environ['SITE_ORIGIN'])
+from priority_locales import add_priority_locales
+priority_count = add_priority_locales(dist, os.environ['SITE_ORIGIN'])
 from publish_paths import publish_pages
-print('Built', publish_pages(dist, os.environ['SITE_ORIGIN']), 'pages for', os.environ['SITE_ORIGIN'])
+print('Built', publish_pages(dist, os.environ['SITE_ORIGIN']) + priority_count, 'pages for', os.environ['SITE_ORIGIN'])
