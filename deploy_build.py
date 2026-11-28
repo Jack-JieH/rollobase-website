@@ -53,4 +53,7 @@ add_japanese(dist, os.environ['SITE_ORIGIN'])
 from priority_locales import add_priority_locales
 priority_count = add_priority_locales(dist, os.environ['SITE_ORIGIN'])
 from publish_paths import publish_pages
-print('Built', publish_pages(dist, os.environ['SITE_ORIGIN']) + priority_count, 'pages for', os.environ['SITE_ORIGIN'])
+page_count = publish_pages(dist, os.environ['SITE_ORIGIN']) + priority_count
+from portuguese import add_portuguese
+page_count += add_portuguese(dist, os.environ['SITE_ORIGIN'])
+print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])
