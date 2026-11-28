@@ -58,4 +58,6 @@ from portuguese import add_portuguese
 page_count += add_portuguese(dist, os.environ['SITE_ORIGIN'])
 from search_discovery import apply_search_discovery
 apply_search_discovery(dist, os.environ['SITE_ORIGIN'])
+from news_library import apply_news_library
+page_count += apply_news_library(dist, os.environ['SITE_ORIGIN'])
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])

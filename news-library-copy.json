@@ -1,0 +1,600 @@
+{
+  "glassine-vs-pet-liners": {
+    "es-419": [
+      "Cómo elegir entre un liner glassine y uno de PET",
+      "Compara los liners de papel glassine y película PET con pruebas de detección, troquelado, retiro del sobrante y dispensado en tu línea.",
+      "Comprueba la detección de la etiqueta",
+      "El glassine es un papel denso, por lo general translúcido, y el PET es una película de poliéster de espesor uniforme. Ambos sirven como respaldo para etiquetas de papel o película. Revisa el espesor y los datos de fuerza de desprendimiento disponibles en la ficha técnica del grado. En tu equipo, verifica que el sensor distinga la etiqueta terminada del liner expuesto entre etiquetas. Para etiquetas transparentes sobre PET transparente, puede hacer falta un sensor ultrasónico u otro apto para bajo contraste óptico.",
+      "Revisa el troquelado y el retiro del sobrante",
+      "Al cambiar de liner, ajusta el troquel a la nueva construcción. La cuchilla debe cortar el material frontal y el adhesivo y dejar intacto el liner. Revisa las marcas del troquel con FINAT FTM 23a para papel o FTM 23b para película transparente. Al retirar la matriz de desperdicio, observa si se rompe o arrastra etiquetas.",
+      "Prueba el dispensado a velocidad de producción",
+      "Solicita datos de fuerza de desprendimiento según FINAT FTM 3 para baja velocidad o FTM 4 para alta velocidad. Prueba el material con la forma y la separación reales de las etiquetas a velocidad de producción. En la placa de despegue, comprueba si alguna etiqueta sigue adherida al liner, si hay interrupciones de alimentación o si varía la posición de aplicación. Hazlo antes de aprobar las bobinas madre."
+    ],
+    "en": [
+      "How to choose between glassine and PET release liners",
+      "Compare glassine paper and PET film liners by checking label detection, die-cutting, matrix stripping and dispensing on your production line.",
+      "Check label detection",
+      "Glassine is a dense, typically translucent paper. PET is a polyester film with consistent thickness. Either liner can carry paper or film labels. Check the grade’s technical data sheet for liner thickness and available release-force data. Make sure the installed sensor distinguishes the finished label from the exposed liner in the gap. Clear labels on clear PET may require an ultrasonic sensor or another model rated for low optical contrast.",
+      "Inspect the die cut and matrix stripping",
+      "When changing liners, set the die for the new construction. The blade should cut through the facestock and adhesive while leaving the liner intact. Check for die-strike using FINAT FTM 23a for paper liners or FTM 23b for clear film liners. During matrix stripping, watch for the waste web breaking or pulling labels off the liner.",
+      "Test dispensing at production speed",
+      "Request release-force results measured using FINAT FTM 3 at low speed or FTM 4 at high speed. Run the material with the actual label shape and gap at production speed. At the peel plate, check for labels that follow the liner, feed interruptions and inconsistent placement before approving the master rolls."
+    ],
+    "zh-Hant": [
+      "格拉辛紙與 PET 離型底材怎麼選？",
+      "比較格拉辛離型底紙與 PET 離型膜，在實際產線上確認標籤感測、模切、排廢與出標表現。",
+      "確認感測器能辨識標籤",
+      "格拉辛是高密度紙，通常呈半透明。PET 離型膜是厚度均勻的聚酯薄膜。兩種離型底材都可搭配紙質或薄膜面材。先查看所選品級的技術資料表，確認底材厚度及可取得的離型力數據，再用產線上的感測器測試能否分辨成品標籤與標籤間隙露出的底材。透明標籤搭配透明 PET 時，可能需要超音波感測器，或其他支援低光學對比的機型。",
+      "檢查模切和排廢",
+      "更換離型底材時，依新的複合結構調整模切刀具。刀刃應切透面材和膠層，同時維持底材完整。紙質離型底紙可用 FINAT FTM 23a 檢查刀痕，透明離型膜則用 FTM 23b。排廢時，觀察廢邊是否斷裂，或連帶拉起標籤。",
+      "以量產速度測試出標",
+      "可索取 FINAT FTM 3 的低速離型力或 FTM 4 的高速離型力數據。以實際標籤形狀和間距，在量產速度下試跑。確認剝離板處是否有標籤跟著底材走、走料中斷或貼標位置不穩，再核准使用母卷。"
+    ],
+    "zh-Hans": [
+      "格拉辛离型纸和 PET 离型膜怎么选？",
+      "比较格拉辛离型纸和 PET 离型膜，在实际产线上检查标签检测、模切、排废和出标效果。",
+      "确认传感器能识别标签",
+      "格拉辛是高密度纸，通常呈半透明。PET 离型膜是厚度均匀的聚酯薄膜。两种离型底材都可搭配纸质或薄膜面材。先查看所选牌号的技术数据表，确认底材厚度及可获得的离型力数据，再用产线上的传感器测试能否区分成品标签与标签间隙中露出的底材。透明标签搭配透明 PET 时，可能需要超声波传感器或其他支持低光学对比度的型号。",
+      "检查模切和排废",
+      "更换离型底材时，根据新的复合结构调整模切刀具。刀刃应切透面材和胶层，同时保持底材完整。纸质离型底材可用 FINAT FTM 23a 检查刀痕，透明离型膜则用 FTM 23b。排废时，观察废边是否断裂或带起标签。",
+      "以生产速度测试出标",
+      "可索取 FINAT FTM 3 的低速离型力或 FTM 4 的高速离型力数据。用实际标签形状和间距，以生产速度试机。在剥离板处检查标签是否仍随底材运行、送料是否中断、贴标位置是否稳定，再确认母卷能否投入生产。"
+    ],
+    "ru": [
+      "Как выбрать глассиновую или ПЭТ-подложку для этикеток",
+      "Сравните бумажную подложку из глассина и плёночную из ПЭТ по работе датчика, высечке, снятию облоя и выдаче этикеток на линии.",
+      "Проверьте, как датчик распознаёт этикетку",
+      "Глассин — плотная, обычно полупрозрачная бумага. Подложка из ПЭТ — полиэфирная плёнка с равномерной толщиной. Оба материала подходят в качестве подложки для бумажных и плёночных этикеток. По техническому паспорту выбранной марки уточните толщину подложки и наличие данных об усилии отделения. Проверьте, различает ли установленный датчик готовую этикетку и открытую подложку между этикетками. Для прозрачных этикеток на прозрачном ПЭТ может потребоваться ультразвуковой датчик или другая модель, рассчитанная на низкий оптический контраст.",
+      "Проверьте высечку и снятие облоя",
+      "При смене подложки настройте высечной инструмент под новую структуру материала. Нож должен прорезать лицевой материал и клеевой слой, сохраняя подложку целой. Для оценки следов высечки пользуйтесь методом FINAT FTM 23a для бумажной подложки или FTM 23b для прозрачной плёночной. При снятии облоя следите, чтобы он не рвался и не увлекал за собой этикетки.",
+      "Испытайте выдачу на рабочей скорости",
+      "Запросите данные об усилии отделения по FINAT FTM 3 для низкой скорости или FTM 4 для высокой. Испытайте материал на рабочей скорости с фактической формой этикеток и зазором между ними. Прежде чем одобрить мастер-рулоны к закупке, проверьте на отделительной пластине, остаются ли этикетки на подложке, прерывается ли подача и стабильно ли положение этикеток при нанесении."
+    ],
+    "ja": [
+      "グラシン剥離紙とPET剥離フィルムの選び方",
+      "グラシン剥離紙とPET剥離フィルムを、実際の生産ラインでラベル検知、型抜き、カス取り、繰り出しまで比較します。",
+      "センサーがラベルを検知できるか確認する",
+      "グラシン紙は密度が高く、通常は半透明です。PETは厚みが均一なポリエステルフィルムです。どちらの剥離基材にも、紙またはフィルムの表面基材を組み合わせられます。候補品の技術データシートで剥離基材の厚さと剥離力のデータを確認します。実機のセンサーが、仕上がったラベルとラベル間の露出した剥離基材を識別できるか試してください。透明PETに透明ラベルを載せる場合は、超音波式など、光学コントラストの低い組み合わせに対応したセンサーが必要になることがあります。",
+      "型抜きとカス取りの状態を調べる",
+      "剥離基材を変更したら、積層構成に合わせて抜き型を調整します。表面基材と粘着剤層を切り、剥離基材は傷つけずに残します。剥離基材に入った刃跡は、紙ならFINAT FTM 23a、透明フィルムならFTM 23bで確認できます。カス取り時は、カスが切れたり、ラベルが一緒に剥がれたりしないか確認してください。",
+      "生産速度でラベルの繰り出しを試す",
+      "低速での剥離力はFINAT FTM 3、高速ではFTM 4のデータを取り寄せます。実際のラベル形状と間隔を再現し、生産速度で試運転してください。剥離板でラベルが台紙側に残らないか、搬送が途切れないか、貼り付け位置にばらつきがないかを確認してから、原反を採用します。"
+    ],
+    "pt-PT": [
+      "Como escolher um suporte antiaderente em glassine ou PET",
+      "Compare glassine e PET na linha de produção. Verifique a deteção da etiqueta, o corte e vinco, a remoção das aparas e a separação da etiqueta do suporte.",
+      "Verifique a deteção das etiquetas",
+      "O glassine é um papel denso, geralmente translúcido. O PET é uma película de poliéster com espessura uniforme. Ambos podem servir de suporte antiaderente para etiquetas de papel ou película. Consulte a ficha técnica da referência para confirmar a espessura do suporte e os dados disponíveis sobre a força de descolagem. Verifique se o sensor instalado distingue a etiqueta acabada do suporte exposto no intervalo entre etiquetas. Uma etiqueta transparente sobre PET transparente pode exigir um sensor ultrassónico ou outro modelo adequado a um baixo contraste ótico.",
+      "Inspecione o corte e vinco e a remoção das aparas",
+      "Ao mudar de suporte antiaderente, regule o cortante para a nova estrutura. A lâmina deve atravessar o material frontal e a camada de adesivo e deixar o suporte intacto. Para detetar marcas do cortante, use o método FINAT FTM 23a em papel ou FTM 23b em película transparente. Ao retirar a matriz de desperdício, verifique se esta se rompe ou se arrasta etiquetas.",
+      "Faça um ensaio à velocidade de produção",
+      "Peça dados sobre a força de descolagem segundo o método FINAT FTM 3 para baixa velocidade ou FTM 4 para alta velocidade. Ensaie o material com a forma e o espaçamento reais das etiquetas à velocidade de produção. Na placa de descolagem, verifique se as etiquetas acompanham o suporte, se há interrupções na alimentação ou se a posição de aplicação varia. Faça esta verificação antes de aprovar as bobines-mãe."
+    ],
+    "ko": [
+      "글라신 이형지와 PET 이형필름을 고르는 법",
+      "실제 생산 라인에서 라벨 감지와 다이 커팅, 매트릭스 제거, 라벨 공급을 시험해 글라신 이형지와 PET 이형필름을 비교하세요.",
+      "센서가 라벨을 감지하는지 확인",
+      "글라신은 밀도가 높고 대체로 반투명한 종이입니다. PET는 두께가 균일한 폴리에스터 필름입니다. 두 이형재 모두 종이 또는 필름 표면재와 조합할 수 있습니다. 해당 등급의 기술자료에서 이형재 두께와 제공되는 박리력 데이터를 확인하세요. 설치된 센서가 완성 라벨과 라벨 사이의 노출된 이형재를 구별하는지 시험하세요. 투명 PET에 투명 라벨을 사용하는 경우 초음파 센서나 광학 대비가 낮은 재질을 감지할 수 있는 모델이 필요할 수 있습니다.",
+      "다이 커팅과 매트릭스 제거 점검",
+      "이형재를 바꿀 때는 새 적층 구성에 맞게 커팅 다이를 조정하세요. 칼날은 표면재와 점착층을 완전히 절단하면서 이형재는 온전히 남겨야 합니다. 칼자국은 종이 이형재의 경우 FINAT FTM 23a, 투명 필름의 경우 FTM 23b로 검사하세요. 매트릭스를 제거할 때 폐기물 띠가 끊어지거나 라벨이 함께 들리지 않는지 관찰하세요.",
+      "생산 속도에서 라벨 공급 시험",
+      "저속 박리력은 FINAT FTM 3, 고속 박리력은 FTM 4에 따른 데이터를 요청하세요. 실제 라벨 모양과 간격을 적용하고 생산 속도로 시험 가동하세요. 박리판에서 라벨이 이형재를 따라가거나 공급이 끊기거나 부착 위치가 흔들리는지 확인한 뒤 원단 마스터 롤을 승인하세요."
+    ],
+    "ur-PK": [
+      "گلاسین اور PET ریلیز لائنر کا انتخاب کیسے کریں؟",
+      "اپنی پروڈکشن لائن پر لیبل کی شناخت، ڈائی کٹنگ، فالتو جالی ہٹانے اور لیبل جاری کرنے کی آزمائش سے دونوں ریلیز لائنرز کا موازنہ کریں۔",
+      "سینسر سے لیبل کی شناخت جانچیں",
+      "گلاسین زیادہ کثافت والا کاغذ ہے جو عموماً نیم شفاف ہوتا ہے۔ PET یکساں موٹائی والی پولیسٹر فلم ہے۔ دونوں قسم کے ریلیز لائنر کاغذی یا فلمی لیبل کے ساتھ استعمال ہو سکتے ہیں۔ منتخب گریڈ کی تکنیکی ڈیٹا شیٹ میں لائنر کی موٹائی اور لیبل الگ کرنے کے لیے درکار قوت کے دستیاب اعداد و شمار دیکھیں۔ جانچیں کہ مشین کا سینسر تیار لیبل اور دو لیبلوں کے درمیان کھلے لائنر میں فرق کر پاتا ہے۔ شفاف PET پر شفاف لیبل کے لیے الٹراسونک سینسر یا کم بصری فرق پر کام کرنے والا دوسرا ماڈل درکار ہو سکتا ہے۔",
+      "ڈائی کٹ اور فالتو جالی ہٹانے کی جانچ کریں",
+      "لائنر بدلتے وقت ڈائی کو مواد کی نئی تہوں کے مطابق ایڈجسٹ کریں۔ بلیڈ لیبل کی اوپری تہہ اور چپکنے والی تہہ کو پوری طرح کاٹے اور لائنر کو سالم چھوڑے۔ کاغذی لائنر پر ڈائی کے نشان FINAT FTM 23a اور شفاف فلمی لائنر پر FTM 23b سے جانچیں۔ فالتو جالی ہٹاتے وقت دیکھیں کہ وہ کہیں ٹوٹ تو نہیں رہی یا لیبل کو بھی ساتھ تو نہیں کھینچ رہی۔",
+      "پروڈکشن کی رفتار پر لیبل جاری کرنے کی آزمائش کریں",
+      "کم رفتار پر الگ کرنے کی قوت کے لیے FINAT FTM 3 اور زیادہ رفتار کے لیے FTM 4 کا ڈیٹا طلب کریں۔ پروڈکشن کی رفتار پر لیبل کی اصل شکل اور درمیانی فاصلے کے ساتھ مواد آزمائیں۔ ماسٹر رول منظور کرنے سے پہلے لیبل الگ کرنے والی پیل پلیٹ پر دیکھیں کہ لیبل لائنر کے ساتھ آگے تو نہیں چلا جاتا، فیڈ رکتی تو نہیں یا لیبل لگنے کی جگہ بدلتی تو نہیں۔"
+    ],
+    "it": [
+      "Come scegliere tra liner in glassine e in PET",
+      "Confronta i supporti antiadesivi in carta glassine e film PET in linea, dal rilevamento delle etichette alla fustellatura, allo sfridamento e alla dispensazione.",
+      "Verifica il rilevamento delle etichette",
+      "La glassine è una carta densa, in genere traslucida. Il PET è un film di poliestere con uno spessore uniforme. Entrambi possono fare da supporto per etichette in carta o film. Consulta la scheda tecnica del materiale per verificare lo spessore del liner e i dati disponibili sulla forza di distacco. Controlla che il sensore installato distingua l’etichetta finita dal liner scoperto nello spazio tra due etichette. Per etichette trasparenti su PET trasparente può servire un sensore a ultrasuoni o un altro modello adatto a un basso contrasto ottico.",
+      "Controlla la fustellatura e lo sfridamento",
+      "Quando cambi liner, regola la fustella per la nuova struttura. La lama deve tagliare il frontale e l’adesivo lasciando intatto il liner. Per rilevare i segni di fustellatura usa il metodo FINAT FTM 23a sui supporti in carta o FTM 23b sui film trasparenti. Durante lo sfridamento, verifica che lo sfrido non si strappi e che non trascini via le etichette.",
+      "Prova la dispensazione alla velocità di produzione",
+      "Richiedi i dati sulla forza di distacco secondo FINAT FTM 3 a bassa velocità o FTM 4 ad alta velocità. Prova il materiale alla velocità di produzione con la forma e la distanza effettive tra le etichette. Prima di approvare le bobine madri, controlla sulla piastra di distacco se le etichette seguono il liner, se l’alimentazione si interrompe o se il posizionamento varia."
+    ],
+    "de": [
+      "Pergamin (Glassine) oder PET-Folie als Etikettenträger",
+      "Vergleichen Sie Glassinepapier und PET-Folie in Ihrer Produktionslinie anhand von Etikettenerkennung, Stanzung, Gitterabzug und Spendeverhalten.",
+      "Etikettenerkennung prüfen",
+      "Pergamin (Glassine) ist ein dichtes, meist durchscheinendes Papier. PET ist eine Polyesterfolie mit gleichmäßiger Dicke. Beide Trägermaterialien lassen sich mit Obermaterialien aus Papier oder Folie kombinieren. Prüfen Sie im technischen Datenblatt der jeweiligen Sorte die Dicke des Trägers und verfügbare Angaben zur Trennkraft. Testen Sie, ob der eingebaute Sensor das fertige Etikett vom freiliegenden Träger in der Lücke unterscheidet. Bei transparenten Etiketten auf transparentem PET kann ein Ultraschallsensor oder ein anderer für geringen optischen Kontrast geeigneter Sensor erforderlich sein.",
+      "Stanzung und Gitterabzug kontrollieren",
+      "Stimmen Sie das Stanzwerkzeug beim Trägerwechsel auf den neuen Materialaufbau ab. Die Schneide soll Obermaterial und Klebstoff durchtrennen und den Träger unversehrt lassen. Prüfen Sie Stanzspuren nach FINAT FTM 23a bei Papierträgern oder nach FTM 23b bei transparenten Folienträgern. Beobachten Sie beim Abziehen, ob das Stanzgitter reißt oder Etiketten mit abzieht.",
+      "Spenden bei Produktionsgeschwindigkeit testen",
+      "Fordern Sie Trennkraftdaten nach FINAT FTM 3 für niedrige oder nach FTM 4 für hohe Geschwindigkeit an. Testen Sie das Material mit der tatsächlichen Etikettenform und dem vorgesehenen Etikettenabstand bei Produktionsgeschwindigkeit. Prüfen Sie vor der Freigabe der Mutterrollen an der Spendekante, ob Etiketten auf dem Träger bleiben, der Materialvorschub aussetzt oder die Position beim Aufbringen schwankt."
+    ]
+  },
+  "cold-chain-adhesive-trial": {
+    "es-419": [
+      "Cómo probar adhesivos para etiquetas de cadena de frío",
+      "Consulta las temperaturas de la ficha técnica y prueba el adhesivo en el envase real antes de comprar rollos jumbo para refrigeración o congelación.",
+      "Revisa las dos temperaturas",
+      "Pide la ficha técnica (TDS) de la combinación exacta de adhesivo y material frontal. La temperatura mínima de aplicación es la más baja que el proveedor recomienda al momento de etiquetar. El rango de temperatura de servicio corresponde al almacenamiento posterior al etiquetado. Ambos valores dependen del material elegido y de las condiciones indicadas en la ficha.",
+      "Compara dos momentos de aplicación",
+      "Etiqueta primero un grupo de envases secos antes de enfriarlos. Si tu línea etiqueta después de refrigerar o congelar, prepara otro grupo de envases fríos y etiqueta cuando aparezca condensación. Usa envases y etiquetas impresas iguales, mantén la presión de aplicación y reproduce el almacenamiento en frío.",
+      "Registra las condiciones y revisa las etiquetas",
+      "Al etiquetar, registra el material del envase, la temperatura superficial y la humedad visible. Anota la espera antes del almacenamiento en frío, si la hay, y la duración del almacenamiento. En los momentos previstos, busca bordes levantados, lee el texto y escanea el código de barras. FINAT FTM 13 sirve como referencia para ensayar la adhesión a baja temperatura."
+    ],
+    "en": [
+      "How to test adhesives for cold-chain labels",
+      "Check both temperature ratings and trial the adhesive on your packaging before buying master rolls for chilled or frozen products.",
+      "Check both temperature ratings",
+      "Request the technical data sheet (TDS) for the exact adhesive and facestock combination. The minimum application temperature is the lowest temperature the supplier recommends when applying the label. The service temperature range covers storage after application. Both ratings depend on the material you choose and the conditions specified in its data sheet.",
+      "Compare two application timings",
+      "Label one group of dry packages before cooling. If your line applies labels after chilling or freezing, prepare a second group of cold packages and apply the labels once condensation has formed. Use the same packaging and printed label for both groups, keep application pressure consistent and reproduce the conditions of cold storage.",
+      "Record conditions and inspect the labels",
+      "At application, note the packaging substrate, its surface temperature and any visible moisture. Record any dwell time between application and cold storage, along with the storage duration. At set inspection times, look for lifted edges and check that the text stays legible and the barcode scans. FINAT FTM 13 is a reference method for testing adhesion at low temperatures."
+    ],
+    "zh-Hant": [
+      "冷鏈標籤的膠黏劑怎麼測試？",
+      "選購冷藏或冷凍包裝用的標籤母卷前，先查膠黏劑的兩項溫度規格，再用實際包裝試貼。",
+      "先查兩項溫度規格",
+      "向供應商索取對應面材與膠黏劑組合的技術資料表（TDS）。最低貼標溫度是供應商建議在貼標時可接受的最低溫度。使用溫度範圍適用於貼標後的儲存。兩項規格都要依選用的材料及資料表所列條件確認。",
+      "比較兩個貼標時點",
+      "第一組在包裝表面乾燥時先貼標，再降溫。若產線在冷藏或冷凍後才貼標，另取一組低溫包裝，等表面出現冷凝水再貼。兩組使用同款包裝和相同印製標籤，維持一致的貼標壓力，並重現實際的低溫儲存條件。",
+      "記錄條件並檢查標籤",
+      "貼標時記錄包裝材質、表面溫度及可見的水滴或水膜，並記下貼標後到進入低溫環境的等待時間（如有）與低溫儲存時間。按預定時間檢查是否翹邊、文字是否清楚、條碼能否掃讀。FINAT FTM 13 可作為低溫黏著力測試的參考方法。"
+    ],
+    "zh-Hans": [
+      "怎样测试冷链标签的胶黏剂？",
+      "采购冷藏或冷冻包装用的标签母卷前，先查看胶黏剂的两项温度指标，再用实际包装试贴。",
+      "查清两项温度指标",
+      "向供应商索取与所选面材和胶黏剂组合相对应的技术数据表（TDS）。最低贴标温度是供应商建议在贴标时可接受的最低温度。使用温度范围适用于贴标后的储存。两项指标均应根据选用的材料和数据表所列条件确认。",
+      "比较两个贴标时点",
+      "第一组在包装表面干燥时先贴标，再降温。如果产线在冷藏或冷冻后才贴标，另取一组低温包装，待表面出现冷凝水后再贴。两组使用同款包装和相同的印刷标签，保持贴标压力一致，并复现实际的低温储存条件。",
+      "记录条件并检查标签",
+      "贴标时记录包装材质、表面温度和可见的水滴或水膜，并记录贴标后至进入低温环境的等待时间（如有）和低温储存时长。按预定时间检查是否翘边、文字是否清晰、条码能否扫描。FINAT FTM 13 可作为低温粘接性能的参考测试方法。"
+    ],
+    "ru": [
+      "Как проверить клей для этикеток в холодовой цепи",
+      "Перед закупкой рулонов проверьте температурные параметры и испытайте этикетки на упаковке для охлаждённой или замороженной продукции.",
+      "Проверьте оба температурных параметра",
+      "Запросите технический паспорт (TDS) для выбранного сочетания клея и лицевого материала. Минимальная температура нанесения — нижний предел, который поставщик рекомендует соблюдать при наклеивании. Диапазон рабочих температур относится к хранению после нанесения этикетки. Оба параметра зависят от выбранного материала и условий, приведённых в паспорте.",
+      "Сравните нанесение до и после охлаждения",
+      "Наклейте этикетки на первую партию сухих упаковок до охлаждения. Если на вашей линии этикетки наносят после охлаждения или замораживания, подготовьте вторую партию холодных упаковок и наклейте этикетки после образования конденсата. Используйте одинаковые упаковки и отпечатанные этикетки, сохраняйте одинаковое давление при нанесении и воспроизведите условия холодного хранения.",
+      "Запишите условия и осмотрите этикетки",
+      "При нанесении зафиксируйте материал упаковки, температуру её поверхности и наличие видимой влаги. Запишите время выдержки между наклеиванием и помещением в холод, если она предусмотрена, а также длительность хранения. В назначенные моменты проверьте, плотно ли прилегают края, читается ли текст и сканируется ли штрихкод. FINAT FTM 13 — справочный метод испытания адгезии при низких температурах."
+    ],
+    "ja": [
+      "冷蔵・冷凍用ラベルの粘着剤を試験する方法",
+      "冷蔵・冷凍品向けのラベル原反を購入する前に、温度仕様を確認し、実際の容器で貼付試験を行います。",
+      "貼付時と保管時の温度仕様を確認する",
+      "使用する粘着剤と表面基材の組み合わせに対応する技術データシート（TDS）を取り寄せます。最低貼付温度は、ラベルを貼るときに供給元が推奨する温度の下限です。使用温度範囲は、貼付後の保管に適用されます。いずれの数値も、採用する材料とデータシートに記載された条件に照らして確認します。",
+      "冷却前と結露後の貼付を比較する",
+      "まず、表面が乾いた容器にラベルを貼ってから冷却します。冷蔵・冷凍後にラベルを貼る工程では、別の容器を冷やし、表面に結露が生じてからラベルを貼ります。どちらも同じ種類の容器と同じ仕様の印刷済みラベルを用い、貼付圧力をそろえ、実際の低温保管条件を再現します。",
+      "試験条件を記録し、ラベルを点検する",
+      "貼付時に容器の材質、表面温度、目視できる水分の有無を記録します。貼付から低温保管までに待ち時間があれば、その長さを記録し、保管時間も控えます。決めた時点で端部の浮き、文字の読みやすさ、バーコードの読み取り可否を確認します。低温での粘着力の評価には、FINAT FTM 13を試験方法の参考にできます。"
+    ],
+    "pt-PT": [
+      "Como testar adesivos para etiquetas da cadeia de frio",
+      "Consulte as temperaturas da ficha técnica e ensaie a aplicação na embalagem antes de encomendar bobines-mãe para produtos refrigerados ou congelados.",
+      "Confirme os dois parâmetros de temperatura",
+      "Peça a ficha técnica (TDS) da combinação exata de adesivo e material frontal. A temperatura mínima de aplicação é o limite inferior recomendado quando se aplica a etiqueta. O intervalo de temperaturas de serviço aplica-se ao armazenamento após a etiquetagem. Ambos os parâmetros dependem do material escolhido e das condições da ficha.",
+      "Compare dois momentos de aplicação",
+      "Etiquete um primeiro grupo de embalagens secas antes de as arrefecer. Se a linha etiquetar após a refrigeração ou congelação, prepare um segundo grupo de embalagens frias e aplique as etiquetas quando houver condensação. Use o mesmo tipo de embalagem e a mesma etiqueta impressa nos dois grupos, mantenha a pressão de aplicação e reproduza as condições de armazenamento no frio.",
+      "Registe as condições e inspecione as etiquetas",
+      "Na aplicação, registe o material da embalagem, a temperatura da superfície e a humidade visível. Anote o tempo de espera antes do armazenamento em frio, caso exista, e a duração do armazenamento. Nos momentos definidos, verifique se há bordos a descolar, confirme a legibilidade do texto e teste a leitura do código de barras. O método FINAT FTM 13 serve de referência para ensaios de aderência a baixas temperaturas."
+    ],
+    "ko": [
+      "냉장·냉동 포장용 라벨 점착제 시험 방법",
+      "냉장·냉동 제품용 라벨 원단을 구매하기 전에 두 가지 온도 사양을 확인하고 실제 포장재에 붙여 시험합니다.",
+      "두 가지 온도 사양 확인하기",
+      "사용할 점착제와 표면재 조합에 해당하는 기술자료서(TDS)를 요청합니다. 최저 부착 온도는 라벨을 붙일 때 공급업체가 권장하는 온도의 하한입니다. 사용 온도 범위는 라벨 부착 후 보관에 적용됩니다. 두 사양은 선택한 자재와 기술자료서에 명시된 조건을 기준으로 확인합니다.",
+      "냉각 전과 결로 후 부착 비교하기",
+      "첫 번째 시험군은 표면이 건조한 포장재에 라벨을 붙인 뒤 냉각합니다. 생산라인에서 냉장 또는 냉동 후 라벨을 부착한다면, 두 번째 시험군으로 차가운 포장재를 준비해 표면에 결로가 생긴 뒤 붙입니다. 두 시험군에 같은 포장재와 인쇄 라벨을 사용하고, 같은 압력으로 붙인 뒤 실제 저온 보관 조건을 재현합니다.",
+      "시험 조건을 기록하고 라벨 점검하기",
+      "부착 시 포장재의 재질과 표면 온도, 눈에 보이는 수분 유무를 기록합니다. 부착 후 저온 보관까지 대기 시간이 있다면 그 시간과 보관 기간을 남깁니다. 정해진 시점에 라벨 가장자리가 들뜨는지, 글자를 읽을 수 있는지, 바코드가 스캔되는지 확인합니다. FINAT FTM 13은 저온 점착력 시험에 참고할 수 있는 방법입니다."
+    ],
+    "ur-PK": [
+      "کولڈ چین پیکنگ پر لیبل کے چپکاؤ کی جانچ",
+      "ٹھنڈی یا منجمد مصنوعات کے لیے لیبل کے ماسٹر رول خریدنے سے پہلے دونوں درجۂ حرارت معلوم کریں اور اصل پیک پر لیبل آزما کر دیکھیں۔",
+      "درجۂ حرارت کی دونوں تصریحات دیکھیں",
+      "منتخب چپکنے والے مادے اور لیبل کی اوپری تہہ کے عین اسی امتزاج کی تکنیکی ڈیٹا شیٹ (TDS) طلب کریں۔ لیبل لگانے کا کم سے کم درجۂ حرارت وہ حد ہے جو سپلائر لیبل لگاتے وقت تجویز کرتا ہے۔ استعمال کے درجۂ حرارت کی حد لیبل لگنے کے بعد ذخیرہ کرنے پر لاگو ہوتی ہے۔ دونوں تصریحات منتخب مواد اور ڈیٹا شیٹ میں درج شرائط پر منحصر ہیں۔",
+      "لیبل لگانے کے دو اوقات کا موازنہ کریں",
+      "پیک کے پہلے گروپ کو ٹھنڈا کرنے سے پہلے خشک سطح پر لیبل لگائیں۔ اگر آپ کی لائن میں لیبل ٹھنڈا کرنے یا منجمد کرنے کے بعد لگتا ہے تو ٹھنڈے پیک کا دوسرا گروپ تیار کریں اور سطح پر نمی کے قطرے بننے کے بعد لیبل لگائیں۔ دونوں گروپوں میں ایک جیسے پیک اور پرنٹ شدہ لیبل استعمال کریں، لیبل لگانے کا دباؤ یکساں رکھیں اور ٹھنڈے ذخیرے کی اصل شرائط دہرائیں۔",
+      "شرائط درج کریں اور لیبل چیک کریں",
+      "لیبل لگاتے وقت پیک کا مادہ، سطح کا درجۂ حرارت اور نظر آنے والی نمی درج کریں۔ ٹھنڈے ذخیرے میں رکھنے سے پہلے اگر وقفہ ہو تو اسے اور ذخیرہ کرنے کی مدت کو لکھیں۔ مقررہ اوقات پر اٹھے ہوئے کنارے دیکھیں، عبارت پڑھیں اور بارکوڈ اسکین کریں۔ کم درجۂ حرارت پر چپکاؤ کی جانچ کے لیے FINAT FTM 13 ایک حوالہ جاتی طریقہ ہے۔"
+    ],
+    "it": [
+      "Come testare gli adesivi per etichette nella catena del freddo",
+      "Controlla le temperature indicate in scheda e prova l’adesivo sulla confezione prima di acquistare bobine madri per prodotti refrigerati o congelati.",
+      "Controlla i due parametri di temperatura",
+      "Richiedi la scheda tecnica (TDS) dell’esatta combinazione di adesivo e materiale frontale. La temperatura minima di applicazione è la soglia inferiore raccomandata dal fornitore al momento dell’etichettatura. L’intervallo di temperatura di servizio riguarda la conservazione dopo l’applicazione. Entrambi i valori dipendono dal materiale scelto e dalle condizioni indicate in scheda.",
+      "Confronta due momenti di applicazione",
+      "Applica le etichette a un primo gruppo di confezioni asciutte prima di raffreddarle. Se la linea etichetta dopo la refrigerazione o il congelamento, prepara un secondo gruppo di confezioni fredde ed etichetta dopo che si è formata la condensa. Usa confezioni ed etichette stampate identiche, mantieni costante la pressione di applicazione e riproduci le condizioni di conservazione a freddo.",
+      "Registra le condizioni e controlla le etichette",
+      "All’applicazione annota il materiale della confezione, la temperatura superficiale e l’umidità visibile. Registra l’eventuale attesa prima dello stoccaggio a freddo e la durata della conservazione. Ai controlli programmati verifica se si sollevano i bordi, leggi il testo e scansiona il codice a barre. Il metodo FINAT FTM 13 è un riferimento per le prove di adesione a bassa temperatura."
+    ],
+    "de": [
+      "Klebstoffe für Kühlkettenetiketten prüfen",
+      "Prüfen Sie die Temperaturangaben und testen Sie den Klebstoff auf der Originalverpackung, bevor Sie Mutterrollen für Kühl- oder Tiefkühlware bestellen.",
+      "Beide Temperaturangaben prüfen",
+      "Fordern Sie das technische Datenblatt (TDS) für die gewählte Kombination aus Klebstoff und Obermaterial an. Die Mindestverklebetemperatur ist die vom Lieferanten empfohlene Temperaturuntergrenze beim Etikettieren. Der Gebrauchstemperaturbereich gilt für die Lagerung nach dem Aufbringen. Beide Angaben hängen vom gewählten Material und den Bedingungen im Datenblatt ab.",
+      "Etikettieren vor und nach dem Abkühlen vergleichen",
+      "Etikettieren Sie eine erste Gruppe trockener Verpackungen vor dem Abkühlen. Wenn Ihre Anlage nach dem Kühlen oder Einfrieren etikettiert, bereiten Sie eine zweite Gruppe kalter Verpackungen vor und bringen Sie die Etiketten auf, sobald sich Kondenswasser gebildet hat. Verwenden Sie in beiden Gruppen dieselben Verpackungen und bedruckten Etiketten, halten Sie den Anpressdruck konstant und bilden Sie die tatsächlichen Kühllagerbedingungen nach.",
+      "Bedingungen festhalten und Etiketten kontrollieren",
+      "Halten Sie beim Etikettieren das Verpackungsmaterial, die Oberflächentemperatur und sichtbare Feuchtigkeit fest. Erfassen Sie die Wartezeit bis zur Kühllagerung, falls vorgesehen, sowie die Lagerdauer. Kontrollieren Sie zu festgelegten Zeitpunkten, ob sich Kanten ablösen, der Text lesbar bleibt und sich der Barcode scannen lässt. FINAT FTM 13 bietet eine Referenz für die Prüfung der Haftung bei niedrigen Temperaturen."
+    ]
+  },
+  "jumbo-roll-storage": {
+    "es-419": [
+      "Cómo recibir y almacenar bobinas madre autoadhesivas antes de imprimir",
+      "Revise las bobinas al recibirlas, aclimátelas a la sala de impresión y haga una prueba corta antes de usar un lote nuevo.",
+      "Revise el embalaje e identifique cada bobina",
+      "Coteje el código del material, el número de bobina y el lote con los documentos de entrega. Revise el embalaje original en busca de humedad o golpes. Al abrir la bobina, busque curvaturas en la banda o adhesivo salido por los bordes. Fotografíe las anomalías y separe las bobinas afectadas para revisarlas.",
+      "Almacene y aclimate según la ficha técnica",
+      "Mantenga las bobinas en su embalaje original, lejos del calor y del sol directo. Consulte la ficha técnica para conocer la temperatura, la humedad relativa y el plazo de almacenamiento. Antes de imprimir, deje que las bobinas se aclimaten a la sala y ábralas según las indicaciones del proveedor. El frío puede dificultar el troquelado y el retiro de la matriz sobrante. El calor excesivo puede hacer que el adhesivo salga por los bordes, y la humedad baja puede curvar el papel.",
+      "Haga una prueba corta en máquina",
+      "Acondicione la bobina nueva y una muestra guardada de un lote aprobado en condiciones equivalentes. Compare el desbobinado, la impresión, el troquelado y el retiro de la matriz con los mismos ajustes de máquina. Registre el lote y el resultado antes de liberar la bobina para producción."
+    ],
+    "en": [
+      "How to receive and store labelstock master rolls before printing",
+      "Check self-adhesive labelstock on arrival, give it time to acclimate and run a short press trial before using a new lot.",
+      "Inspect the packaging and record roll IDs",
+      "On arrival, inspect the original packaging and match the material code, roll ID and lot number to the delivery paperwork. Look for signs of wetting or impact. When opening a roll, check for web curl and adhesive at the roll edges. Photograph any issues and set the affected rolls aside for review.",
+      "Follow the product’s storage and conditioning instructions",
+      "Keep rolls in their original packaging away from direct sunlight and heat. Follow the product data sheet for storage temperature, relative humidity and shelf life. Before printing, let the roll acclimate to the pressroom and follow the supplier’s instructions on when to remove the wrapping. Cold stock can make die-cutting and matrix stripping harder. Excess heat can cause adhesive to ooze at the edges, and low humidity can cause paper stock to curl.",
+      "Run a short press trial",
+      "Condition the new stock and a retained sample from an approved lot under equivalent conditions. Compare unwinding, printing, die-cutting and matrix stripping at the same press settings. Record the lot number and results before releasing the roll for production."
+    ],
+    "zh-Hant": [
+      "不乾膠母卷印刷前如何驗收、儲存與調節？",
+      "到貨後先檢查母卷，讓材料適應印刷現場的溫濕度，再少量上機試印。",
+      "檢查外包裝與卷號",
+      "收貨時檢查原包裝是否有水漬或撞擊痕跡，並以交貨文件核對材料代碼、卷號與批號。拆封後，查看料帶是否捲曲、卷邊是否有溢膠。發現異常時，先拍照留存，將有疑慮的母卷隔離待查。",
+      "依產品技術資料表儲存與調節",
+      "母卷以原包裝存放，遠離熱源與陽光直射處。儲存溫度、相對濕度與可儲存期限，依該產品的技術資料表。印刷前讓母卷適應現場溫濕度，並依供應商指示決定拆封時機。材料太冷時，模切與排廢可能較困難。過熱可能造成卷邊溢膠，濕度過低則可能使紙類料帶捲曲。",
+      "少量試印，比對新料與留樣",
+      "讓新料與已核可批次的留樣在相同條件下調節，再用同一組機台設定，比較放卷、印刷、模切與排廢表現。記錄批號及試印結果，再決定是否放行量產。"
+    ],
+    "zh-Hans": [
+      "不干胶母卷印刷前如何验收、储存与调节？",
+      "到货后先检查母卷，让材料适应印刷车间的温湿度，再少量上机试印。",
+      "检查外包装并核对卷号",
+      "收货时检查原包装是否有水渍或撞击痕迹，并按交货单据核对材料代码、卷号和批号。开封后，查看料带是否卷曲、卷边是否溢胶。发现异常时拍照留档，将有疑问的母卷隔离待查。",
+      "按产品技术数据表储存与调节",
+      "母卷采用原包装存放，远离热源和阳光直射处。储存温度、相对湿度及储存期限以产品技术数据表为准。印刷前让母卷适应车间的温湿度，并按供应商说明确定开封时间。材料过冷可能增加模切和排废的难度。过热可能造成卷边溢胶，湿度过低则可能使纸基料带卷曲。",
+      "少量试印，对比新料与留样",
+      "让新料和已批准批次的留样在相同条件下调节，再用同一组设备参数对比放卷、印刷、模切和排废表现。记录批号和试印结果，再决定是否放行量产。"
+    ],
+    "ru": [
+      "Как принимать и хранить самоклеящиеся джамбо-рулоны перед печатью",
+      "При приёмке осмотрите рулоны, дайте материалу адаптироваться к условиям цеха и проведите короткий пробный прогон.",
+      "Проверьте упаковку и номера рулонов",
+      "При приёмке осмотрите заводскую упаковку и сверьте код материала, номер рулона и номер партии с документами на поставку. Обратите внимание на следы намокания и ударов. После вскрытия проверьте полотно на скручивание и осмотрите кромки рулона на следы выступившего клея. Сфотографируйте дефекты и отложите рулоны с отклонениями до проверки.",
+      "Соблюдайте условия хранения и акклиматизации",
+      "Храните рулоны в заводской упаковке вдали от прямых солнечных лучей и источников тепла. Температуру, относительную влажность и срок хранения уточняйте в техническом паспорте материала. Перед печатью дайте рулону адаптироваться к условиям цеха, а упаковку снимайте в момент, указанный поставщиком. Холодный материал может затруднять высечку и удаление облоя. При перегреве клей может выступить на кромках, а при низкой влажности бумажное полотно может скручиваться.",
+      "Проведите короткий пробный прогон",
+      "Выдержите новый материал и сохранённый образец из одобренной партии в одинаковых условиях. Сравните размотку, качество печати, высечку и удаление облоя при одинаковых настройках машины. Запишите номер партии и результаты прогона перед допуском рулона в производство."
+    ],
+    "ja": [
+      "粘着ラベル用原反の受入検査・保管・印刷前の順化",
+      "入荷時に原反を点検し、印刷室の温湿度になじませてから短い試運転で加工性を確認します。",
+      "梱包状態とロール番号を確認する",
+      "入荷時は元の梱包に水濡れや打痕がないか確認し、材料コード、ロール番号、ロット番号を納品書と照合します。開梱後は、原反にカールがないか、ロールの端面から粘着剤がはみ出していないかを確認します。異常があれば写真を撮り、確認が済むまで該当ロールを分けて保管します。",
+      "製品の技術資料に従って保管し、印刷室になじませる",
+      "原反は元の梱包のまま、熱源や直射日光を避けて保管します。保管温度、相対湿度、保管可能期間は製品の技術資料で確認してください。印刷前には原反を印刷室の温湿度になじませ、開梱のタイミングは供給元の指示に従います。原反が冷たいと、抜き加工やカス上げが難しくなることがあります。過度の熱は端面からの粘着剤のはみ出しを招くことがあり、湿度が低いと紙系の原反にカールが出る場合があります。",
+      "短い試運転で新しい原反と保管サンプルを比較する",
+      "新しい原反と、承認済みロットの保管サンプルを同じ条件になじませます。同じ機械設定で、巻き出し、印刷、抜き加工、カス上げの状態を比較します。ロット番号と試運転の結果を記録したうえで、量産に使用できるか判断します。"
+    ],
+    "pt-PT": [
+      "Como receber e armazenar bobines-mãe autoadesivas antes da impressão",
+      "Inspecione as bobines à chegada, deixe o material adaptar-se à sala de impressão e faça um ensaio curto com o novo lote.",
+      "Verifique a embalagem e identifique cada bobine",
+      "Na receção, verifique a embalagem original e confirme o código do material, o número da bobine e o lote com a documentação de entrega. Procure sinais de humidade ou de impacto. Ao abrir a bobine, veja se a banda está encurvada ou se há adesivo a sair pelos bordos. Fotografe as anomalias e reserve as bobines afetadas para avaliação.",
+      "Siga a ficha técnica para armazenar e acondicionar o material",
+      "Guarde as bobines na embalagem original, protegidas do calor e da luz solar direta. Consulte a ficha técnica para conhecer a temperatura, a humidade relativa e o prazo de armazenamento. Antes da impressão, deixe o material adaptar-se à sala de impressão e siga as indicações do fornecedor para retirar a embalagem. O frio pode dificultar o corte com cunho e a remoção da matriz. O calor excessivo pode fazer sair adesivo pelos bordos e a humidade baixa pode encurvar a banda de papel.",
+      "Faça um ensaio curto em máquina",
+      "Acondicione o material novo e uma amostra de retenção de um lote aprovado em condições equivalentes. Com as mesmas regulações da máquina, compare o desenrolamento, a impressão, o corte com cunho e a remoção da matriz. Registe o lote e o resultado antes de libertar a bobine para produção."
+    ],
+    "ko": [
+      "점착 라벨 원단 점보롤의 입고 검사와 인쇄 전 보관 방법",
+      "입고 시 롤을 검사하고, 인쇄실 환경에 적응시킨 뒤 짧은 시험 운전으로 새 로트의 가공 상태를 확인합니다.",
+      "포장 상태와 롤 번호 확인",
+      "입고 시 원래 포장에 물에 젖은 흔적이나 충격 자국이 있는지 살펴보고, 원단 코드와 롤 번호, 로트 번호를 납품 서류와 대조합니다. 개봉한 뒤에는 원단이 말려 있거나 롤 가장자리로 점착제가 배어 나왔는지 확인합니다. 이상이 있으면 사진을 남기고 해당 롤을 따로 보관해 검토합니다.",
+      "제품 기술자료에 따른 보관과 환경 적응",
+      "롤은 원래 포장 상태로 열원과 직사광선을 피해 보관합니다. 보관 온도, 상대습도, 보관 가능 기간은 제품 기술자료를 따릅니다. 인쇄 전에 롤이 인쇄실 온도와 습도에 적응할 시간을 두고, 포장을 제거하는 시점은 공급업체 지침을 확인합니다. 원단이 차가우면 다이커팅과 여분 원단 제거가 어려울 수 있습니다. 열이 과하면 가장자리에서 점착제가 배어 나올 수 있고, 습도가 낮으면 종이 원단이 말릴 수 있습니다.",
+      "짧은 시험 운전으로 보관 시료와 비교",
+      "새 원단과 승인된 로트의 보관 시료를 같은 환경에 적응시킵니다. 동일한 설비 설정에서 원단 풀림, 인쇄, 다이커팅, 여분 원단 제거 상태를 비교합니다. 로트 번호와 시험 결과를 기록한 뒤 생산 투입 여부를 결정합니다."
+    ],
+    "ur-PK": [
+      "خود چپکنے والے لیبل میٹریل کے جمبو رول پرنٹنگ سے پہلے کیسے وصول اور ذخیرہ کریں؟",
+      "وصولی پر رول کا معائنہ کریں، مواد کو پرنٹنگ ہال کے ماحول سے ہم آہنگ ہونے دیں اور نئے لاٹ کے لیے مختصر مشینی آزمائش کریں۔",
+      "پیکنگ، رول نمبر اور لاٹ نمبر چیک کریں",
+      "وصولی پر اصل پیکنگ میں پانی یا ضرب کے نشان دیکھیں۔ مواد کا کوڈ، رول نمبر اور لاٹ نمبر ترسیلی دستاویزات سے ملائیں۔ پیکنگ کھول کر پٹی میں خم یا رول کے کناروں پر نکلی ہوئی گوند دیکھیں۔ خرابی کی تصویر لیں اور متعلقہ رول جانچ کے لیے الگ رکھیں۔",
+      "ذخیرے اور ماحول سے ہم آہنگی کے لیے پروڈکٹ کی ہدایات پر عمل کریں",
+      "رول اصل پیکنگ میں دھوپ اور گرمی سے دور رکھیں۔ ذخیرے کا درجہ حرارت، نسبتی نمی اور مدت تکنیکی ڈیٹا شیٹ سے معلوم کریں۔ پرنٹنگ سے پہلے رول کو ہال کے ماحول سے ہم آہنگ ہونے دیں۔ پیکنگ سپلائر کی ہدایت کے مطابق کھولیں۔ ٹھنڈا مواد ڈائی کٹنگ اور فالتو جال ہٹانا مشکل بنا سکتا ہے۔ زیادہ گرمی سے گوند کناروں سے نکل سکتی ہے اور کم نمی سے کاغذی پٹی مڑ سکتی ہے۔",
+      "مشین پر مختصر آزمائش کر کے موازنہ کریں",
+      "نئے مواد اور منظور شدہ لاٹ کے محفوظ نمونے کو ایک جیسے حالات میں رکھیں تاکہ دونوں ماحول سے ہم آہنگ ہو جائیں۔ مشین کی یکساں سیٹنگز پر رول کھلنے، پرنٹنگ، ڈائی کٹنگ اور فالتو جال ہٹانے کی کارکردگی کا موازنہ کریں۔ پروڈکشن کی منظوری سے پہلے لاٹ نمبر اور نتائج درج کریں۔"
+    ],
+    "it": [
+      "Come ricevere e conservare le bobine madri di materiale autoadesivo prima della stampa",
+      "Controlla le bobine all’arrivo, lascia che il materiale si acclimati al reparto stampa e prova il nuovo lotto in macchina.",
+      "Controlla l’imballaggio e identifica le bobine",
+      "Al ricevimento, controlla l’imballaggio originale e verifica che codice del materiale, numero della bobina e lotto corrispondano ai documenti di consegna. Cerca tracce di acqua o di urti. All’apertura, controlla che il nastro non si incurvi e che l’adesivo non fuoriesca dai bordi. Fotografa le anomalie e metti da parte le bobine da verificare.",
+      "Segui la scheda tecnica per conservazione e acclimatazione",
+      "Conserva le bobine nell’imballaggio originale, lontano da fonti di calore e dalla luce diretta del sole. Consulta la scheda tecnica per temperatura, umidità relativa e durata di conservazione. Prima di stampare, lascia che la bobina si acclimati al reparto stampa e segui le indicazioni del fornitore su quando rimuovere l’imballaggio. Il materiale freddo può rendere più difficili la fustellatura e la sfridatura. Il calore eccessivo può provocare fuoriuscite di adesivo dai bordi, mentre una bassa umidità può incurvare il nastro di carta.",
+      "Fai una breve prova in macchina",
+      "Acclimata il materiale nuovo e un campione conservato di un lotto approvato in condizioni equivalenti. Con le stesse impostazioni della macchina, confronta svolgimento, stampa, fustellatura e sfridatura. Registra il lotto e i risultati prima di destinare la bobina alla produzione."
+    ],
+    "de": [
+      "Haftetiketten-Mutterrollen vor dem Druck prüfen, lagern und akklimatisieren",
+      "Prüfen Sie die Rollen bei Anlieferung, lassen Sie das Material im Drucksaal akklimatisieren und testen Sie neue Chargen in einem kurzen Maschinenlauf.",
+      "Verpackung und Rollennummern prüfen",
+      "Kontrollieren Sie bei der Anlieferung die Originalverpackung auf Nässespuren und Stoßschäden. Gleichen Sie Materialcode, Rollennummer und Chargennummer mit den Lieferpapieren ab. Prüfen Sie beim Auspacken, ob sich die Bahn wölbt oder Klebstoff an den Rollenkanten austritt. Fotografieren Sie Auffälligkeiten und stellen Sie betroffene Rollen zur Prüfung beiseite.",
+      "Material nach Produktvorgaben lagern und akklimatisieren",
+      "Lagern Sie die Rollen in der Originalverpackung und schützen Sie sie vor Wärmequellen und direkter Sonneneinstrahlung. Angaben zu Lagertemperatur, relativer Luftfeuchte und Lagerdauer finden Sie im technischen Datenblatt. Geben Sie dem Material Zeit, sich an das Klima im Drucksaal anzupassen. Beachten Sie die Hinweise des Lieferanten zum Auspacken. Kaltes Material lässt sich mitunter schwerer stanzen und entgittern. Bei zu viel Wärme kann Klebstoff an den Kanten austreten, bei niedriger Luftfeuchte kann sich die Papierbahn wölben.",
+      "Einen kurzen Maschinenversuch durchführen",
+      "Konditionieren Sie das neue Material und ein Rückstellmuster aus einer freigegebenen Charge unter gleichen Bedingungen. Vergleichen Sie Abrollen, Druck, Stanzen und Entgittern mit denselben Maschineneinstellungen. Protokollieren Sie die Charge und die Ergebnisse vor der Freigabe der Rolle für die Produktion."
+    ]
+  },
+  "bopp-chilled-bottles": {
+    "en": [
+      "White or clear BOPP labels for refrigerated bottles",
+      "Choose white BOPP for coverage and clear BOPP for visibility. Test the complete label on the production bottle and line before choosing a construction.",
+      "Choose the first BOPP construction to trial",
+      "Try white BOPP when a dark bottle or strongly coloured drink needs a uniform background. Check opacity, colour, contrast and barcode readability. With clear BOPP, inspect clarity, bubbles, cloudiness and label-sensor detection. If a clear window must sit alongside legible graphics, test clear BOPP with a white underprint. Check white ink coverage and registration, window clarity and code readability. Confirm the minimum application temperature and the service range in the technical data sheet.",
+      "Compare dry and condensed bottles separately",
+      "Use production bottles with the same material, shape and finish. Record each sample and lot, facestock, adhesive, liner, print design and sensor settings. Label a dry control group and record the bottle temperature, whether labeling takes place before or after filling, and the time before refrigeration. If your line labels chilled bottles with condensation, trial that condition in a separate group. Record the cooling temperature and duration. Inspect at application, after removal and after the outside dries. Include water, ice or temperature cycles when they occur in service.",
+      "Record faults and agree acceptance before requesting a sample",
+      "Set inspection points, the number of bottles per condition and acceptable defects before the trial. Use identical photo angles and lighting, and check readability, edge lift, slip, wrinkles and appearance. With clear film, gently remove external droplets to see whether bubbles or cloudiness remain under the label. Check sensor detection, die-cutting and dispensing on the production line. Record one row per bottle and inspection time, with photos. Link the approved sample code to the production reference. For a sample, state the finish, bottle material and shape, surface condition, application and service temperatures and roll dimensions."
+    ],
+    "zh-Hant": [
+      "冷藏瓶標怎麼選白色或透明 BOPP？",
+      "白色 BOPP 用來遮蓋瓶身或飲品顏色，透明 BOPP 則保留透視效果。選材前請用實際瓶器和貼標線試驗整組結構。",
+      "先選合適的 BOPP 面材試樣",
+      "深色瓶、顏色較濃的飲品或需要均勻底色的設計，可先試白色 BOPP，檢查遮蓋力、對比、色彩和條碼讀取。需要透視效果時，試透明 BOPP，檢查清晰度、氣泡、發白及感測器偵測。若設計同時需要透明視窗和醒目文字，可試透明 BOPP 加印白墨底色，檢查白墨覆蓋、套印、視窗透明度及條碼讀取。另向供應商確認技術資料表的最低貼標溫度和使用溫度範圍。",
+      "乾瓶與凝露瓶分組比較",
+      "用實際量產時同材質、同形狀、同表面處理的瓶器，記錄各樣品編號、批號、面材、膠黏劑、離型底紙、印刷圖稿和感測器設定。以乾瓶組為對照，記下貼標時的瓶身溫度、充填前後的貼標時間點，以及貼標到進冷藏的等候時間。若產線會在冷瓶凝露狀態下貼標，另外設組試驗。記錄冷藏溫度和時間，在貼標當下、出冷藏後及表面乾燥後分別檢查。若實際用途會接觸水、冰或反覆冷熱循環，也列入試驗。",
+      "先定驗收條件，再記錄缺陷與索樣資料",
+      "事先約定每組瓶數、觀察時點和可接受的缺陷。每瓶每個觀察時點記一筆，用相同角度與光線拍照，檢查文字和條碼、翹邊、位移、皺褶及外觀。透明標籤可先輕拭外側水滴，確認膜下是否仍有氣泡或發白；在產線上檢查感測、模切和出標。核准後，把樣品編號對應到量產規格。索樣時附上白色或透明需求、瓶身材質和形狀、貼標表面狀態、貼標及使用溫度，以及所需卷材尺寸。"
+    ],
+    "zh-Hans": [
+      "冷藏瓶标怎么选白色或透明 BOPP？",
+      "白色 BOPP 用于遮盖瓶身或饮品颜色，透明 BOPP 保留透视效果。选材前请用实际瓶器和贴标线试验整套结构。",
+      "先选合适的 BOPP 面材试样",
+      "深色瓶、颜色较浓的饮品或需要均匀底色的设计，可先试白色 BOPP，检查遮盖力、对比度、颜色和条码读取。需要透视效果时，试透明 BOPP，检查清晰度、气泡、发白及传感器识别。若设计同时需要透明窗口和醒目文字，可试透明 BOPP 加印白墨底色，检查白墨覆盖、套印、窗口透明度及条码读取。另向供应商确认技术资料表中注明的最低贴标温度和使用温度范围。",
+      "干瓶和有冷凝水的瓶子分组比较",
+      "使用与量产相同材质、形状和表面处理的瓶器，记录各样品编号、批号、面材、胶粘剂、离型底纸、印刷图稿和传感器设置。以干瓶组为对照，记下贴标时的瓶身温度、在灌装前还是灌装后贴标，以及贴标到冷藏的等待时间。如果产线会在冷瓶带有冷凝水时贴标，单独设组试验。记录冷藏温度和时间，在贴标时、取出冷藏后及瓶身表面干燥后分别检查。若使用时会接触水、冰或经受反复冷热循环，也应纳入试验。",
+      "先约定验收条件，再记录缺陷和索样资料",
+      "事先约定每组瓶数、观察时点和可接受的缺陷。每瓶在每个观察时点单独记录，以相同角度和光线拍照，检查文字和条码、翘边、位移、起皱及外观。透明标签可先轻拭外侧水滴，确认膜下是否仍有气泡或发白；上线检查传感器识别、模切和出标。通过试验后，把样品编号与量产规格对应。索样时附上白色或透明要求、瓶身材质和形状、贴标表面状态、贴标及使用温度，以及卷材尺寸。"
+    ],
+    "de": [
+      "Weißes oder transparentes BOPP für gekühlte Flaschen",
+      "Prüfen Sie weißes BOPP, wenn die Flaschenfarbe abgedeckt und die Schrift gut lesbar sein soll. Prüfen Sie transparentes BOPP, wenn Flasche oder Getränk sichtbar bleiben sollen. Testen Sie in beiden Fällen den Verbund aus Obermaterial, Klebstoff und Träger auf Ihrer Flasche und auf der Etikettierlinie.",
+      "Drei BOPP-Ausführungen für unterschiedliche Anforderungen",
+      "Weißes BOPP eignet sich als Kandidat für dunkle Flaschen, kräftig gefärbte Getränke oder Motive mit einheitlichem Hintergrund. Prüfen Sie Deckkraft, Kontrast, Farbtreue und Lesbarkeit des Codes. Transparentes BOPP lässt Flasche oder Getränk durchscheinen. Prüfen Sie Klarheit, Blasen, milchige Stellen und die Etikettenerkennung auf der Linie. Transparentes BOPP mit partiellem Weißunterdruck verbindet ein Sichtfenster mit kontrastreichen Texten oder Grafiken. Kontrollieren Sie Passergenauigkeit und Deckkraft der weißen Druckfarbe, die Transparenz des Fensters und die Lesbarkeit des Codes. Prüfen Sie im technischen Datenblatt die minimale Aufbringungstemperatur und den Einsatztemperaturbereich. Unterscheiden Sie zwischen dem Etikettieren einer trockenen Flasche vor der Kühlung und einer bereits kalten Flasche mit Kondenswasser. Wenn Ihre Linie den zweiten Fall umfasst, fragen Sie nach einer dafür geeigneten Ausführung und prüfen Sie sie separat.",
+      "Vergleichstest mit den tatsächlichen Flaschen",
+      "Verwenden Sie Flaschen mit gleichem Material, gleicher Form und gleicher Oberflächenbeschaffenheit wie in der Produktion. Erfassen Sie je Muster Code, Charge, die Referenzen von Obermaterial, Klebstoff und Träger, Druckmotiv und Sensoreinstellung. Etikettieren Sie eine trockene Kontrollgruppe. Notieren Sie die Flaschentemperatur beim Etikettieren, ob die Flasche vor oder nach dem Befüllen etikettiert wurde und wie lange sie bis zur Kühlung stehen soll. Bereiten Sie bei Bedarf eine zweite Gruppe mit kalten Flaschen und Kondenswasser vor und dokumentieren Sie deren Ergebnisse getrennt. Stellen Sie die Kühlkette nach und notieren Sie Temperatur und Kühldauer. Kontrollieren Sie jede Flasche unmittelbar beim Etikettieren, nach Entnahme aus der Kühlung und nach dem Trocknen der Außenseite. Beziehen Sie gegebenenfalls Wasser, Eis oder wiederholte Kühlzyklen ein und dokumentieren Sie die Einwirkung.",
+      "Fehler, Abnahmekriterien und Musteranfrage",
+      "Fotografieren Sie alle Muster aus demselben Winkel und bei gleicher Beleuchtung. Prüfen Sie Lesbarkeit, abstehende Ränder, Verrutschen, Falten und das Erscheinungsbild. Entfernen Sie bei transparenten Etiketten vorsichtig die äußeren Tropfen, um Blasen und milchige Stellen unter der Folie zu erkennen. Halten Sie fest, welche Fehler auftreten, und klären Sie ihre Ursache mit einem zusätzlichen Versuch. Prüfen Sie vor der Freigabe Sensor, Stanzung und Spendeverhalten auf der Linie. Legen Sie vor dem Versuch fest, welche Fehler zulässig sind, wann Sie prüfen und wie viele Flaschen je Bedingung untersucht werden. Erfassen Sie im Prüfblatt pro Flasche und Prüfzeitpunkt eine Zeile, fügen Sie Fotos bei und stimmen Sie die Abnahmekriterien mit dem Team ab. Geben Sie den Materialverbund frei, der die Kriterien erfüllt, und verknüpfen Sie den Mustercode mit der Produktionsreferenz. Geben Sie in der Musteranfrage an, ob Sie weißes oder transparentes BOPP benötigen, welches Material und welche Form die Flasche hat, in welchem Zustand die Oberfläche beim Etikettieren ist, welche Aufbringungs- und Einsatztemperaturen gelten und welche Rollenmaße erforderlich sind. Vermerken Sie, wenn Sie beide Ausführungen vergleichen möchten."
+    ],
+    "it": [
+      "BOPP bianco o trasparente per bottiglie refrigerate",
+      "Prova il BOPP bianco se devi coprire il colore del contenitore e mantenere leggibili i testi. Prova il BOPP trasparente se vuoi lasciare visibili la bottiglia o la bevanda. In entrambi i casi, convalida la combinazione di frontale, adesivo e liner sulla tua bottiglia e sulla linea di etichettatura.",
+      "Tre versioni in BOPP da confrontare",
+      "Prova il BOPP bianco su bottiglie scure, per bevande dal colore intenso o quando la grafica richiede un fondo uniforme. Controlla coprenza, contrasto, fedeltà cromatica e leggibilità del codice. Scegli un campione di BOPP trasparente se la bottiglia o la bevanda deve vedersi attraverso l’etichetta. Verifica la trasparenza, le bolle, le zone lattiginose e il rilevamento dell’etichetta in linea. Il BOPP trasparente con bianco di fondo permette di mantenere una finestra trasparente e dare contrasto a testi o grafica. Verifica il registro e la coprenza del bianco, la trasparenza della finestra e la leggibilità del codice. Consulta la scheda tecnica per la temperatura minima di applicazione e l’intervallo di esercizio del materiale. Considera separatamente l’applicazione su una bottiglia asciutta prima del raffreddamento e quella su una bottiglia già fredda con condensa. Se la linea prevede il secondo caso, richiedi un materiale adatto e provalo a parte.",
+      "Prova comparativa sulle bottiglie effettive",
+      "Usa bottiglie uguali per materiale, forma e finitura a quelle di produzione. Registra per ogni campione codice, lotto, riferimenti di frontale, adesivo e liner, grafica di stampa e impostazioni del sensore. Etichetta un gruppo di controllo asciutto. Annota la temperatura della bottiglia al momento dell’applicazione, se l’etichettatura avviene prima o dopo il riempimento e il tempo previsto prima della refrigerazione. Se etichetti bottiglie fredde con condensa, prepara un secondo gruppo in quelle condizioni e registra i risultati separatamente. Riproduci la catena del freddo e annota temperatura e durata della refrigerazione. Controlla ciascuna bottiglia all’applicazione, all’uscita dalla refrigerazione e dopo l’asciugatura esterna. Se l’uso prevede acqua, ghiaccio o cicli di raffreddamento, includili nella prova e registra l’esposizione.",
+      "Difetti, criteri di accettazione e richiesta di campioni",
+      "Fotografa ogni campione dalla stessa angolazione e con la stessa illuminazione. Controlla leggibilità, sollevamento dei bordi, slittamento, grinze e aspetto ottico. Sulle etichette trasparenti rimuovi con cura le gocce esterne per vedere se rimangono bolle o zone lattiginose sotto il film. Registra i difetti e con una prova aggiuntiva verificane l’origine. Prima dell’approvazione, controlla sensore, fustellatura e dispensazione in linea. Definisci prima della prova quali difetti sono accettabili, quando effettuare le verifiche e quante bottiglie esaminare per ogni condizione. Usa una riga della scheda di prova per ogni bottiglia e momento di controllo. Allega le foto e concorda con il team i criteri di accettazione prima di confrontare i campioni. Approva la struttura che rispetta i criteri e associa il codice del campione al riferimento di produzione. Nella richiesta indica se ti serve BOPP bianco o trasparente, il materiale e la forma della bottiglia, lo stato della superficie al momento dell’applicazione, le temperature di applicazione e di esercizio e le dimensioni della bobina. Se vuoi confrontare entrambe le versioni, specificalo nella richiesta."
+    ],
+    "ur-PK": [
+      "ٹھنڈی بوتلوں کے لیے سفید یا شفاف BOPP لیبل",
+      "بوتل کا رنگ چھپانا ہو تو سفید BOPP آزمائیں۔ بوتل یا مشروب دکھانا ہو تو شفاف BOPP آزمائیں۔ دونوں کو اصل بوتل اور لیبلنگ لائن پر جانچیں۔",
+      "پہلے کون سا لیبل آزمائیں؟",
+      "گہرے رنگ کی بوتل، شوخ رنگ کے مشروب یا یکساں پس منظر والے ڈیزائن کے لیے سفید BOPP آزمائیں۔ دیکھیں کہ پس منظر کتنا چھپتا ہے، کنٹراسٹ اور رنگ درست رہتے ہیں اور کوڈ پڑھا جاتا ہے۔ اگر بوتل یا مشروب نظر آنا چاہیے تو شفاف BOPP میں شفافیت، بلبلے، دودھیا دھبے اور مشین کے سینسر کی شناخت جانچیں۔ شفاف کھڑکی کے ساتھ عبارت یا گرافکس نمایاں کرنے کے لیے شفاف BOPP پر سفید سیاہی کی زیریں تہہ آزمائیں۔ سفید سیاہی کی چھپائی اپنی جگہ پر ہے یا نہیں، اس کی کوریج، کھڑکی کی شفافیت اور کوڈ کی پڑھنے کی صلاحیت جانچیں۔ منتخب اوپری تہہ، چپکنے والے مادے اور ریلیز لائنر کا امتزاج پہلی آزمائش کے لیے درج کریں۔ اس کی تکنیکی ڈیٹا شیٹ (TDS) میں لیبل لگانے کا کم از کم درجۂ حرارت اور استعمال کے درجۂ حرارت کی حد دیکھیں۔",
+      "اصل بوتل پر تقابلی آزمائش",
+      "پیداوار جیسی یکساں بوتلیں لیں جن کا مادہ، شکل اور سطح کی فنش ایک جیسی ہو۔ ہر نمونے کا کوڈ، بیچ، اوپری تہہ، چپکنے والے مادے اور لائنر کی شناخت، پرنٹ ڈیزائن اور سینسر کی سیٹنگ درج کریں۔ ایک تقابلی گروپ میں خشک بوتلوں پر ٹھنڈا کرنے سے پہلے لیبل لگائیں۔ بوتل کا درجۂ حرارت، لیبل بھرائی سے پہلے لگا یا بعد میں، اور ٹھنڈے ذخیرے میں رکھنے سے پہلے متوقع وقفہ لکھیں۔ اگر لائن ٹھنڈی بوتلوں پر نمی کے قطرے بننے کے بعد لیبل لگاتی ہے تو اس حالت کے لیے موزوں نمونہ طلب کریں اور دوسرے گروپ میں الگ سے آزمائیں۔ کولڈ چین کے اصل حالات دہرائیں اور درجۂ حرارت اور ٹھنڈ میں رکھنے کی مدت درج کریں۔ ہر بوتل کو لیبل لگاتے وقت، ٹھنڈے ذخیرے سے نکالنے پر اور بیرونی سطح خشک ہونے کے بعد دیکھیں۔ اگر پانی، برف یا ٹھنڈ کے بار بار آنے والے دور اصل استعمال کا حصہ ہیں تو انہیں آزمائش میں شامل کریں اور سامنا کرنے کی صورت درج کریں۔",
+      "نتائج دیکھیں اور نمونے کے لیے معلومات تیار کریں",
+      "یکساں زاویے اور روشنی میں ہر نمونے کی تصویر لیں۔ عبارت کی پڑھنے کی صلاحیت، کناروں کا اٹھنا، لیبل کا سرکنا، شکنیں اور مجموعی شکل دیکھیں۔ شفاف فلم پر بیرونی قطرے احتیاط سے ہٹا کر دیکھیں کہ نیچے بلبلے یا دودھیا حصے باقی ہیں یا نہیں۔ خرابی درج کریں اور ضرورت پڑے تو اضافی آزمائش سے وجہ معلوم کریں۔ منظوری سے پہلے لائن پر سینسر، ڈائی کٹنگ اور لائنر سے لیبل کے صحیح الگ ہونے کو چیک کریں۔ پہلے طے کریں کہ کون سی خرابی قابلِ قبول ہے، معائنہ کب کرنا ہے اور ہر حالت میں کتنی بوتلیں دیکھنی ہیں۔ آزمائشی ریکارڈ (CSV) میں ہر بوتل کے ہر معائنے کے لیے الگ قطار رکھیں اور تصاویر ساتھ لگائیں۔ معیار پر پورا اترنے والے نمونے کا کوڈ پیداواری ریفرنس سے جوڑیں۔ نمونہ مانگتے وقت سفید یا شفاف BOPP کی ضرورت، بوتل کا مادہ اور شکل، لیبل لگاتے وقت سطح کی حالت، اطلاق اور استعمال کے درجۂ حرارت اور رول کی پیمائشیں بتائیں۔ دونوں اقسام کا موازنہ چاہیے تو درخواست میں لکھیں۔"
+    ],
+    "ru": [
+      "Белые и прозрачные БОПП-этикетки для охлаждённых бутылок",
+      "Испытайте белую БОПП-плёнку, если нужно скрыть цвет тары и сохранить читаемость текста, или прозрачную, если бутылка или напиток должны оставаться на виду.",
+      "Какую конструкцию испытать первой",
+      "Белую БОПП-плёнку стоит испытать для тёмных бутылок, напитков насыщенного цвета и дизайнов, которым нужен ровный фон. Проверьте укрывистость, контраст, точность цветопередачи и считывание кода. Если нужно оставить бутылку или напиток на виду, испытайте прозрачную БОПП-плёнку. Оцените прозрачность и проверьте, есть ли пузырьки или молочно-белые участки. Убедитесь, что датчик линии распознаёт этикетку. Для прозрачного окна и контрастных надписей или графики испытайте прозрачную плёнку с белой подпечатью. Проверьте совмещение и укрывистость белой краски, прозрачность окна и считывание кода. Для выбранного сочетания лицевого материала, клея и антиадгезионной подложки уточните в техническом паспорте (TDS) минимальную температуру нанесения и диапазон рабочих температур.",
+      "Сравнительное испытание на штатной бутылке",
+      "Возьмите одинаковые бутылки из производственной партии или с тем же материалом, формой и отделкой. Для каждого образца запишите код, партию, артикулы лицевого материала, клея и подложки, макет печати и настройку датчика. В контрольной группе наклейте этикетки на сухие бутылки до охлаждения. Запишите температуру бутылки при нанесении, момент нанесения относительно розлива и запланированное время до помещения в холодильник. Если на линии этикетируют холодные бутылки с конденсатом, запросите материал для этих условий и испытайте его отдельно на второй группе. Воспроизведите холодовую цепь, указав температуру и длительность хранения. Осматривайте каждую бутылку при нанесении, после извлечения из холодильника и после высыхания наружной поверхности. Если при использовании возможны контакт с водой, льдом или повторные циклы охлаждения, включите их в испытание и зафиксируйте воздействие.",
+      "Оценка результатов и данные для запроса образцов",
+      "Фотографируйте образцы под одинаковым углом при одинаковом освещении. Проверяйте читаемость текста, отставание краёв, смещение этикетки, складки и внешний вид. С прозрачной этикетки аккуратно удалите наружные капли, чтобы увидеть, остались ли под плёнкой пузырьки или молочно-белые участки. Запишите обнаруженные дефекты и при необходимости уточните причину дополнительным испытанием. До утверждения материала проверьте датчик линии, высечку и отделение этикетки от подложки при выдаче. Заранее согласуйте допустимые дефекты, время осмотра и число бутылок для каждого условия. В журнале испытаний (CSV) отведите отдельную строку на каждый осмотр каждой бутылки и приложите фотографии. Свяжите код образца, прошедшего испытание, с производственным артикулом. В запросе укажите, нужна ли белая или прозрачная плёнка, материал и форму бутылки, состояние поверхности при нанесении, температуры нанесения и эксплуатации и размеры рулона. Отдельно укажите, если хотите сравнить оба варианта."
+    ],
+    "ko": [
+      "냉장 보관하는 병에 쓸 백색·투명 BOPP 라벨 선택과 시험",
+      "용기 색을 가리고 글자를 선명하게 보이게 하려면 백색 BOPP를, 병이나 내용물이 보이게 하려면 투명 BOPP를 시험하세요. 표면재, 점착제, 이형 라이너의 조합을 실제 병과 라벨 부착 라인에서 검증합니다.",
+      "원하는 외관과 부착 공정에 맞춰 후보를 고르세요",
+      "어두운 병, 진한 색의 음료, 균일한 배경이 필요한 디자인에는 백색 BOPP를 시험하고 은폐력, 대비, 색 재현, 바코드 판독성을 확인합니다. 병이나 음료가 보이게 하려면 투명 BOPP를 시험하고 투명도, 기포, 뿌옇게 보이는 부분, 라인에서의 라벨 감지를 확인합니다. 투명 창을 살리면서 글자와 그래픽의 대비가 필요하면 백색 잉크로 밑인쇄한 투명 BOPP를 시험합니다. 백색 잉크의 인쇄 정합과 은폐력, 창의 투명도, 바코드 판독성을 확인하세요. 후보 제품의 기술자료에서 최저 부착 온도와 사용 온도 범위를 확인합니다. 마른 병에 라벨을 붙인 뒤 냉장하는 조건과 이미 차갑고 결로가 생긴 병에 붙이는 조건을 구분합니다. 후자가 실제 라인에 해당하면 그 조건에 맞는 제품을 요청해 별도로 시험하세요.",
+      "실제 병으로 시험군을 구성하고 냉장 조건을 재현하세요",
+      "생산용과 재질, 모양, 표면 마감이 같은 병을 준비합니다. 샘플마다 코드와 로트, 표면재·점착제·이형 라이너의 품번, 인쇄 디자인과 센서 설정을 기록하세요. 표면이 마른 병을 대조군으로 두고, 부착 시 병 온도, 충전 전후 중 어느 시점에 붙였는지, 부착 후 냉장까지 예정된 시간을 기록합니다. 라인에서 결로가 생긴 찬 병에 붙인다면 실제 조건을 재현한 별도 시험군을 마련하고 결과를 나누어 기록하세요. 냉장 온도와 시간을 기록하고 부착 직후, 냉장에서 꺼낸 직후, 병 표면을 말린 뒤 각각 확인합니다. 실제 사용 중 물이나 얼음에 닿거나 냉장이 반복된다면 해당 조건도 시험에 포함하고 노출 내역을 기록합니다.",
+      "관찰 결과를 기록하고 양산 승인 기준을 적용하세요",
+      "같은 각도와 조명에서 각 샘플을 촬영합니다. 글자 및 코드 판독성, 가장자리 들뜸, 라벨 밀림, 주름과 외관을 확인하세요. 투명 라벨은 병 표면의 물방울을 조심스럽게 닦아 필름 아래에 기포나 뿌연 부분이 남는지 살핍니다. 발견한 결함을 기록하고 추가 시험으로 원인을 확인하세요. 승인 전에 라인의 센서 감지, 다이커팅, 라이너에서 라벨이 분리되어 공급되는 상태를 점검합니다. 결함 허용 기준, 검사 시점, 조건별 검사 병 수를 시험 전에 합의하고, 기준을 충족한 샘플 코드를 양산용 품번과 연결하세요. 냉장 시험 기록표에는 병과 검사 시점마다 한 줄씩 작성하고 사진을 첨부합니다. 샘플 요청 시 백색·투명 중 원하는 BOPP, 병의 재질과 모양, 부착 시 표면 상태, 부착 및 사용 온도, 롤 치수를 알려 주세요. 두 옵션을 모두 비교하려면 요청서에 표시해 주세요."
+    ]
+  },
+  "choose-labelstock": {
+    "de": [
+      "Mutterrollen für Etiketten auswählen – Obermaterial, Klebstoff und Träger",
+      "Beginnen Sie mit der Oberfläche, dem Druckverfahren und den Einsatzbedingungen. Bewerten Sie die drei Schichten gemeinsam, bevor Sie sich für eine Mutterrolle entscheiden.",
+      "Das Obermaterial beeinflusst die Druckqualität und die Flexibilität. Der Klebstoff verbindet das Etikett mit dem Behälter, während der Träger die Verarbeitung und das Spenden unterstützt. Papier eignet sich für viele alltägliche Verpackungsanwendungen. Folie kommt infrage, wenn Feuchtigkeit oder die Anpassung an die Behälterform eine Rolle spielen. Prüfen Sie die Eignung am fertigen Materialverbund.",
+      "Verwenden Sie den tatsächlichen Behälter oder Karton. Erfassen Sie Material, Krümmung, Sauberkeit, Aufbringungs- und Einsatztemperatur. Bedrucken, stanzen und applizieren Sie Muster mit dem vorgesehenen Verfahren. Prüfen Sie die Farbhaftung, den Gitterabzug und das Abheben der Etikettenränder. Wenn sich sowohl Obermaterial als auch Klebstoff ändern, dokumentieren Sie deren Auswirkungen getrennt.",
+      "Geben Sie für ein Angebot die Anwendung, Rollenbreite und -länge, den Rollenkern und die voraussichtliche Menge an. Wenn Klebstoff oder Träger noch offen sind, beschreiben Sie die Aufgabe und stellen Sie ein Muster bereit. Stimmen Sie geeignete Materialaufbauten ab, bevor Sie für die Produktion bestellen."
+    ],
+    "it": [
+      "Come scegliere le bobine madri per etichette – frontale, adesivo e liner",
+      "Parti dalla superficie, dal metodo di stampa e dalle condizioni d’uso. Valuta insieme i tre strati prima di scegliere una bobina madre.",
+      "Il frontale influisce sulla qualità di stampa e sulla flessibilità. L’adesivo fa aderire l’etichetta al contenitore, mentre il liner antiadesivo la sostiene durante la lavorazione e la dispensazione. La carta è adatta a molte applicazioni di imballaggio comuni. Il film è un’opzione quando contano l’umidità o l’adattamento alla forma del contenitore. Valuta la prestazione della struttura finita.",
+      "Usa il contenitore o la scatola di cartone effettivi. Registra materiale, curvatura, pulizia, temperatura di applicazione e temperatura di esercizio. Stampa, fustella e applica i campioni con il processo previsto. Verifica la tenuta dell’inchiostro, lo sfridamento e il sollevamento dei bordi. Se cambi sia il frontale sia l’adesivo, documenta separatamente gli effetti dei due cambiamenti.",
+      "Per un preventivo indica l’uso, la larghezza e la lunghezza della bobina, l’anima e la quantità prevista. Se adesivo o liner sono ancora da definire, descrivi il problema e fornisci un campione. Concorda le strutture da valutare prima di emettere l’ordine di produzione."
+    ],
+    "ur-PK": [
+      "لیبل اسٹاک کے ماسٹر رول کا انتخاب کیسے کریں",
+      "پہلے اس سطح، پرنٹنگ کے طریقے اور استعمال کی شرائط کو دیکھیں جہاں لیبل لگے گا۔ ماسٹر رول منتخب کرنے سے پہلے اس کی تینوں تہوں کو ایک ساتھ جانچیں۔",
+      "لیبل کی اوپری تہہ پرنٹ کے معیار اور لچک پر اثر ڈالتی ہے۔ چپکنے والا مادہ لیبل کو پیک سے جوڑتا ہے اور ریلیز لائنر لیبل بنانے اور مشین سے الگ کر کے لگانے کے عمل میں اسے سہارا دیتا ہے۔ عام پیکنگ کے بہت سے کاموں کے لیے کاغذ مناسب ہے۔ جہاں نمی کا سامنا ہو یا لیبل کو پیک کی شکل کے مطابق بیٹھنا ہو وہاں فلم کو آزمائیں۔ تیار لیبل کی کارکردگی معلوم کرنے کے لیے تینوں تہوں کے امتزاج کو جانچیں۔",
+      "اصل پیک یا کارٹن استعمال کریں۔ اس کا مادہ، خم، سطح کی صفائی، لیبل لگانے کا درجۂ حرارت اور بعد از اطلاق استعمال کا درجۂ حرارت درج کریں۔ نمونوں کو اسی طریقے سے پرنٹ کریں، ڈائی کٹنگ کریں اور لگائیں جو پیداوار میں استعمال ہوگا۔ سیاہی کی گرفت، ڈائی کٹنگ کے بعد فالتو مواد اتارنے اور کناروں کے اٹھنے کو جانچیں۔ اگر اوپری تہہ اور چپکنے والا مادہ دونوں بدل رہے ہوں تو ہر تبدیلی کا ریکارڈ الگ رکھیں۔",
+      "قیمت معلوم کرنے کے لیے استعمال، رول کی چوڑائی اور لمبائی، کور کی تفصیل اور اندازاً مطلوبہ مقدار بتائیں۔ اگر چپکنے والے مادے یا لائنر کا انتخاب باقی ہے تو مسئلہ بیان کریں اور نمونہ دیں۔ پیداواری آرڈر دینے سے پہلے ان امتزاجوں پر اتفاق کریں جنہیں آزمانا ہے۔"
+    ],
+    "ko": [
+      "라벨 원단 점보롤을 고를 때 확인할 표면재·점착제·이형 라이너",
+      "라벨을 붙일 표면과 인쇄 방식, 사용 환경부터 확인하세요. 점보롤을 선택하기 전에 세 층의 조합을 함께 평가합니다.",
+      "표면재는 인쇄 품질과 라벨의 유연성에 영향을 줍니다. 점착제는 라벨을 용기에 붙게 하고, 이형 라이너는 가공과 라벨 공급을 뒷받침합니다. 일반 포장에는 종이 원단을, 습기에 노출되거나 용기 형태에 맞춰 밀착해야 하는 용도에는 필름 원단을 후보로 검토합니다. 완성된 라벨의 성능을 판단하려면 실제 조합을 확인해야 합니다.",
+      "실제로 사용할 용기나 상자를 준비하세요. 재질과 곡률, 표면의 청결 상태, 부착 시 온도와 사용 중 온도를 기록합니다. 실제 공정과 같은 방식으로 샘플을 인쇄하고 다이커팅한 뒤 붙여 봅니다. 잉크 밀착성, 다이커팅 후 여분 원단 제거 상태, 라벨 가장자리 들뜸을 확인하세요. 표면재와 점착제를 함께 바꿀 때는 조합별로 결과를 따로 기록합니다.",
+      "견적을 요청할 때는 용도, 롤 폭과 길이, 지관 규격, 예상 수량을 알려 주세요. 점착제나 이형 라이너가 정해지지 않았다면 해결하려는 문제를 설명하고 샘플을 보내 주세요. 양산용 발주 전에 검토할 조합을 확정합니다."
+    ]
+  },
+  "bopp-vs-pe": {
+    "de": [
+      "BOPP- oder PE-Etiketten – welche Folie passt zu Ihrem Behälter?",
+      "Starre und zusammendrückbare Behälter stellen unterschiedliche Anforderungen an das Etikett. Bewerten Sie Folie, Klebstoff und Behälter als Gesamtsystem.",
+      "BOPP ist eine gängige Wahl für starre Behälter. PE kommt infrage, wenn das Etikett die Verformung des Behälters mitmachen muss. Die Eignung ist für jede Sorte zu prüfen. Foliendicke, Oberflächenbehandlung, Klebstoff, Etikettengröße und Krümmung des Behälters beeinflussen das Ergebnis.",
+      "Bringen Sie Muster auf gefüllten Behältern an und prüfen Sie Vorderseite und Ecken. Drücken Sie flexible Flaschen wiederholt zusammen. Achten Sie auf Falten, abstehende Ränder, Risse in der Druckfarbe und die Rückstellung nach dem Zusammendrücken. Wenn Feuchtigkeit eine Rolle spielt, bilden Sie auch die tatsächlichen Einsatzbedingungen nach. Halten Sie Etikettengröße, Anpressdruck und Prüfzeitpunkte für alle Muster gleich.",
+      "Geben Sie das Behältermaterial, seine Verformbarkeit, die Etikettenmaße, die gewünschte weiße oder transparente Ausführung und das Druckverfahren an. Wirft ein vorhandenes BOPP-Etikett Falten, bewahren Sie das fehlerhafte Muster auf und ermitteln Sie die Ursache vor dem Wechsel zu PE."
+    ],
+    "it": [
+      "Etichette in BOPP o PE – quale film scegliere per il tuo contenitore?",
+      "I contenitori rigidi e quelli comprimibili sottopongono l’etichetta a sollecitazioni diverse. Valuta insieme film, adesivo e contenitore.",
+      "Il BOPP è una scelta frequente per i contenitori rigidi. Il PE è un’opzione quando l’etichetta deve seguire la deformazione del contenitore. Verifica l’idoneità di ogni grado. Spessore del film, trattamento superficiale, adesivo, dimensioni dell’etichetta e curvatura del contenitore incidono sul risultato.",
+      "Applica i campioni sui contenitori pieni ed esamina il fronte e gli angoli. Comprimi più volte i flaconi flessibili e valuta grinze, sollevamento dei bordi, screpolature dell’inchiostro e ritorno alla forma iniziale. Se l’umidità è rilevante, riproduci anche l’ambiente d’uso effettivo. Mantieni costanti le dimensioni dell’etichetta, la pressione di applicazione e i tempi di osservazione.",
+      "Indica il materiale del contenitore, se si deforma, le dimensioni dell’etichetta, la finitura bianca o trasparente e il metodo di stampa. Se un’etichetta in BOPP già in uso si increspa, conserva il campione difettoso e individua la causa prima di passare al PE."
+    ],
+    "ur-PK": [
+      "BOPP یا PE لیبل، آپ کے پیک کے لیے کون سی فلم موزوں ہے؟",
+      "سخت اور دبانے سے شکل بدلنے والے پیک میں لیبل کی ضروریات مختلف ہوتی ہیں۔ فلم، چپکنے والے مادے اور پیک کو ایک ساتھ جانچیں۔",
+      "سخت پیک کے لیے BOPP ایک عام انتخاب ہے۔ جہاں لیبل کو پیک کی بدلتی ہوئی شکل کے ساتھ ڈھلنا ہو وہاں PE کو آزمایا جا سکتا ہے۔ ہر گریڈ کی موزونیت الگ سے جانچیں۔ فلم کی موٹائی، سطح کی ٹریٹمنٹ، چپکنے والا مادہ، لیبل کا سائز اور پیک کا خم سب نتیجے پر اثر ڈالتے ہیں۔",
+      "نمونہ لیبل بھرے ہوئے پیک پر لگائیں اور سامنے کی سطح اور کونے دیکھیں۔ لچک دار بوتل کو کئی بار دبائیں اور دیکھیں کہ شکنیں پڑتی ہیں، کنارے اٹھتے ہیں، سیاہی میں دراڑیں آتی ہیں یا دباؤ چھوڑنے پر لیبل اپنی شکل بحال کرتا ہے۔ اگر نمی اہم ہے تو نمونوں کو حقیقی استعمال کے ماحول میں بھی آزمائیں۔ تمام نمونوں کے لیے لیبل کا سائز، لگانے کا دباؤ اور معائنے کے اوقات یکساں رکھیں۔",
+      "پیک کا مادہ، اس کی لچک، لیبل کی پیمائش، سفید یا شفاف شکل کی ضرورت اور پرنٹنگ کا طریقہ بتائیں۔ اگر موجودہ BOPP لیبل پر شکنیں پڑ رہی ہیں تو خراب نمونہ محفوظ رکھیں اور PE پر جانے سے پہلے وجہ معلوم کریں۔"
+    ],
+    "ko": [
+      "BOPP와 PE 라벨 중 어떤 필름이 용기에 맞을까요?",
+      "단단한 용기와 손으로 눌러 쓰는 용기에는 서로 다른 라벨 특성이 필요합니다. 필름, 점착제, 용기를 한 조합으로 비교하세요.",
+      "단단한 용기에는 BOPP를, 용기의 변형을 따라가야 하는 라벨에는 PE를 우선 검토할 수 있습니다. 같은 필름이라도 제품별 적합성은 시험으로 확인하세요. 필름 두께, 표면 처리, 점착제, 라벨 크기, 용기 곡률에 따라 결과가 달라집니다.",
+      "내용물을 채운 용기에 샘플을 붙여 앞면과 모서리를 확인하세요. 유연한 병은 반복해서 눌렀다가 놓으면서 주름, 가장자리 들뜸, 잉크 갈라짐, 라벨이 원래 형태로 돌아오는 상태를 확인합니다. 습기에 노출되는 용도라면 실제 사용 환경도 재현하세요. 샘플 간 라벨 크기, 부착 압력, 관찰 시점을 동일하게 맞춥니다.",
+      "용기의 재질과 유연성, 라벨 치수, 백색 또는 투명 여부, 인쇄 방식을 알려 주세요. 기존 BOPP 라벨에 주름이 생겼다면 문제가 발생한 샘플을 보관하고, 원인을 확인한 뒤 PE로 바꿀지 결정하세요."
+    ]
+  },
+  "thermal-vs-semigloss": {
+    "de": [
+      "Thermodirektpapier oder seidenmattes Papier für Versand- und Produktetiketten?",
+      "Klären Sie zuerst, welcher Drucker zum Einsatz kommt und wie lange die Angaben lesbar bleiben müssen. Vergleichen Sie dann die gewünschte Optik und die Anforderungen an die Verarbeitung.",
+      "Beim Thermodirektdruck entsteht das Druckbild in einer wärmeempfindlichen Schicht ohne Farbband. Seidenmatt gestrichenes Papier eignet sich für bedruckte Produktgrafiken. Variable Daten im Thermotransferdruck erfordern eine passende Oberfläche und ein geeignetes Farbband. Stimmen Sie die Druckereinstellungen für einen aussagekräftigen Vergleich auf das jeweilige Material ab.",
+      "Prüfen Sie bei Versandetiketten die Randschärfe der Barcodes und testen Sie ihre Lesbarkeit mit einem Scanner. Prüfen Sie bei Produktetiketten zusätzlich Farbe, kleine Schrift und Abriebfestigkeit. Berücksichtigen Sie Lichteinwirkung, Wärme oder Feuchtigkeit entsprechend der tatsächlichen Anwendung. Bewahren Sie die Muster auf und dokumentieren Sie die Prüfbedingungen, damit Sie die Ergebnisse auch nach dem Druck beurteilen können.",
+      "Geben Sie Druckermodell, Druckverfahren, Etikettengröße, erforderliche Lesedauer und Einsatzumgebung an. Wenn Sie ein Farbband verwenden, nennen Sie den Typ oder legen Sie ein vorhandenes Muster bei. So lassen sich Papier, Farbband und Druckereinstellungen gemeinsam bewerten."
+    ],
+    "it": [
+      "Carta termica diretta o semilucida per etichette di spedizione e di prodotto?",
+      "Parti dalla stampante e dalla durata di leggibilità richiesta. Confronta poi l’aspetto e i requisiti di lavorazione.",
+      "La stampa termica diretta forma l’immagine su uno strato termosensibile senza nastro. La carta patinata semilucida è adatta alla grafica delle etichette di prodotto. La stampa di dati variabili a trasferimento termico richiede una superficie e un nastro compatibili. Per ottenere un confronto significativo, regola la stampante per ciascun materiale.",
+      "Per le etichette di spedizione verifica la definizione dei codici a barre e la lettura con lo scanner. Per le etichette di prodotto controlla anche i colori, i caratteri piccoli e la resistenza all’abrasione. Valuta l’esposizione a luce, calore o umidità nelle condizioni d’uso effettive. Conserva i campioni e i dati delle prove per valutare i risultati anche dopo la stampa.",
+      "Indica il modello della stampante, il metodo di stampa, le dimensioni dell’etichetta, il periodo in cui i dati devono restare leggibili e l’ambiente d’uso. Se usi un nastro, specifica il tipo o fornisci un campione già in uso per valutare insieme carta, nastro e impostazioni."
+    ],
+    "ur-PK": [
+      "شپنگ اور مصنوعات کے لیبل کے لیے ڈائریکٹ تھرمل یا نیم چمک دار کاغذ؟",
+      "پہلے پرنٹر اور وہ مدت دیکھیں جس تک معلومات کا پڑھا جانا ضروری ہے۔ پھر لیبل کی شکل اور تیاری کی ضروریات کا موازنہ کریں۔",
+      "ڈائریکٹ تھرمل پرنٹنگ میں ربن کے بغیر حرارت سے حساس تہہ پر تصویر بنتی ہے۔ نیم چمک دار کوٹیڈ کاغذ مصنوعات کے گرافکس پرنٹ کرنے کے لیے موزوں ہے۔ تھرمل ٹرانسفر سے ہر لیبل پر بدلنے والی معلومات چھاپنے کے لیے مناسب سطح اور ہم آہنگ ربن درکار ہیں۔ بامعنی موازنے کے لیے دونوں مواد کو ان کی اپنی مناسب پرنٹر سیٹنگز پر آزمائیں۔",
+      "شپنگ لیبل پر بارکوڈ کی چھپائی اور اسکین ہونے کی صلاحیت جانچیں۔ مصنوعات کے لیبل کے لیے رنگ، باریک عبارت اور رگڑ کے اثرات بھی دیکھیں۔ اصل استعمال کے مطابق روشنی، گرمی یا نمی کی زد میں آنے کے اثرات جانچیں۔ نمونے سنبھال کر رکھیں اور آزمائش کی شرائط درج کریں تاکہ نتیجے کا اندازہ تازہ پرنٹ سے آگے بھی لگایا جا سکے۔",
+      "پرنٹر کا ماڈل، پرنٹنگ کا طریقہ، لیبل کا سائز، وہ مدت جس تک معلومات پڑھنے کے قابل رہنی چاہییں، اور استعمال کا ماحول بتائیں۔ اگر ربن استعمال کرتے ہیں تو اس کی قسم یا موجودہ نمونہ بھی دیں تاکہ کاغذ، ربن اور سیٹنگز ایک ساتھ جانچی جا سکیں۔"
+    ],
+    "ko": [
+      "배송·상품 라벨에는 감열지와 반광택 코팅지 중 무엇이 맞을까요?",
+      "프린터 종류와 표시 정보의 판독이 필요한 기간부터 확인하세요. 그다음 외관과 가공 요건을 비교합니다.",
+      "직접 감열 인쇄는 리본 없이 열에 반응하는 층에 이미지를 형성합니다. 반광택 코팅지는 상품 라벨의 그래픽 인쇄에 사용할 수 있습니다. 열전사 방식으로 가변 정보를 인쇄할 때는 인쇄면과 리본의 적합성을 확인해야 합니다. 각 재료에 맞는 프린터 설정을 사용해 인쇄 결과를 비교하세요.",
+      "배송 라벨은 바코드의 선명도와 스캔 상태를 확인하세요. 상품 라벨은 색상, 작은 글자의 판독성, 내마모성도 확인합니다. 실제 사용 환경에 맞춰 빛, 열, 습기 노출의 영향을 평가하세요. 인쇄 직후 상태를 확인한 뒤 샘플과 시험 조건을 기록해 후속 관찰에 활용합니다.",
+      "프린터 모델, 인쇄 방식, 라벨 크기, 정보가 읽혀야 하는 기간, 사용 환경을 알려 주세요. 리본을 사용한다면 종류를 알려 주거나 기존 샘플을 보내 주세요. 종이, 리본, 인쇄 설정을 함께 평가할 수 있습니다."
+    ]
+  },
+  "woodfree-a-d": {
+    "de": [
+      "Holzfreie Etikettenmaterialien A–D vergleichen und bemustern",
+      "A–D bezeichnen die Materialkombinationen auf dieser Website. Diese Einteilung gilt nur für dieses Angebot. Die Spezifikationen der einzelnen Optionen stehen in der aktuellen Vergleichstabelle.",
+      "Treffen Sie die Auswahl anhand eines Vergleichs der drei Schichten. Prüfen Sie Obermaterial, Klebstoffschicht und Träger jeweils einzeln. Auch bei höherem Klebstoffauftragsgewicht hängt die Eignung von der jeweiligen Oberfläche ab. Bewerten Sie Klebstofftyp, Untergrund, Aufbringungsbedingungen und Verarbeitbarkeit gemeinsam.",
+      "Wählen Sie zwei oder drei Kandidaten aus. Vergleichen Sie sie auf Oberflächen aus derselben Charge, mit gleichen Etikettenmaßen und identischen Aufbringungsverfahren. Erfassen Sie das Ergebnis direkt nach der Applikation, abstehende oder abgelöste Etiketten nach den vereinbarten Zeitabständen, die Stanzqualität, den Gitterabzug und austretenden Klebstoff. Ändern Sie jeweils nur eine wesentliche Prüfbedingung.",
+      "Wählen Sie eine Option in der Tabelle A–D und öffnen Sie die Musterseite. Geben Sie Anwendung, Oberfläche, Druckverfahren und Prüffrage an. Laden Sie das Formular herunter. Kontaktieren Sie uns anschließend, um die Anfrage einzureichen und einen möglichen Versand abzustimmen."
+    ],
+    "it": [
+      "Come confrontare e provare i materiali autoadesivi in carta senza legno A–D",
+      "Le lettere da A a D identificano le combinazioni di questo sito. La classificazione vale solo per questa gamma. Consulta la tabella comparativa aggiornata per le specifiche di ciascuna opzione.",
+      "Per scegliere il materiale, confronta separatamente il frontale, lo strato adesivo e il liner. Anche con una grammatura maggiore dell’adesivo, l’idoneità dipende dalla superficie. Valuta insieme il tipo di adesivo, il supporto di applicazione, le condizioni di posa e la lavorabilità.",
+      "Seleziona due o tre materiali. Confrontali su superfici dello stesso lotto, con etichette di dimensioni uguali e lo stesso metodo di applicazione. Registra il risultato iniziale, il sollevamento dei bordi o il distacco agli intervalli concordati, l’esito della fustellatura e dello sfridamento e le eventuali fuoriuscite di adesivo. Cambia una sola condizione principale alla volta.",
+      "Scegli un’opzione nella tabella A–D e apri la pagina dei campioni. Inserisci l’uso, la superficie, il metodo di stampa e l’aspetto da verificare. Scarica il modulo e contattaci per inviare la richiesta e concordare l’eventuale spedizione."
+    ],
+    "ur-PK": [
+      "وُڈ فری لیبل اسٹاک کے A–D آپشنز کا موازنہ اور نمونہ آزمائش",
+      "A–D اس ویب سائٹ پر دستیاب مختلف امتزاجوں کے شناختی حروف ہیں۔ ہر آپشن کی تفصیل کے لیے موجودہ تقابلی جدول دیکھیں۔",
+      "حرف یا مجموعی وزن سے فیصلہ کرنے کے بجائے اوپری تہہ، چپکنے والی تہہ اور لائنر کا الگ الگ موازنہ کریں۔ چپکنے والی تہہ کا زیادہ فی مربع میٹر وزن ہر سطح کے لیے موزونیت کی ضمانت نہیں دیتا۔ چپکنے والے مادے کی قسم، لگانے کی سطح و حالات اور لیبل کی تیاری کے دوران کارکردگی کو ایک ساتھ دیکھیں۔",
+      "دو یا تین ممکنہ آپشن منتخب کریں۔ ایک ہی بیچ سے لی گئی سطحوں پر یکساں سائز کے لیبل ایک ہی طریقے سے لگائیں۔ ابتدائی نتیجہ درج کریں، پھر طے شدہ وقفوں پر دیکھیں کہ کنارے اٹھتے ہیں یا لیبل اترتا ہے۔ ڈائی کٹنگ، فالتو مواد اتارنے اور چپکنے والے مادے کے رساؤ کا نتیجہ بھی لکھیں۔ ایک وقت میں ایک بنیادی شرط بدلیں۔",
+      "A–D کے جدول سے آپشن منتخب کر کے نمونے والا صفحہ کھولیں۔ لیبل کا استعمال، لگانے کی سطح، پرنٹنگ کا طریقہ اور وہ سوال درج کریں جسے آزمائش میں جانچنا ہے۔ درخواست کا فارم ڈاؤن لوڈ کرنے کے بعد ہم سے رابطہ کر کے اگلا قدم طے کریں۔ درخواست جمع کرانے اور نمونہ بھجوانے کے لیے علیحدہ تصدیق درکار ہے۔"
+    ],
+    "ko": [
+      "비도공 모조지 라벨 원단 A~D 비교와 샘플 신청 방법",
+      "A~D는 이 사이트에서 제공하는 재료 조합에 붙인 고유 코드입니다. 각 조합의 세부 사양은 최신 비교표에서 확인하고 품질은 실제 용도에 맞춰 평가하세요.",
+      "조합 코드와 총중량을 참고하고, 표면재와 점착제 층, 이형 라이너의 특성을 각각 비교하세요. 점착제 도포량이 많더라도 부착면에 따라 적합성이 달라질 수 있습니다. 점착제 종류, 부착면, 부착 조건, 가공 성능을 함께 평가하세요.",
+      "후보를 두세 가지 고르세요. 같은 배치의 부착 대상에 크기가 같은 라벨을 동일한 방식으로 붙여 비교합니다. 부착 직후 상태와 정해 둔 시간 간격에 따른 가장자리 들뜸 또는 탈락을 기록하세요. 다이커팅, 여분 원단 제거, 가장자리 점착제 배어 나옴도 기록합니다. 주요 조건은 한 번에 하나씩 바꿉니다.",
+      "A~D 비교표에서 조합을 고르고 샘플 페이지를 여세요. 용도, 부착면, 인쇄 방식, 시험에서 확인할 내용을 입력합니다. 요청서를 내려받은 뒤 별도로 연락해 샘플 요청을 접수하고 발송 일정을 확인하세요."
+    ]
+  },
+  "label-adhesion-troubleshooting": {
+    "de": [
+      "Abstehende Ränder, Falten oder schlechte Haftung – was zuerst prüfen?",
+      "Zu geringer Klebstoffauftrag ist eine von mehreren möglichen Ursachen für Haftungsprobleme. Halten Sie vor einer Materialänderung fest, wann und wo der Fehler auftritt.",
+      "Prüfen Sie, ob Staub, Öl oder Feuchtigkeit auf der Oberfläche vorhanden sind. Kontrollieren Sie anschließend Temperatur und Anpressdruck beim Etikettieren. Erfassen Sie getrennt, ob sich die Ränder sofort abheben, nach der Abfüllung Falten entstehen oder sich Etiketten bei der Lagerung ablösen. Je nach Fehlerbild sind unterschiedliche Prüfungen sinnvoll.",
+      "Vergleichen Sie ein sauberes Muster mit dem Ergebnis unter den ursprünglichen Bedingungen. Notieren Sie Etikettenmaße, Behälterkrümmung, Aufbringungsgeschwindigkeit, Materialcharge und Prüfzeitpunkte. Drücken Sie flexible Behälter wiederholt zusammen. Wenn Sie Klebstofftyp oder Auftragsgewicht ändern, prüfen Sie neben der Anfangshaftung auch die Stanzung, den Gitterabzug und austretenden Klebstoff an den Rändern.",
+      "Senden Sie eine Übersichtsaufnahme, ein Detailfoto, die Zeit bis zum Auftreten des Fehlers und die verfügbaren Materialangaben. Bewahren Sie unbenutztes Material und fehlerhafte Muster auf. Damit lassen sich Handhabungsprobleme, Unterschiede in der Oberfläche und ein anpassungsbedürftiger Materialaufbau besser unterscheiden."
+    ],
+    "it": [
+      "Bordi sollevati, grinze o scarsa adesione – cosa controllare per primo?",
+      "Una quantità insufficiente di adesivo è una delle possibili cause. Annota quando e dove si manifesta il problema prima di cambiare la struttura.",
+      "Verifica la presenza di polvere, olio e umidità sulla superficie, quindi controlla temperatura e pressione di applicazione. Registra separatamente il sollevamento immediato dei bordi, le grinze dopo il riempimento e il distacco durante lo stoccaggio. Ogni tipo di difetto può richiedere verifiche diverse.",
+      "Confronta un campione pulito con il risultato ottenuto nelle condizioni originali. Registra le dimensioni dell’etichetta, la curvatura del contenitore, la velocità di applicazione, il lotto del materiale e i tempi di osservazione. Comprimi più volte i contenitori flessibili. Se cambi il tipo o la grammatura dell’adesivo, verifica anche fustellatura, sfridamento e fuoriuscita di adesivo dai bordi, oltre alla presa iniziale.",
+      "Invia una foto d’insieme, un dettaglio, il tempo trascorso prima della comparsa del difetto e le informazioni disponibili sul materiale. Conserva il materiale inutilizzato e i campioni difettosi. Servono a distinguere i problemi di manipolazione, le variazioni della superficie e i casi in cui occorre modificare la struttura."
+    ],
+    "ur-PK": [
+      "لیبل کے کنارے اٹھیں، شکنیں پڑیں یا گرفت کم ہو تو پہلے کیا دیکھیں؟",
+      "گوند کی مقدار کے ساتھ دوسری ممکنہ وجوہات بھی دیکھیں۔ لیبل کی ساخت بدلنے سے پہلے درج کریں کہ خرابی کب اور کہاں ظاہر ہوئی۔",
+      "دیکھیں کہ سطح پر گرد، تیل یا نمی تو نہیں۔ پھر لیبل لگانے کا درجۂ حرارت اور دباؤ جانچیں۔ لگاتے ہی کنارے اٹھنے، پیک بھرنے کے بعد شکنیں پڑنے اور ذخیرہ کرنے کے دوران لیبل اترنے کو الگ الگ درج کریں۔ ہر طرح کی خرابی کی جانچ کا طریقہ مختلف ہو سکتا ہے۔",
+      "صاف سطح پر لگائے گئے نمونے کا اصل حالات والے نمونے سے موازنہ کریں۔ لیبل کا سائز، پیک کا خم، لیبل لگانے کی رفتار، مواد کا بیچ اور معائنے کے اوقات درج کریں۔ لچک دار پیک کو بار بار دبائیں۔ چپکنے والے مادے کی قسم یا اس کی تہہ کا فی مربع میٹر وزن بدلیں تو ابتدائی گرفت کے علاوہ ڈائی کٹنگ، فالتو مواد اتارنے اور کناروں سے مادہ رسنے کو بھی جانچیں۔",
+      "ایک تصویر جس میں پورا پیک نظر آئے، ایک قریب سے لی گئی تصویر، خرابی ظاہر ہونے تک کا وقت اور مواد کی دستیاب تفصیل بھیجیں۔ بچا ہوا غیر استعمال شدہ مواد اور خراب نمونے محفوظ رکھیں۔ ان سے معلوم کرنے میں مدد ملتی ہے کہ مسئلہ ہینڈلنگ کا ہے، سطح کے فرق کا ہے یا لیبل کی ساخت میں تبدیلی کی ضرورت ہے۔"
+    ],
+    "ko": [
+      "라벨이 들뜨거나 주름지거나 잘 붙지 않을 때 먼저 확인할 사항",
+      "점착제 도포량을 포함해 여러 원인을 검토하세요. 재료 조합을 바꾸기 전에 문제가 언제, 어디에서 나타나는지 기록합니다.",
+      "먼저 부착면에 먼지, 기름기, 수분이 있는지 확인한 뒤 온도와 부착 압력을 점검하세요. 부착 직후의 가장자리 들뜸, 내용물을 채운 뒤 생긴 주름, 보관 중 탈락을 구분하세요. 증상이 나타나는 시점과 모양에 따라 조사할 항목이 달라질 수 있습니다.",
+      "깨끗한 부착면에서의 결과를 문제가 발생한 기존 조건과 비교하세요. 라벨 치수, 용기 곡률, 부착 속도, 원단 로트, 관찰 시점을 기록합니다. 유연한 용기는 반복해서 눌러 봅니다. 점착제 종류나 도포량을 바꿀 때는 초기 점착력과 함께 다이커팅, 여분 원단 제거, 가장자리 점착제 배어 나옴을 확인하세요.",
+      "전체 사진, 문제 부위의 근접 사진, 문제가 생기기까지 걸린 시간, 확인 가능한 재료 정보를 보내 주세요. 미사용 원단과 문제가 발생한 샘플은 보관하세요. 작업 조건, 부착면의 편차, 재료 조합 중 어느 부분을 조정해야 하는지 판단하는 데 도움이 됩니다."
+    ]
+  },
+  "master-roll-quotation": {
+    "de": [
+      "Welche Angaben braucht ein Angebot für Etikettenmaterial auf Mutterrollen?",
+      "Eine klare Anfrage verringert Rückfragen. Nennen Sie bekannte Vorgaben und beschreiben Sie die Anwendung, wenn Einzelheiten noch offen sind.",
+      "Geben Sie Obermaterial, Klebstoffanforderungen, Träger, Rollenbreite, Länge oder Außendurchmesser, Rollenkern, Menge und Bestimmungsort an. Länge und Außendurchmesser sind eigenständige Grenzwerte. Wenn die Anlage einen der beiden Werte begrenzt, geben Sie beide an. Stimmen Sie Toleranzen, Klebestellen und Verpackung vor der Bestellung ab.",
+      "Ergänzen Sie die Druckanlage, den Verarbeitungsprozess, die zu etikettierende Oberfläche und die Einsatzumgebung. Wenn Sie ein Material ersetzen möchten, stellen Sie ein vorhandenes Muster bereit und beschreiben Sie das zu lösende Problem. Führen Sie bei einer neuen Anwendung einen Kleinversuch durch und dokumentieren Sie die Abnahmekriterien, bevor Sie den Materialaufbau für die Produktion festlegen.",
+      "Listen Sie die benötigten Unterlagen sowie das genaue Produkt und die Anwendung auf, für die sie gelten sollen. Lassen Sie die Verfügbarkeit bestätigen. Lieferzeit, Mindestmenge und Transportmodalitäten richten sich nach dem Angebot. Auf der Musterseite können Sie ein Anfrageformular zum Download erstellen. Kontaktieren Sie uns anschließend zur Bestätigung."
+    ],
+    "it": [
+      "Quali dati servono per un preventivo sulle bobine madri per etichette?",
+      "Una richiesta chiara riduce la necessità di ulteriori chiarimenti. Indica le specifiche già note e descrivi l’uso quando alcuni dettagli sono ancora da definire.",
+      "Specifica il frontale, i requisiti dell’adesivo, il liner, la larghezza della bobina, la lunghezza o il diametro esterno, l’anima, la quantità e la destinazione. Lunghezza e diametro rappresentano vincoli distinti. Se l’impianto pone un limite a uno dei due, indica entrambi. Concorda tolleranze, giunte e imballaggio prima dell’ordine.",
+      "Aggiungi l’attrezzatura di stampa, il processo di lavorazione, la superficie di applicazione e l’ambiente d’uso. Per sostituire un materiale, fornisci un campione in uso e descrivi il problema da risolvere. Per una nuova applicazione, esegui una prova su piccola scala e registra i criteri di accettazione prima di definire la struttura da usare in produzione.",
+      "Elenca i documenti richiesti, il prodotto preciso e l’uso che devono coprire. Chiedi conferma della loro disponibilità. Tempi di consegna, quantità minima e modalità di trasporto dipendono dal preventivo. La pagina dei campioni permette di preparare e scaricare il modulo di richiesta. Dopo averlo scaricato, contattaci per conferma."
+    ],
+    "ur-PK": [
+      "لیبل اسٹاک کے ماسٹر رول کی قیمت کے لیے کون سی معلومات درکار ہیں؟",
+      "واضح درخواست سے بار بار سوال کرنے کی ضرورت کم ہوتی ہے۔ معلوم تفصیلات درج کریں اور جہاں انتخاب باقی ہو وہاں لیبل کا استعمال بیان کریں۔",
+      "اوپری تہہ، چپکنے والے مادے کی ضروریات، لائنر، رول کی چوڑائی، لمبائی یا بیرونی قطر، کور، مقدار اور منزل بتائیں۔ لمبائی اور قطر کی حدیں الگ ہیں۔ اگر مشین دونوں میں سے کسی ایک کو محدود کرتی ہے تو دونوں پیمائشیں دیں۔ آرڈر سے پہلے پیمائش میں قابلِ قبول فرق، رول کے جوڑ اور پیکنگ طے کریں۔",
+      "پرنٹنگ مشین، لیبل کی تیاری کا طریقہ، لگانے کی سطح اور استعمال کا ماحول بھی بتائیں۔ متبادل مواد چاہیے تو موجودہ نمونہ اور حل طلب مسئلہ بتائیں۔ نئے استعمال کے لیے چھوٹے پیمانے پر آزمائش کریں اور پیداواری ساخت طے کرنے سے پہلے قابلِ قبول نتیجے کے معیار درج کریں۔",
+      "درکار دستاویزات، ان میں شامل مخصوص پروڈکٹ اور اس کا استعمال درج کریں۔ ان دستاویزات کی دستیابی کی تصدیق ضروری ہے۔ تیاری اور فراہمی کی مدت، کم از کم مقدار اور نقل و حمل کا انتظام قیمت کی پیشکش پر منحصر ہے۔ نمونے والے صفحے سے درخواست کا فارم ڈاؤن لوڈ کریں اور اس کی تصدیق کے لیے ہم سے رابطہ کریں۔"
+    ],
+    "ko": [
+      "라벨 원단 점보롤 견적에 필요한 정보",
+      "확정된 규격을 알려 주고, 아직 정해지지 않은 부분은 라벨을 어디에 어떻게 쓸지 설명해 주세요. 처음부터 용도를 공유하면 추가 확인을 줄일 수 있습니다.",
+      "표면재, 점착제 요구 사항, 이형 라이너, 롤 폭, 길이 또는 외경, 지관 규격, 수량, 납품 지역을 알려 주세요. 길이와 외경은 별개의 제한 조건입니다. 설비가 어느 한쪽을 제한한다면 두 항목을 모두 명시하세요. 공차, 원단 이음부, 포장 방식은 발주 전에 협의합니다.",
+      "인쇄 장비와 가공 공정, 라벨 부착면, 사용 환경도 알려 주세요. 기존 원단의 대체품을 찾는 경우 현재 샘플과 해결할 문제를 함께 보내 주세요. 새 용도라면 소량 시험을 진행하고 합격 기준을 기록한 뒤 양산에 사용할 재료 조합을 정하세요.",
+      "필요한 서류와 그 서류가 적용되어야 할 제품 및 용도를 정확히 알려 주세요. 발급 가능 여부는 확인이 필요합니다. 납기, 최소 주문 수량, 운송 조건은 견적에 따라 달라집니다. 샘플 페이지에서 요청서를 작성해 내려받은 뒤 연락하여 내용을 확인해 주세요."
+    ]
+  }
+}
