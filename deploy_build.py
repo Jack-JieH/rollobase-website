@@ -60,4 +60,6 @@ from search_discovery import apply_search_discovery
 apply_search_discovery(dist, os.environ['SITE_ORIGIN'])
 from news_library import apply_news_library
 page_count += apply_news_library(dist, os.environ['SITE_ORIGIN'])
+from brand_layout import apply_brand_layout
+apply_brand_layout(dist)
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])

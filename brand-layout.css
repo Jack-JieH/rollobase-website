@@ -1,0 +1,231 @@
+/* Shared palette and full-width section banners. */
+:root {
+  --cream: #f7f3e9;
+  --forest: #1f3b2c;
+  --gold: #c9a227;
+  --charcoal: #242620;
+  --surface: color-mix(in srgb, var(--cream) 45%, white);
+  --sand: color-mix(in srgb, var(--cream) 90%, var(--forest));
+  --ink: var(--charcoal);
+  --teal: var(--forest);
+  --paper: var(--cream);
+  --orange: var(--gold);
+  --sun: var(--gold);
+  --green: var(--sand);
+  --line: color-mix(in srgb, var(--forest) 23%, var(--cream));
+  --control-line: color-mix(in srgb, var(--forest) 63%, var(--cream));
+  --muted: color-mix(in srgb, var(--charcoal) 81%, var(--cream));
+  --site-font: system-ui, 'PingFang TC', 'Noto Sans', sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+}
+
+.unified-site {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--site-font);
+}
+
+.unified-site header { background: var(--cream); }
+.unified-site header .topline { min-height: 76px; }
+.unified-site header .brand { color: var(--forest); }
+.unified-site .nav-band { background: var(--forest); border-block-start: 1px solid var(--line); }
+.unified-site .nav-band nav { gap: clamp(16px, 2.5vw, 38px); min-height: 55px; }
+.unified-site .nav-band a {
+  padding-block: 15px 12px;
+  border-block-end: 3px solid transparent;
+  color: var(--cream);
+}
+.unified-site .nav-band a:hover,
+.unified-site .nav-band a[aria-current="page"] {
+  border-block-end-color: var(--gold);
+  color: var(--cream);
+  text-decoration: none;
+}
+
+.unified-site .brand-page { width: 100%; max-width: none; margin: 0; }
+.brand-page > .layout { padding-block-start: clamp(24px, 3vw, 40px); }
+.brand-page > .breadcrumb { padding-block: 20px 0; }
+.brand-page > .breadcrumb + .layout { padding-block-start: 18px; }
+
+.brand-banner {
+  --banner-image: url('/photos/paper-roll-detail.jpg');
+  --photo-position: 75% 56%;
+  --shade-direction: 90deg;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  align-items: center;
+  margin: 0;
+  min-height: clamp(235px, 22vw, 345px);
+  border-block-end: 4px solid var(--gold);
+  background: var(--forest);
+  color: var(--cream);
+}
+
+.brand-banner--home { min-height: clamp(340px, 34vw, 510px); }
+.brand-banner--catalog { --banner-image: url('/photos/jumbo-coated.webp'); --photo-position: 55% 53%; }
+.brand-banner--news { --banner-image: url('/photos/color-bottles.jpg'); --photo-position: 62% 63%; }
+.brand-banner--company { --photo-position: 80% 45%; }
+
+.brand-banner::before,
+.brand-banner::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
+.brand-banner::before {
+  z-index: -2;
+  inset-inline-start: 36%;
+  background: var(--banner-image) var(--photo-position) / cover no-repeat;
+}
+.brand-banner::after {
+  z-index: -1;
+  background: linear-gradient(var(--shade-direction), var(--forest) 32%, #1f3b2cf5 44%, #1f3b2c99 61%, #24262018 100%);
+}
+[dir="rtl"] .brand-banner { --shade-direction: 270deg; }
+
+.brand-banner-content { padding-block: clamp(27px, 4vw, 60px); }
+.brand-banner-content > :is(h1, p, .hero-actions) { max-width: min(650px, 59%); }
+.unified-site .brand-banner h1 {
+  margin: 0 0 .35em;
+  padding: 0;
+  border: 0;
+  color: var(--cream);
+  font-size: clamp(2rem, 4.05vw, 4.45rem);
+  font-weight: 760;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.unified-site .brand-banner--home h1 { font-size: clamp(2.3rem, 5vw, 5.15rem); }
+.brand-banner p { margin: .9em 0 0; font-size: clamp(1rem, 1.2vw, 1.135rem); line-height: 1.7; text-wrap: pretty; }
+.brand-banner .eyebrow {
+  margin: 0 0 .9rem;
+  color: var(--gold);
+  font-size: .8rem;
+  letter-spacing: .09em;
+}
+.brand-banner .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin-top: 1.6rem; }
+.unified-site .brand-banner .hero-actions .button {
+  border: 1px solid var(--cream);
+  background: transparent;
+  color: var(--cream);
+}
+.unified-site .brand-banner .hero-actions .button-outline {
+  border-color: var(--gold);
+  background: var(--gold);
+  color: var(--charcoal);
+}
+.unified-site .brand-banner .hero-actions .button:hover { border-color: var(--cream); background: var(--cream); color: var(--forest); }
+.brand-banner .hero-quote { display: inline-flex; align-items: center; min-height: 44px; color: var(--cream); text-decoration: underline; text-underline-offset: .25em; }
+
+/* Use the same navigation, card and form surfaces across locales. */
+.unified-site .category-menu,
+.unified-site .language-picker summary,
+.unified-site .language-options,
+.unified-site .finder-card,
+.unified-site .site-photo-card,
+.unified-site .appcard,
+.unified-site .news-card { background: var(--surface); border-color: var(--line); }
+.unified-site .category-menu > details > summary,
+.unified-site .category-menu a:hover,
+.unified-site .language-picker .language-options a:hover,
+.unified-site .language-picker .language-options a[aria-current="page"] { background: var(--sand); }
+.unified-site .category-menu .all,
+.unified-site .finder-actions a:first-child,
+.unified-site .whatsapp-inquiry,
+.unified-site .contact-icons .contact-whatsapp { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+.unified-site .category-menu .category-links a { border-color: var(--line); }
+.unified-site .sidebar-contact,
+.unified-site .shared-tech,
+.unified-site .finder-toolbar,
+.unified-site .finder-card .finder-wood-note,
+.unified-site .record-callout,
+.unified-site .coat-guide,
+.unified-site .order-steps,
+.unified-site .news-related,
+.unified-site .closing,
+.unified-site .brief,
+.unified-site .feature,
+.unified-site .diagram,
+.unified-site .contact-panel { background: var(--sand); color: var(--ink); }
+.unified-site .sidebar-contact { border-block-start-color: var(--gold); }
+.unified-site .diagram span:nth-child(2) { background: var(--gold); }
+.unified-site .diagram span:last-child { background: var(--sand); }
+
+.unified-site .site-photo-card,
+.unified-site .finder-card,
+.unified-site .news-card { border-radius: 5px; overflow: hidden; }
+.unified-site :is(.finder-card, .news-card):hover { border-color: var(--forest); }
+.unified-site .site-photo-card > .appcard:hover { background: var(--sand); }
+.unified-site .site-photo-card > .site-photo,
+.unified-site .finder-card > .site-photo { background: var(--sand); }
+.unified-site .news-card { border-block-start: 3px solid var(--gold); }
+.unified-site .news-card h2 a { color: var(--forest); }
+.unified-site .finder-toolbar input,
+.unified-site .finder-toolbar select,
+.unified-site #inquiry :is(input, select, textarea) { background: var(--surface); border-color: var(--control-line); color: var(--ink); }
+.unified-site .finder-toolbar :is(input, select) { min-height: 44px; }
+
+.unified-site .button,
+.unified-site button[type="submit"] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  background: var(--gold);
+  color: var(--charcoal);
+  text-align: center;
+  font-family: var(--site-font);
+}
+.unified-site .button-outline { background: transparent; color: var(--forest); border-color: var(--forest); }
+.unified-site :is(.button, button[type="submit"], .whatsapp-inquiry):hover {
+  background: var(--forest);
+  color: var(--cream);
+  border-color: var(--forest);
+}
+.unified-site .trial-comparison { background: var(--surface); }
+.unified-site .trial-comparison thead { background: var(--forest); color: var(--cream); }
+.unified-site .trial-comparison tbody tr:nth-child(even) { background: var(--sand); }
+.unified-site .trial-comparison tfoot tr:first-child .buy-link { background: var(--gold); color: var(--charcoal); }
+.unified-site .trial-comparison tfoot tr:first-child .buy-link:hover { background: var(--forest); color: var(--cream); }
+.unified-site footer { background: var(--forest); color: var(--cream); }
+.unified-site footer :is(a, p) { color: var(--cream); }
+.unified-site .contact-icons a { background: var(--surface); border-color: var(--line); color: var(--forest); }
+.unified-site .contact-icons .contact-whatsapp { background: var(--forest); color: var(--cream); border-color: var(--forest); }
+
+.unified-site :is(a, button, summary, input, select, textarea):focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+.unified-site :is(.brand-banner, .nav-band, footer) a:focus-visible { outline-color: var(--gold); outline-offset: -1px; }
+
+@media (max-width: 1300px) and (min-width: 761px) {
+  .brand-page > .wrap, .brand-banner-content.wrap { width: calc(100% - 128px); }
+}
+
+@media (max-width: 760px) {
+  .unified-site header .topline { min-height: 0; }
+  .unified-site .nav-band nav { min-height: 48px; }
+  .unified-site .nav-band a { padding-block: 12px 10px; }
+  .brand-banner, [dir="rtl"] .brand-banner { --shade-direction: 0deg; min-height: 215px; }
+  .brand-banner--home { min-height: 310px; }
+  .brand-banner::before { inset-inline-start: 0; }
+  .brand-banner::after { background: linear-gradient(0deg, var(--forest) 4%, #1f3b2cdc 62%, #24262086 100%); }
+  .brand-banner-content { padding-block: 26px 30px; }
+  .brand-banner-content > :is(h1, p, .hero-actions) { max-width: 100%; }
+  .unified-site .brand-banner h1 { font-size: clamp(1.95rem, 7vw, 2.7rem); }
+  .unified-site .brand-banner--home h1 { font-size: clamp(2.15rem, 8vw, 3.25rem); }
+  .brand-banner .hero-actions { gap: .6rem; margin-top: 1.25rem; }
+  .unified-site .contact-icons { background: var(--cream); border-color: var(--line); }
+  .unified-site .site-main .news-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 540px) {
+  .unified-site .nav-band nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 0; overflow: visible; }
+  .unified-site .nav-band a { display: grid; place-items: center; min-height: 40px; padding: 8px 4px; border-width: 0 0 2px; text-align: center; white-space: normal; overflow-wrap: anywhere; }
+}
+
+@media print {
+  .brand-banner { min-height: 0; border-color: var(--forest); background: transparent; color: var(--ink); }
+  .brand-banner::before, .brand-banner::after, .brand-banner .hero-actions { display: none; }
+  .unified-site .brand-banner :is(h1, p) { color: var(--ink); }
+  .brand-banner-content > :is(h1, p) { max-width: 100%; }
+}
