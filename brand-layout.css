@@ -63,7 +63,11 @@
   color: var(--cream);
 }
 
-.brand-banner--home { min-height: clamp(340px, 34vw, 510px); }
+.brand-banner--home {
+  --banner-image: url('/hero-rolls.webp');
+  --photo-position: 75% 55%;
+  min-height: clamp(340px, 34vw, 510px);
+}
 .brand-banner--catalog { --banner-image: url('/photos/jumbo-coated.webp'); --photo-position: 55% 53%; }
 .brand-banner--news { --banner-image: url('/photos/color-bottles.jpg'); --photo-position: 62% 63%; }
 .brand-banner--company { --photo-position: 80% 45%; }
@@ -191,6 +195,8 @@
 .unified-site .trial-comparison tfoot tr:first-child .buy-link:hover { background: var(--forest); color: var(--cream); }
 .unified-site footer { background: var(--forest); color: var(--cream); }
 .unified-site footer :is(a, p) { color: var(--cream); }
+.unified-site footer .banner-photo-credit { display: block; margin-block-start: 16px; font-size: .75rem; }
+.unified-site footer .banner-photo-credit a { display: inline; text-decoration: underline; }
 .unified-site .contact-icons a { background: var(--surface); border-color: var(--line); color: var(--forest); }
 .unified-site .contact-icons .contact-whatsapp { background: var(--forest); color: var(--cream); border-color: var(--forest); }
 
@@ -208,6 +214,7 @@
   .brand-banner, [dir="rtl"] .brand-banner { --shade-direction: 0deg; min-height: 215px; }
   .brand-banner--home { min-height: 310px; }
   .brand-banner::before { inset-inline-start: 0; }
+  .brand-banner--home::before { background-position: 68% 50%; }
   .brand-banner::after { background: linear-gradient(0deg, var(--forest) 4%, #1f3b2cdc 62%, #24262086 100%); }
   .brand-banner-content { padding-block: 26px 30px; }
   .brand-banner-content > :is(h1, p, .hero-actions) { max-width: 100%; }
