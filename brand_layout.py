@@ -1,11 +1,11 @@
 """Place full-bleed banners above the shared catalogue layout."""
-import json
 import re
-from html import escape
 from pathlib import Path
 
+from site_design import apply_site_design
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261130-2">'
+
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261201">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -19,17 +19,6 @@ NEWS = re.compile(r'\s*' + LEAD + r'(?=\s*<div class="news-grid">)', re.S)
 COMPANY = re.compile(r'\s*<section class="company-story" id="company">' + LEAD, re.S)
 CANONICAL = re.compile(r'<link rel="canonical" href="https?://[^/]+([^"]+)">')
 HEADER_NAV = re.compile(r'(<div class="nav-band"><nav class="wrap">)(.*?)(</nav>)', re.S)
-PHOTO_CREDIT_LABELS = {
-    'en': ('Illustrative photo of coloured paper rolls', 'Cropped and resized'),
-    'es-419': ('Imagen ilustrativa de bobinas de papel de color', 'Recortada y redimensionada'),
-    'ja': ('色紙ロールの参考写真', 'トリミング・サイズ変更'),
-    'pt-PT': ('Imagem ilustrativa de bobinas de papel de cor', 'Recortada e redimensionada'),
-    'ru': ('Иллюстрация: рулоны цветной бумаги', 'Кадрирование и изменение размера'),
-    'zh-Hans': ('彩色纸卷示意图', '已裁切和缩放'),
-    'zh-Hant': ('彩色紙卷示意圖', '經裁切與縮放'),
-}
-
-
 def banner(kind, content, anchor=''):
     return (
         f'<section class="brand-banner brand-banner--{kind}"{anchor}>'
@@ -72,29 +61,19 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
-def add_home_photo_credit(html, photo):
-    language = re.search(r'<html\b[^>]*\blang="([^"]+)"', html)[1]
-    description, changes = PHOTO_CREDIT_LABELS.get(language, PHOTO_CREDIT_LABELS['en'])
-    source, author, license_url, license_name = (
-        escape(photo[key], quote=True) for key in ('source', 'author', 'license_url', 'license')
-    )
-    credit = (
-        f'<small class="wrap banner-photo-credit">{description} · '
-        f'<a href="{source}">{author}</a> · '
-        f'<a href="{license_url}">{license_name}</a> · {changes}</small>'
-    )
-    return html.replace('</footer>', credit + '</footer>', 1)
-
-
 def apply_brand_layout(dist):
-    asset = Path(__file__).with_name('brand-layout.css')
-    (dist / asset.name).write_bytes(asset.read_bytes())
-    photographs = json.loads(asset.with_name('photo-credits.json').read_text(encoding='utf-8'))
-    home_photo = next(photo for photo in photographs if photo['file'] == 'hero-rolls.webp')
+    source = Path(__file__).parent
+    for asset in ('brand-layout.css', 'purchase-layout.js'):
+        (dist / asset).write_bytes((source / asset).read_bytes())
+    pages = {}
     for page in sorted(dist.rglob('*.htm')):
         html = page.read_text(encoding='utf-8')
         html = SHELL.sub(arrange_shell, html, count=1)
-        if '<section class="brand-banner brand-banner--home">' in html:
-            html = add_home_photo_credit(html, home_photo)
-        html = mark_current_page(html).replace('</head>', STYLESHEET + '</head>', 1)
+        html = mark_current_page(html)
+        html = re.sub(r'src="/buyer\.js(?:\?[^"]*)?"', 'src="/buyer.js?v=20261201"', html)
+        pages[page] = html.replace(
+            '</head>', STYLESHEET + '<script defer src="/purchase-layout.js?v=20261201"></script></head>', 1
+        )
+    apply_site_design(pages)
+    for page, html in pages.items():
         page.write_text(html, encoding='utf-8')
