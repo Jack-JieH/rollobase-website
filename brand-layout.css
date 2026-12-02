@@ -2,6 +2,7 @@
 :root {
   --cream: #ffffff;
   --forest: #006b4f;
+  --forest-hover: #00543e;
   --gold: #ff6b35;
   --charcoal: #183044;
   --surface: #ffffff;
@@ -109,9 +110,8 @@
   color: var(--cream);
 }
 .unified-site .brand-banner .hero-actions .button-outline {
-  border-color: var(--gold);
-  background: var(--gold);
-  color: var(--charcoal);
+  background: var(--forest);
+  color: var(--cream);
 }
 .unified-site .brand-banner .hero-actions .button:hover { border-color: var(--cream); background: var(--cream); color: var(--forest); }
 .brand-banner .hero-quote { display: inline-flex; align-items: center; min-height: 44px; color: var(--cream); text-decoration: underline; text-underline-offset: .25em; }
@@ -170,24 +170,24 @@
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  border: 1px solid var(--gold);
+  border: 1px solid var(--forest);
   border-radius: 4px;
-  background: var(--gold);
-  color: var(--charcoal);
+  background: var(--forest);
+  color: var(--cream);
   text-align: center;
   font-family: var(--site-font);
 }
 .unified-site .button-outline { background: transparent; color: var(--forest); border-color: var(--forest); }
 .unified-site :is(.button, button[type="submit"], .whatsapp-inquiry):hover {
-  background: var(--forest);
+  background: var(--forest-hover);
   color: var(--cream);
-  border-color: var(--forest);
+  border-color: var(--forest-hover);
 }
 .unified-site .trial-comparison { background: var(--surface); }
 .unified-site .trial-comparison thead { background: var(--forest); color: var(--cream); }
 .unified-site .trial-comparison tbody tr:nth-child(even) { background: var(--sand); }
-.unified-site .trial-comparison tfoot tr:first-child .buy-link { background: var(--gold); color: var(--charcoal); }
-.unified-site .trial-comparison tfoot tr:first-child .buy-link:hover { background: var(--forest); color: var(--cream); }
+.unified-site .trial-comparison tfoot tr:first-child .buy-link { background: var(--forest); color: var(--cream); }
+.unified-site .trial-comparison tfoot tr:first-child .buy-link:hover { background: var(--forest-hover); color: var(--cream); }
 .unified-site footer { background: var(--forest); color: var(--cream); }
 .unified-site footer :is(a, p) { color: var(--cream); }
 .unified-site .contact-icons a { background: var(--surface); border-color: var(--line); color: var(--forest); }
@@ -241,14 +241,13 @@
 }
 .purchase-header .brand { flex: none; font-size: clamp(1.3rem, 2.5vw, 1.9rem); }
 .unified-site .purchase-header nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px clamp(10px, 1.6vw, 23px); overflow: visible; min-height: 0; }
-.unified-site .purchase-header nav a { padding: 6px 0; color: var(--ink); font-weight: 660; font-size: .89rem; }
-.unified-site .purchase-header nav a:is(:hover, [aria-current]) { color: var(--forest); text-decoration: underline; text-underline-offset: .35em; }
+.unified-site .purchase-header nav a:not(.purchase-quote) { padding: 6px 0; color: var(--ink); font-weight: 660; font-size: .89rem; }
+.unified-site .purchase-header nav a:not(.purchase-quote):is(:hover, [aria-current]) { color: var(--forest); text-decoration: underline; text-underline-offset: .35em; }
 .purchase-head-actions { display: flex; align-items: center; gap: 10px; flex: none; }
 .purchase-head-actions .language-picker summary { min-height: 42px; }
 .purchase-head-actions .language-picker summary > span:first-of-type { white-space: nowrap; }
 .purchase-head-actions .button.purchase-quote { padding: 7px 12px; font-size: .86rem; white-space: nowrap; }
 .purchase-mobile { display: none; }
-.unified-site .purchase-quote { background: var(--gold); color: var(--charcoal); border-color: var(--gold); }
 .unified-site .purchase-secondary { background: white; color: var(--forest); border-color: var(--forest); }
 
 .unified-site .brand-banner:is(.brand-banner--home, .brand-banner--catalog) {
@@ -277,9 +276,9 @@
 .brand-banner--home .eyebrow { color: var(--forest); }
 .brand-banner--home > .site-photo { width: 100%; margin: 0; border-radius: 8px; background: #cfdcb1; overflow: hidden; }
 .brand-banner--home > .site-photo img { width: 100%; height: clamp(220px, 27vw, 365px); object-fit: contain; }
-.unified-site .brand-banner--home .hero-actions .button.purchase-quote { background: var(--gold); color: var(--charcoal); border-color: var(--gold); }
+.unified-site .brand-banner--home .hero-actions .button.purchase-quote { background: var(--forest); color: var(--cream); border-color: var(--forest); }
 .unified-site .brand-banner--home .hero-actions .button.purchase-secondary { background: white; color: var(--forest); border-color: var(--forest); }
-.unified-site .brand-banner--home .hero-actions .button:hover { background: var(--forest); border-color: var(--forest); color: white; }
+.unified-site .brand-banner--home .hero-actions .button:hover { background: var(--forest-hover); border-color: var(--forest-hover); color: var(--cream); }
 
 .home-materials { padding-block: 29px 31px; }
 .home-materials h2, .home-applications h2 { margin-top: 0; margin-bottom: 15px; color: var(--forest); }
@@ -355,7 +354,7 @@
   .purchase-mobile summary::-webkit-details-marker { display: none; }
   .unified-site .purchase-mobile nav { position: absolute; inset: 100% 0 auto; align-items: stretch; background: white; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px max(16px, 4vw); }
   .unified-site .purchase-mobile nav a { min-height: 44px; display: flex; align-items: center; }
-  .unified-site .purchase-mobile nav .purchase-quote { padding-inline: 12px; color: var(--charcoal); }
+  .unified-site .purchase-mobile nav .purchase-quote { padding-inline: 12px; color: var(--cream); }
   .purchase-mobile:not([open]) nav { display: none; }
 }
 @media (max-width: 660px) {
