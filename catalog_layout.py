@@ -42,7 +42,7 @@ def apply_catalog_layout(out):
   else:
    intro=f'<h1>{e(L[6])}</h1><p>{e(COMPANY_PARAGRAPHS[i][0])}</p>'
    company=COMPANY_PARAGRAPHS[i][1:]
-  intro+='<details class="intro-more"><summary>'+e(L[15])+' <span>＋</span></summary>'+''.join('<p>'+e(p)+'</p>' for p in company)+'</details>'
+  intro+='<div class="intro-more"><h2>'+e(L[2])+'</h2>'+''.join('<p>'+e(p)+'</p>' for p in company)+'</div>'
   html=f'''<!doctype html><html lang="{langs[i]}"><head>{head}</head><body>
  <header><div class="topline wrap"><a class="brand" href="/{homes[i]}"><span class="brand-symbol">◎</span> RolloBase</a><p>{e(L[24])} <a href="tel:+8618588600270">+86 185 8860 0270</a></p><div class="languages">{switch}</div></div><div class="nav-band"><nav class="wrap">{nav}</nav></div></header>
  <div class="wrap breadcrumb"><a href="/{homes[i]}">{e(L[1])}</a><span> / </span>{e(L[3])}<span> / </span>{e(L[6])}</div>

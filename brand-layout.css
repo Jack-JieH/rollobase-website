@@ -381,7 +381,8 @@
 .unified-site .brand-banner--home .hero-actions .button.purchase-secondary { background: transparent; color: var(--cream); border-color: #c7dcf1; }
 .unified-site .brand-banner--home .hero-actions .button:hover { background: var(--forest-hover); color: var(--cream); border-color: var(--cream); }
 
-.home-applications { background: var(--surface); border-block: 1px solid var(--line); }
+.unified-site #select-by-use.home-applications { background: var(--forest); border-block: 1px solid var(--forest); }
+.unified-site #select-by-use.home-applications h2 { color: var(--cream); }
 .home-materials .home-catalog-link { display: inline-block; margin-block-start: 1rem; }
 .request-selection-summary { margin: 0 0 .75rem; padding: .6rem .75rem; background: var(--sand); font-weight: 700; }
 .unified-site .request-selection-summary[hidden] { display: none; }
