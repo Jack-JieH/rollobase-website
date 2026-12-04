@@ -1,12 +1,12 @@
 /* Shared palette and full-width section banners. */
 :root {
   --cream: #ffffff;
-  --forest: #205891;
-  --forest-hover: #163f69;
-  --gold: #407bb5;
-  --charcoal: #122b48;
+  --forest: #285955;
+  --forest-hover: #193f3c;
+  --gold: #f99fc7;
+  --charcoal: #193338;
   --surface: #ffffff;
-  --sand: #edf4fb;
+  --sand: #edf9f6;
   --ink: var(--charcoal);
   --teal: var(--forest);
   --paper: var(--cream);
@@ -77,7 +77,7 @@
 }
 .brand-banner::after {
   z-index: -1;
-  background: linear-gradient(var(--shade-direction), var(--forest) 32%, #205891f5 44%, #20589199 61%, #24262018 100%);
+  background: linear-gradient(var(--shade-direction), var(--forest) 32%, #285955f5 44%, #28595599 61%, #24262018 100%);
 }
 [dir="rtl"] .brand-banner { --shade-direction: 270deg; }
 
@@ -380,3 +380,17 @@
 .unified-site .brand-banner--home .hero-actions .button.purchase-quote { background: var(--cream); color: var(--forest); border-color: var(--cream); }
 .unified-site .brand-banner--home .hero-actions .button.purchase-secondary { background: transparent; color: var(--cream); border-color: #c7dcf1; }
 .unified-site .brand-banner--home .hero-actions .button:hover { background: var(--forest-hover); color: var(--cream); border-color: var(--cream); }
+
+.unified-site .purchase-header { border-bottom-color: #66d3c0; }
+.unified-site .brand-banner.brand-banner--home { background: #66d3c0; color: var(--ink); }
+.unified-site .brand-banner--home .brand-banner-content :is(h1, p) { color: var(--ink); }
+.unified-site .brand-banner--home .hero-actions .button.purchase-quote {
+  background: var(--gold); color: var(--ink); border-color: var(--forest);
+}
+.unified-site .brand-banner--home .hero-actions .button.purchase-secondary {
+  background: transparent; color: var(--ink); border-color: var(--forest);
+}
+.unified-site .brand-banner--home .hero-actions .button:hover {
+  background: var(--forest-hover); color: var(--cream); border-color: var(--forest-hover);
+}
+.unified-site .brand-banner--home a:focus-visible { outline-color: var(--forest); }
