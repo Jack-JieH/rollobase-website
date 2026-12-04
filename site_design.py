@@ -112,7 +112,7 @@ def home_layout(html, labels, routes, catalog):
     catalog_link = catalog_link.replace('class="button"', 'class="button purchase-secondary"')
     html = html[:links.start(1)] + quote + catalog_link + sample + html[links.end(1):]
     if LANG.search(html)[1] == 'es-419':
-        intro = ('<h1>Materiales autoadhesivos en bobinas jumbo</h1>'
+        intro = ('<h1>Bobinas jumbo para etiquetas autoadhesivas</h1>'
                  '<p>Bobinas de papel y película sin imprimir para impresores y convertidores de etiquetas. '
                  'Las cintas de transferencia térmica se cotizan por separado.</p>')
         html = re.sub(r'<h1>.*?</h1><p>.*?</p>', lambda _: intro, html, count=1, flags=re.S)
@@ -123,15 +123,12 @@ def home_layout(html, labels, routes, catalog):
         media = photo or f'<div class="product-photo-pending">{escape(labels["photo"])}</div>'
         return f'<a class="home-material-card" href="{path}">{media}<div><h3>{title}</h3>{f"<p>{description}</p>" if description else ""}<span aria-hidden="true">→</span></div></a>'
 
-    ribbon = re.search(r'href="([^"]+#ribbons-equipment)"', html)
-    ribbon_path = ribbon[1] if ribbon else routes['catalog']
     cards = [
         home_card(coated[0], coated[1], coated[2], coated[3]),
         home_card(thermal[0], thermal[1], thermal[2], thermal[3]),
-        home_card(escape(labels['white']), url_with(bopp[1], bopp_face='white'), '', ''),
         home_card(escape(labels['clear']), url_with(bopp[1], bopp_face='clear'), bopp[2], ''),
-        home_card(pet[0] + ' / ' + synthetic[0], url_with(routes['catalog'], family='film'), pet[2], ''),
-        home_card(escape(labels['ribbon']), ribbon_path, '', ''),
+        home_card(pet[0], pet[1], pet[2], pet[3]),
+        home_card(synthetic[0], synthetic[1], synthetic[2], synthetic[3]),
     ]
     filters = re.findall(r'<option value="(logistics|rigid|squeeze|equipment)">(.*?)</option>', catalog, re.S)
     applications = ''.join(f'<a href="{url_with(routes["catalog"], use=key)}">{text}<span aria-hidden="true"> →</span></a>' for key, text in filters)
@@ -140,6 +137,9 @@ def home_layout(html, labels, routes, catalog):
         f'<section class="home-applications" id="select-by-use"><div class="wrap"><h2>{escape(labels["apps"])}</h2>'
         f'<div>{applications}</div></div></section>'
     )
+    html = re.sub(r'<section id="materials">.*?</section>', '', html, count=1, flags=re.S)
+    groups = groups.replace('class="wrap home-materials"', 'class="wrap home-materials" id="materials"', 1)
+    groups = groups.replace('</div></section>', '</div>' + catalog_link.replace('class="button purchase-secondary"', 'class="button purchase-secondary home-catalog-link"') + '</section>', 1)
     return html.replace('</section>', '</section>' + groups, 1)
 
 
@@ -223,7 +223,7 @@ def request_layout(html, labels):
         modes = ''.join(f'<button type="button" data-request-mode="{value}" aria-pressed="false">{label}</button>'
                         for value, label in re.findall(r'<option value="(sample|quote)">(.*?)</option>', fields['mode'], re.S))
         return (
-            match[1] + f'<div class="request-switch" hidden>{modes}</div><div class="request-basics fieldgrid">{essentials}</div>'
+            match[1] + f'<div class="request-switch" hidden>{modes}</div><p class="request-selection-summary" aria-live="polite" hidden></p><div class="request-basics fieldgrid">{essentials}</div>'
             f'<details class="sample-specs"><summary>{escape(labels["more"])}</summary><div class="fieldgrid">{other}</div></details>'
             f'<div class="request-actions">{actions}</div>' + match[3]
         )

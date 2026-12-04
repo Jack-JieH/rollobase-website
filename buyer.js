@@ -55,6 +55,11 @@ if (form) {
     choice.disabled = material !== 'woodfree'
     choice.parentElement.hidden = choice.disabled
     if (choice.disabled) choice.value = ''
+    const summary = form.querySelector('.request-selection-summary')
+    if (summary) {
+      summary.hidden = !choice.value
+      summary.textContent = choice.value ? choice.selectedOptions[0].textContent.trim() : ''
+    }
 
     for (const field of form.querySelectorAll('[data-bopp-field]')) {
       field.disabled = material !== 'bopp'

@@ -5,7 +5,7 @@ from pathlib import Path
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261204-tiffany">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261204-review">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -70,7 +70,7 @@ def apply_brand_layout(dist):
         html = page.read_text(encoding='utf-8')
         html = SHELL.sub(arrange_shell, html, count=1)
         html = mark_current_page(html)
-        html = re.sub(r'src="/buyer\.js(?:\?[^"]*)?"', 'src="/buyer.js?v=20261201"', html)
+        html = re.sub(r'src="/buyer\.js(?:\?[^"]*)?"', 'src="/buyer.js?v=20261204-review"', html)
         pages[page] = html.replace(
             '</head>', STYLESHEET + '<script defer src="/purchase-layout.js?v=20261201"></script></head>', 1
         )
