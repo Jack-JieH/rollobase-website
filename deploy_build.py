@@ -62,6 +62,10 @@ from news_library import apply_news_library
 page_count += apply_news_library(dist, os.environ['SITE_ORIGIN'])
 from brand_layout import apply_brand_layout
 apply_brand_layout(dist)
+from material_solution_pages import add_solution_pages
+page_count += add_solution_pages(dist, os.environ['SITE_ORIGIN'])
+from company_featured import add_company_featured
+add_company_featured(dist)
 from public_content import clean_public_content
 clean_public_content(dist, os.environ['SITE_ORIGIN'])
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])

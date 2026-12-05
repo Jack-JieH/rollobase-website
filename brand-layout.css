@@ -290,6 +290,12 @@
 .home-material-card span { position: absolute; inset-inline-end: 12px; inset-block-start: 11px; color: var(--forest); }
 .home-material-card > .site-photo { margin: 0; border: 0; border-radius: 0; height: clamp(104px, 15vw, 190px); background: #eef0f2; overflow: hidden; }
 .home-material-card > .site-photo img { width: 100%; height: 100%; object-fit: contain; }
+.company-featured { padding-block: 22px 29px; }
+.company-featured .home-material-card { background: var(--surface); }
+.company-featured .home-material-card:focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 2px;
+}
 .product-photo-pending {
   display: grid;
   min-height: clamp(104px, 15vw, 190px);
@@ -464,9 +470,9 @@
   background: var(--forest);
   border-radius: 8px;
 }
-.unified-site .material-solutions-panel > h2,
+.unified-site .material-solutions-panel > :is(h1, h2),
 .unified-site .material-solutions-panel > p { color: var(--cream); }
-.unified-site .material-solutions-panel > h2 { margin-block-start: 0; }
+.unified-site .material-solutions-panel > :is(h1, h2) { margin-block-start: 0; }
 .material-solutions-panel > p { margin-block: 0 18px; }
 .material-solutions-panel .application-scenario { background: var(--surface); }
 .application-scenarios { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
@@ -507,9 +513,21 @@
 }
 @media print {
   .material-solutions-panel { background: transparent; padding: 0; }
-  .unified-site .material-solutions-panel > h2,
+  .unified-site .material-solutions-panel > :is(h1, h2),
   .unified-site .material-solutions-panel > p { color: var(--ink); }
 }
+
+.solutions-content { padding-block: clamp(24px, 4vw, 54px); }
+.solutions-page .catalog-guidance { margin-block-start: 0; }
+.solutions-page .application-scenarios--materials article { position: relative; }
+.solutions-page .application-scenarios--materials h2 { margin: 10px 0 0; font-size: 1.1rem; }
+.solutions-page .application-scenarios--materials h2 a { color: var(--forest); }
+.solutions-page .application-scenarios--materials h2 a::after { content: ""; position: absolute; inset: 0; }
+.solutions-page .application-scenarios--materials article:focus-within { outline: 3px solid var(--cream); }
+.solution-detail-page .solution-detail-trial { max-width: 68ch; }
+.solution-siblings { margin-block-start: 24px; }
+.solution-siblings ul { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+.catalog-solutions-link { margin-block: 30px; padding: 18px; background: var(--sand); border-radius: 8px; }
 .home-materials .home-catalog-link { display: inline-block; margin-block-start: 1rem; }
 .request-selection-summary { margin: 0 0 .75rem; padding: .6rem .75rem; background: var(--sand); font-weight: 700; }
 .unified-site .request-selection-summary[hidden] { display: none; }
