@@ -1,5 +1,7 @@
 """Assemble the shared material selection and purchase layout from published pages."""
 from html import escape, unescape
+import json
+from pathlib import Path
 import re
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -16,6 +18,7 @@ BUY_HEAD = re.compile(r'<section class="buy-head"><div>(.*?)</div><div>(.*?)</di
 FORM = re.compile(r'(<form id="inquiry"[^>]*>)(.*?)(</form>)', re.S)
 FIELD = re.compile(r'<label\b[^>]*>.*?</label>', re.S)
 MODE = ('family', 'use')
+APPLICATION_SCENARIOS = (('logistics', 'thermal'), ('rigid', 'bopp'), ('squeeze', 'pe'), ('equipment', 'pet'))
 
 
 LABEL_NAMES = (
@@ -109,7 +112,7 @@ def header(html, labels, routes):
     return HEAD.sub(lambda _: updated, html, count=1)
 
 
-def home_layout(html, labels, routes, catalog):
+def home_layout(html, labels, routes, catalog, guide):
     materials = product_data(catalog)
     if not all(code in materials for code in ('coated', 'thermal', 'bopp', 'pet', 'synthetic-paper')):
         raise ValueError('Homepage needs the existing paper, thermal and film catalog entries')
@@ -144,7 +147,8 @@ def home_layout(html, labels, routes, catalog):
     groups = (
         f'<section class="wrap home-materials"><h2>{escape(labels["materials"])}</h2><div>{"".join(cards)}</div></section>'
         f'<section class="home-applications" id="select-by-use"><div class="wrap"><h2>{escape(labels["apps"])}</h2>'
-        f'<div>{applications}</div></div></section>'
+        f'<div>{applications}</div><p class="application-guide-link">'
+        f'<a href="{routes["catalog"]}#application-solutions">{escape(guide["heading"])} →</a></p></div></section>'
     )
     html = re.sub(r'<section id="materials">.*?</section>', '', html, count=1, flags=re.S)
     groups = groups.replace('class="wrap home-materials"', 'class="wrap home-materials" id="materials"', 1)
@@ -183,6 +187,46 @@ def catalog_layout(html, labels):
         return patched + '</article>'
 
     return CARD.sub(card, html)
+
+
+def add_application_guide(html, copy, routes):
+    can_filter = 'data-product-finder' in html
+    catalog, request = routes['catalog'], routes['request']
+    cards = []
+    for (use, material), (title, candidates, tests) in zip(APPLICATION_SCENARIOS, copy['scenarios']):
+        if can_filter:
+            href = url_with(catalog, use=use) + '#product-finder'
+            label = copy['filterLink']
+        else:
+            href = url_with(request, mode='sample', material=material)
+            label = copy['sampleLink']
+        cards.append(
+            f'<article class="application-scenario"><h3>{escape(title)}</h3><p>{escape(candidates)}</p>'
+            f'<p>{escape(tests)}</p><a href="{href}">{escape(label)} →</a></article>'
+        )
+    compare = re.search(r'href="([^"]+#compare)"', html)
+    compare_link = f'<a href="{compare[1]}">{escape(copy["specsLink"])} →</a>' if compare else ''
+    fields = ''.join(f'<dt>{escape(label)}</dt><dd>{escape(detail)}</dd>'
+                     for label, detail in zip(copy['fieldLabels'], copy['fieldDetails']))
+    sample = f'<a class="button" href="{url_with(request, mode="sample")}">{escape(copy["sampleLink"])}</a>'
+    guide = (
+        f'<section class="catalog-guidance application-guide" id="application-solutions" aria-labelledby="application-title">'
+        f'<h2 id="application-title">{escape(copy["heading"])}</h2><p>{escape(copy["intro"])}</p>'
+        f'<div class="application-scenarios">{"".join(cards)}</div>'
+        f'<h2>{escape(copy["specsHeading"])}</h2><p>{escape(copy["specsIntro"])}</p>'
+        f'<dl class="application-specs">{fields}</dl><p>{escape(copy["confirm"])}</p>'
+        f'<div class="application-guide-actions">{compare_link}{sample}</div></section>'
+    )
+    marker = re.compile(r'(<section class="products")([^>]*>)(.*?</section>)', re.S)
+
+    def add_after_products(found):
+        anchor = ' id="product-finder"' if can_filter and not re.search(r'\bid=', found[2]) else ''
+        return found[1] + anchor + found[2] + found[3] + guide
+
+    html, count = marker.subn(add_after_products, html, count=1)
+    if count != 1:
+        raise ValueError(f'Product catalog section missing: {catalog}')
+    return html
 
 
 def detail_layout(html, labels):
@@ -241,6 +285,7 @@ def request_layout(html, labels):
 
 
 def apply_site_design(pages):
+    guide_copy = json.loads(Path(__file__).with_name('application-spec-copy.json').read_text(encoding='utf-8'))
     routes = {}
     catalogs = {}
     for html in pages.values():
@@ -261,9 +306,9 @@ def apply_site_design(pages):
         labels = LABELS[lang]
         html = header(html, labels, routes[lang])
         if 'brand-banner--home"' in html:
-            html = home_layout(html, labels, routes[lang], catalogs[lang])
+            html = home_layout(html, labels, routes[lang], catalogs[lang], guide_copy[lang])
         elif 'brand-banner--catalog"' in html:
-            html = catalog_layout(html, labels)
+            html = add_application_guide(catalog_layout(html, labels), guide_copy[lang], routes[lang])
         elif '<form id="inquiry"' in html:
             html = request_layout(html, labels)
         elif '<section class="buy-head"' in html:

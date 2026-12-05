@@ -1,0 +1,508 @@
+{
+  "es-419": {
+    "heading": "Materiales por aplicación",
+    "intro": "Elige según la superficie que vas a etiquetar, la forma del envase y el entorno de uso. Prueba la combinación en tu línea antes de comprar.",
+    "scenarios": [
+      [
+        "Logística y comercio minorista",
+        "Papel térmico directo para etiquetas de corta duración. Para impresión por transferencia térmica, prueba papel semibrillante con una cinta compatible.",
+        "Verifica la lectura del código y la adhesión sobre el cartón real después de la manipulación."
+      ],
+      [
+        "Envases rígidos",
+        "Considera BOPP si hay exposición a humedad y papel estucado si el uso es en seco.",
+        "Prueba sobre el envase real y revisa los bordes y el adhesivo tras la exposición prevista a humedad o condensación."
+      ],
+      [
+        "Envases flexibles y botellas exprimibles",
+        "Evalúa película de PE o papel sintético según la deformación del envase.",
+        "Flexiona o aprieta el envase etiquetado varias veces. Observa arrugas, grietas o bordes levantados."
+      ],
+      [
+        "Equipos y uso industrial",
+        "Considera PET para la identificación de equipos donde pueda haber roce o contacto con productos de limpieza.",
+        "Prueba el material y la impresión con los productos de limpieza y la abrasión habituales."
+      ]
+    ],
+    "specsHeading": "Datos para especificar una bobina",
+    "specsIntro": "Al pedir muestras o cotización, comparte la estructura requerida, la superficie de aplicación y los datos de tu equipo.",
+    "fieldLabels": [
+      "Material frontal",
+      "Adhesivo",
+      "Soporte siliconado",
+      "Dimensiones de bobina",
+      "Aplicación, uso y prueba"
+    ],
+    "confirm": "Confirma la combinación y las condiciones de prueba en la ficha técnica correspondiente.",
+    "fieldDetails": [
+      "Papel: gramaje (g/m²). Película: espesor (μm). Acabado y recubrimiento de la cara imprimible.",
+      "Tipo de adhesivo y gramaje de aplicación (g/m²).",
+      "Material, gramaje o espesor y fuerza de despegue con su método de ensayo.",
+      "Ancho, longitud, diámetro interior del núcleo y sentido de bobinado.",
+      "Temperatura de aplicación, rango de servicio y prueba en el envase y equipo reales."
+    ],
+    "specsLink": "Compara las opciones de muestra A–D",
+    "filterLink": "Busca materiales",
+    "sampleLink": "Solicita una muestra"
+  },
+  "en": {
+    "heading": "Materials by application",
+    "intro": "Start with the surface, the pack shape and the conditions the label will face. Test the material combination on your line before ordering.",
+    "scenarios": [
+      [
+        "Logistics and retail",
+        "Consider direct thermal paper for short-life labels. For thermal transfer printing, trial semi-gloss paper with a compatible ribbon.",
+        "Check barcode readability and adhesion on the actual carton after handling."
+      ],
+      [
+        "Rigid containers",
+        "Consider BOPP for exposure to moisture and coated paper for dry applications.",
+        "Apply the label to the actual container and check adhesion and edge lift after expected exposure to moisture or condensation."
+      ],
+      [
+        "Flexible packaging and squeezable bottles",
+        "Trial PE film or synthetic paper according to how much the pack deforms.",
+        "Flex or squeeze the labeled pack repeatedly and check for wrinkles, cracks or lifted edges."
+      ],
+      [
+        "Equipment and industrial use",
+        "Consider PET for equipment identification where labels face rubbing or cleaning agents.",
+        "Test the material and print against the cleaning agents and abrasion expected in service."
+      ]
+    ],
+    "specsHeading": "Specifications to confirm for your rolls",
+    "specsIntro": "When requesting samples or a quote, share the required construction, the application surface and your equipment requirements.",
+    "fieldLabels": [
+      "Facestock",
+      "Adhesive",
+      "Release liner",
+      "Roll dimensions",
+      "Application, service conditions and trial"
+    ],
+    "confirm": "Confirm the material combination and test conditions against the relevant technical data sheet.",
+    "fieldDetails": [
+      "Paper grammage (g/m²) or film thickness (μm), plus the printable surface finish and coating.",
+      "Adhesive chemistry and coat weight (g/m²).",
+      "Liner material, grammage or thickness, and release force with the test method.",
+      "Roll width, length, core inside diameter and winding direction.",
+      "Application temperature, service temperature range and trial on the actual pack and equipment."
+    ],
+    "specsLink": "Compare A–D sample options",
+    "filterLink": "Find materials",
+    "sampleLink": "Request a sample"
+  },
+  "zh-Hant": {
+    "heading": "按應用挑選標籤材料",
+    "intro": "先看被貼物表面、包裝形狀與實際使用環境，再以樣品上機確認整組材料。",
+    "scenarios": [
+      [
+        "物流與零售標籤",
+        "短期標示可先試直熱感紙。若採熱轉印，可用相容碳帶試印半光銅版紙。",
+        "貼在實際紙箱上，搬運後再檢查條碼讀取和黏著表現。"
+      ],
+      [
+        "硬質容器標籤",
+        "可能接觸水氣的場合可先評估 BOPP，乾燥環境可試銅版紙。",
+        "在實際容器上試貼，依預期水氣或冷凝條件檢查黏著和翹邊。"
+      ],
+      [
+        "軟包裝與擠壓瓶標籤",
+        "依包裝變形程度試用 PE 薄膜或合成紙。",
+        "反覆彎折或擠壓已貼標的包裝，檢查起皺、裂痕與翹邊。"
+      ],
+      [
+        "設備識別與工業標籤",
+        "有摩擦或清潔劑接觸的設備識別標籤，可先評估 PET。",
+        "依實際清潔劑與磨耗條件，測試材料和印刷內容。"
+      ]
+    ],
+    "specsHeading": "母卷採購前要確認的規格",
+    "specsIntro": "索樣或詢價時，請提供所需材料結構、被貼物及設備要求。",
+    "fieldLabels": [
+      "面材",
+      "膠黏劑",
+      "離型底材",
+      "母卷尺寸",
+      "貼標、使用與試驗條件"
+    ],
+    "confirm": "材料組合及試驗條件請依對應的技術資料表確認。",
+    "fieldDetails": [
+      "紙類確認克重（g/m²），薄膜確認厚度（μm），並確認可印刷面的表面處理或塗層。",
+      "確認膠黏劑種類及塗膠量（g/m²）。",
+      "確認離型底材材質、克重或厚度，以及離型力和試驗方法。",
+      "確認卷寬、卷長、紙管內徑及捲向。",
+      "分別確認貼標溫度與使用溫度範圍，並以實際包裝和設備試樣。"
+    ],
+    "specsLink": "比較 A～D 試樣組合",
+    "filterLink": "查找適用材料",
+    "sampleLink": "申請樣品"
+  },
+  "zh-Hans": {
+    "heading": "按应用选择标签材料",
+    "intro": "先看被贴物表面、包装形状和实际使用环境，再用样品上机确认整组材料。",
+    "scenarios": [
+      [
+        "物流与零售标签",
+        "短期标识可先试直热敏纸。采用热转印时，可用兼容碳带试印半光铜版纸。",
+        "贴在实际纸箱上，搬运后再检查条码读取和粘附表现。"
+      ],
+      [
+        "硬质容器标签",
+        "可能接触水汽时可先评估 BOPP，干燥环境可试铜版纸。",
+        "在实际容器上试贴，按预期受潮或冷凝条件检查粘附和翘边。"
+      ],
+      [
+        "软包装与挤压瓶标签",
+        "根据包装的变形程度试用 PE 薄膜或合成纸。",
+        "反复弯折或挤压贴好标签的包装，检查起皱、开裂和翘边。"
+      ],
+      [
+        "设备识别与工业标签",
+        "设备识别标签可能接触清洁剂或受到摩擦时，可先评估 PET。",
+        "按实际清洁剂和磨损条件测试材料与印刷内容。"
+      ]
+    ],
+    "specsHeading": "母卷采购前需确认的规格",
+    "specsIntro": "索样或询价时，请提供所需材料结构、被贴物及设备要求。",
+    "fieldLabels": [
+      "面材",
+      "胶黏剂",
+      "离型底材",
+      "母卷尺寸",
+      "贴标、使用和试验条件"
+    ],
+    "confirm": "材料组合及试验条件请按对应的技术数据表确认。",
+    "fieldDetails": [
+      "纸张确认克重（g/m²），薄膜确认厚度（μm），并确认可印刷面的表面处理或涂层。",
+      "确认胶黏剂类型及涂胶量（g/m²）。",
+      "确认离型底材材质、克重或厚度，以及离型力和试验方法。",
+      "确认卷宽、卷长、纸芯内径及收卷方向。",
+      "分别确认贴标温度与使用温度范围，并用实际包装和设备试样。"
+    ],
+    "specsLink": "比较 A～D 试样组合",
+    "filterLink": "查找适用材料",
+    "sampleLink": "申请样品"
+  },
+  "ru": {
+    "heading": "Выбор материала по применению",
+    "intro": "Учитывайте поверхность, форму упаковки и условия эксплуатации. Перед заказом испытайте выбранную конструкцию на своей линии.",
+    "scenarios": [
+      [
+        "Логистика и розничная торговля",
+        "Для этикеток с коротким сроком использования подойдёт прямая термобумага. Для термотрансферной печати испытайте полуглянцевую бумагу с совместимым риббоном.",
+        "Нанесите этикетку на реальный картон и после обработки проверьте читаемость штрихкода и сцепление."
+      ],
+      [
+        "Жёсткая тара",
+        "При воздействии влаги рассмотрите БОПП, а для сухих условий — мелованную бумагу.",
+        "Испытайте этикетку на реальной таре и проверьте сцепление и отслоение краёв после ожидаемого воздействия влаги или конденсата."
+      ],
+      [
+        "Гибкая упаковка и сжимаемые флаконы",
+        "Испытайте плёнку ПЭ или синтетическую бумагу с учётом деформации упаковки.",
+        "Несколько раз согните или сожмите упаковку с этикеткой. Проверьте, нет ли складок, трещин и отслоения краёв."
+      ],
+      [
+        "Маркировка оборудования и промышленные этикетки",
+        "Рассмотрите ПЭТ для маркировки оборудования при возможном трении или контакте с чистящими средствами.",
+        "Проверьте материал и печать при ожидаемом трении и воздействии применяемых чистящих средств."
+      ]
+    ],
+    "specsHeading": "Параметры рулона для согласования",
+    "specsIntro": "Для запроса образцов или цены укажите нужную конструкцию материала, поверхность нанесения и требования оборудования.",
+    "fieldLabels": [
+      "Лицевой материал",
+      "Клей",
+      "Антиадгезионная подложка",
+      "Размеры рулона",
+      "Нанесение, эксплуатация и испытания"
+    ],
+    "confirm": "Сверьте конструкцию и условия испытаний с техническим паспортом материала.",
+    "fieldDetails": [
+      "Грамматура бумаги (г/м²) или толщина плёнки (мкм), тип поверхности и покрытие под печать.",
+      "Тип клея и масса клеевого слоя (г/м²).",
+      "Материал, грамматура или толщина подложки, усилие отделения и метод его испытания.",
+      "Ширина и длина рулона, внутренний диаметр втулки и направление намотки.",
+      "Температура нанесения, диапазон температур эксплуатации и проверка на реальной упаковке и оборудовании."
+    ],
+    "specsLink": "Сравнить образцы A–D",
+    "filterLink": "Подобрать материал",
+    "sampleLink": "Запросить образец"
+  },
+  "ja": {
+    "heading": "用途別に選ぶラベル原反",
+    "intro": "貼付面の材質、容器の形状、実際の使用環境に合わせて候補を選び、発注前に実機で試してください。",
+    "scenarios": [
+      [
+        "物流・小売ラベル",
+        "短期間の表示には直接感熱紙を検討します。熱転写方式では、適合するリボンを使用して半光沢コート紙で試し刷りします。",
+        "実際の段ボール箱に貼り、取り扱い後にバーコードの読み取りと粘着状態を確認します。"
+      ],
+      [
+        "硬質容器ラベル",
+        "湿気にさらされる場合は BOPP、乾燥した環境ではコート紙を候補にします。",
+        "実際の容器に貼り、想定される湿気や結露にさらした後で粘着状態と端部の浮きを確認します。"
+      ],
+      [
+        "軟包装・スクイズボトル",
+        "包装の変形量を踏まえ、PE フィルムまたは合成紙を試します。",
+        "ラベルを貼った包装を繰り返し曲げたり押したりし、しわ、ひび割れ、端部の浮きを確認します。"
+      ],
+      [
+        "設備識別・工業用ラベル",
+        "摩擦や洗浄剤にさらされる設備識別には、PET を候補にします。",
+        "実際の洗浄剤と摩耗条件で、材料と印字を確認します。"
+      ]
+    ],
+    "specsHeading": "原反の発注前に確認する仕様",
+    "specsIntro": "サンプルや見積もりの依頼時には、希望する構成、貼付面、使用する設備の条件をお知らせください。",
+    "fieldLabels": [
+      "表面基材",
+      "粘着剤",
+      "剥離ライナー",
+      "原反寸法",
+      "貼付・使用・試験条件"
+    ],
+    "confirm": "材料構成と試験条件は、該当する技術データシートで確認してください。",
+    "fieldDetails": [
+      "紙は坪量（g/m²）、フィルムは厚さ（μm）に加え、印刷面の仕上げやコーティングを確認します。",
+      "粘着剤の種類と塗工量（g/m²）を確認します。",
+      "ライナー材質、坪量または厚さ、剥離力とその試験方法を確認します。",
+      "巻幅、巻長、紙管内径、巻方向を確認します。",
+      "貼付温度と使用温度範囲を分けて確認し、実際の包装と設備で試験します。"
+    ],
+    "specsLink": "A〜Dのサンプル仕様を比較",
+    "filterLink": "材料を探す",
+    "sampleLink": "サンプルを依頼"
+  },
+  "pt-PT": {
+    "heading": "Materiais por aplicação",
+    "intro": "Considere a superfície, a forma da embalagem e as condições de utilização. Ensaie a combinação na sua linha antes de encomendar.",
+    "scenarios": [
+      [
+        "Logística e retalho",
+        "Considere papel térmico direto para etiquetas de curta duração. Na impressão por transferência térmica, ensaie papel semibrilhante com uma fita compatível.",
+        "Aplique a etiqueta no cartão que será usado e verifique a leitura do código de barras e a adesão após o manuseamento."
+      ],
+      [
+        "Embalagens rígidas",
+        "Considere BOPP se houver exposição à humidade e papel revestido para utilização em ambiente seco.",
+        "Ensaie na embalagem que será usada e verifique a adesão e o levantamento dos bordos após a exposição prevista à humidade ou à condensação."
+      ],
+      [
+        "Embalagens flexíveis e frascos deformáveis",
+        "Ensaie película de PE ou papel sintético em função da deformação da embalagem.",
+        "Dobre ou aperte repetidamente a embalagem etiquetada e verifique se aparecem rugas, fissuras ou bordos levantados."
+      ],
+      [
+        "Identificação de equipamentos e uso industrial",
+        "Considere PET quando a etiqueta estiver sujeita a atrito ou a produtos de limpeza.",
+        "Ensaie o material e a impressão com os produtos de limpeza e a abrasão previstos."
+      ]
+    ],
+    "specsHeading": "Especificações das bobinas a confirmar",
+    "specsIntro": "Ao pedir amostras ou um orçamento, indique a composição pretendida, a superfície de aplicação e os requisitos do equipamento.",
+    "fieldLabels": [
+      "Material frontal",
+      "Adesivo",
+      "Suporte antiaderente",
+      "Dimensões da bobina",
+      "Aplicação, utilização e ensaio"
+    ],
+    "confirm": "Confirme a combinação de materiais e as condições de ensaio na ficha técnica correspondente.",
+    "fieldDetails": [
+      "Gramagem do papel (g/m²) ou espessura da película (μm), acabamento e revestimento da superfície de impressão.",
+      "Tipo de adesivo e gramagem de aplicação (g/m²).",
+      "Material, gramagem ou espessura do suporte, força de descolagem e método de ensaio.",
+      "Largura da bobina, comprimento, diâmetro interior do mandril e sentido de enrolamento.",
+      "Temperatura de aplicação, intervalo de temperaturas em serviço e ensaio na embalagem e no equipamento que serão usados."
+    ],
+    "specsLink": "Comparar as opções de amostra A–D",
+    "filterLink": "Encontrar materiais",
+    "sampleLink": "Pedir uma amostra"
+  },
+  "ko": {
+    "heading": "용도별 라벨 소재 선택",
+    "intro": "부착면, 포장 형태, 사용 환경에 맞춰 후보를 고른 뒤 주문 전에 실제 생산 라인에서 시험하세요.",
+    "scenarios": [
+      [
+        "물류·소매 라벨",
+        "단기간 사용하는 라벨에는 직접 감열지를 검토하세요. 열전사 인쇄라면 호환 리본으로 반광 코팅지를 시험하세요.",
+        "실제 상자에 부착하고 취급한 뒤 바코드 판독과 점착 상태를 확인하세요."
+      ],
+      [
+        "경질 용기 라벨",
+        "습기에 노출되는 용도에는 BOPP, 건조한 환경에는 코팅지를 검토하세요.",
+        "실제 용기에 부착하고 예상되는 습기나 결로에 노출시킨 뒤 점착과 가장자리 들뜸을 확인하세요."
+      ],
+      [
+        "연포장·압착 용기 라벨",
+        "포장이 변형되는 정도에 따라 PE 필름이나 합성지를 시험하세요.",
+        "라벨을 붙인 포장을 반복해서 구부리거나 눌러 주름, 갈라짐, 가장자리 들뜸을 확인하세요."
+      ],
+      [
+        "설비 식별·산업용 라벨",
+        "마찰이나 세정제에 노출되는 설비 식별용 라벨에는 PET를 검토하세요.",
+        "실제 세정제와 마찰 조건에서 소재와 인쇄 상태를 시험하세요."
+      ]
+    ],
+    "specsHeading": "원단 롤 발주 전 확인 사항",
+    "specsIntro": "샘플이나 견적을 요청할 때 원하는 소재 구성, 부착면, 장비 요구 사항을 알려주세요.",
+    "fieldLabels": [
+      "표면재",
+      "점착제",
+      "이형지·이형필름",
+      "롤 치수",
+      "부착·사용·시험 조건"
+    ],
+    "confirm": "소재 조합과 시험 조건은 해당 기술자료에서 확인하세요.",
+    "fieldDetails": [
+      "종이는 평량(g/m²), 필름은 두께(μm)를 확인하고 인쇄면의 마감과 코팅도 확인합니다.",
+      "점착제 종류와 도포량(g/m²)을 확인합니다.",
+      "이형재의 재질, 평량 또는 두께, 박리력과 시험 방법을 확인합니다.",
+      "롤 폭과 길이, 지관 내경, 권취 방향을 확인합니다.",
+      "부착 온도와 사용 온도 범위를 구분해 확인하고 실제 포장과 장비로 시험합니다."
+    ],
+    "specsLink": "A–D 샘플 옵션 비교",
+    "filterLink": "소재 찾기",
+    "sampleLink": "샘플 요청"
+  },
+  "ur-PK": {
+    "heading": "استعمال کے مطابق لیبل کے مواد کا انتخاب",
+    "intro": "سطح، پیکج کی شکل اور استعمال کے ماحول کو مدنظر رکھیں۔ آرڈر سے پہلے اپنی لائن پر مواد کا مجموعہ آزمائیں۔",
+    "scenarios": [
+      [
+        "ترسیل اور خوردہ فروشی",
+        "مختصر مدت کے لیبل کے لیے ڈائریکٹ تھرمل کاغذ دیکھیں۔ تھرمل ٹرانسفر پرنٹنگ کے لیے موزوں ربن کے ساتھ نیم چمک دار کاغذ آزمائیں۔",
+        "اصل کارٹن پر لگا کر ہینڈلنگ کے بعد بارکوڈ کی خواندگی اور چپکاؤ چیک کریں۔"
+      ],
+      [
+        "سخت کنٹینر",
+        "نمی کا سامنا ہو تو BOPP اور خشک جگہوں کے لیے کوٹیڈ کاغذ آزمائیں۔",
+        "اصل کنٹینر پر لگا کر متوقع نمی یا قطرے بننے کے بعد چپکاؤ اور کناروں کا اٹھنا چیک کریں۔"
+      ],
+      [
+        "لچک دار پیکجنگ اور دبنے والی بوتلیں",
+        "پیکج کی شکل بدلنے کی حد کے مطابق PE فلم یا مصنوعی کاغذ آزمائیں۔",
+        "لیبل لگے پیکج کو بار بار موڑیں یا دبائیں اور جھریاں، دراڑیں یا اٹھے ہوئے کنارے دیکھیں۔"
+      ],
+      [
+        "آلات کی شناخت اور صنعتی استعمال",
+        "رگڑ یا صفائی کے محلول کا سامنا ہو تو آلات کی شناخت کے لیے PET زیرِ غور لائیں۔",
+        "استعمال میں آنے والے صفائی کے محلول اور متوقع رگڑ کے ساتھ مواد اور پرنٹ کو آزمائیں۔"
+      ]
+    ],
+    "specsHeading": "رول کا آرڈر دینے سے پہلے تصدیق طلب تفصیلات",
+    "specsIntro": "نمونہ یا قیمت کی درخواست میں مطلوبہ ساخت، لیبل لگانے کی سطح اور مشین کی ضروریات درج کریں۔",
+    "fieldLabels": [
+      "سطحی مواد",
+      "چپکنے والا مادہ",
+      "ریلیز لائنر",
+      "رول کے ابعاد",
+      "لگانے، استعمال اور آزمائش کی شرائط"
+    ],
+    "confirm": "مواد کے مجموعے اور آزمائش کی شرائط کی تصدیق متعلقہ تکنیکی ڈیٹا شیٹ سے کریں۔",
+    "fieldDetails": [
+      "کاغذ کا وزن فی مربع میٹر (g/m²) یا فلم کی موٹائی (μm)، اور پرنٹنگ کی سطح کی فنش اور کوٹنگ۔",
+      "چپکنے والے مادے کی قسم اور تہہ کا وزن فی مربع میٹر (g/m²)۔",
+      "لائنر کا مواد، وزن یا موٹائی، اور علیحدگی کی قوت کے ساتھ اس کی آزمائش کا طریقہ۔",
+      "رول کی چوڑائی، لمبائی، کور کا اندرونی قطر اور لپیٹنے کی سمت۔",
+      "لیبل لگانے کا درجۂ حرارت، استعمال کے دوران درجۂ حرارت کی حد اور اصل پیکج و مشین پر آزمائش۔"
+    ],
+    "specsLink": "نمونوں کے A–D اختیارات کا موازنہ",
+    "filterLink": "مواد تلاش کریں",
+    "sampleLink": "نمونے کی درخواست کریں"
+  },
+  "it": {
+    "heading": "Materiali per applicazione",
+    "intro": "Parti dalla superficie, dalla forma della confezione e dalle condizioni d’uso. Prova la combinazione sulla tua linea prima di ordinare.",
+    "scenarios": [
+      [
+        "Logistica e vendita al dettaglio",
+        "Valuta la carta termica diretta per etichette di breve durata. Per il trasferimento termico prova la carta semilucida con un nastro compatibile.",
+        "Applica l’etichetta sul cartone effettivo e verifica la leggibilità del codice a barre e l’adesione dopo la movimentazione."
+      ],
+      [
+        "Contenitori rigidi",
+        "Valuta il BOPP in presenza di umidità e la carta patinata in ambienti asciutti.",
+        "Prova l’etichetta sul contenitore effettivo e controlla adesione e sollevamento dei bordi dopo l’esposizione prevista a umidità o condensa."
+      ],
+      [
+        "Imballaggi flessibili e flaconi comprimibili",
+        "Prova film in PE o carta sintetica in base al grado di deformazione della confezione.",
+        "Piega o comprimi più volte la confezione etichettata e controlla se si formano pieghe, crepe o bordi sollevati."
+      ],
+      [
+        "Identificazione delle attrezzature e uso industriale",
+        "Valuta il PET per l’identificazione delle attrezzature soggette a sfregamento o a contatto con detergenti.",
+        "Prova il materiale e la stampa con i detergenti e le condizioni di abrasione previsti."
+      ]
+    ],
+    "specsHeading": "Specifiche delle bobine da confermare",
+    "specsIntro": "Nella richiesta di campioni o preventivo indica la struttura richiesta, la superficie di applicazione e i requisiti dell’attrezzatura.",
+    "fieldLabels": [
+      "Materiale frontale",
+      "Adesivo",
+      "Supporto siliconato",
+      "Dimensioni della bobina",
+      "Condizioni di applicazione, uso e prova"
+    ],
+    "confirm": "Verifica la combinazione dei materiali e le condizioni di prova nella scheda tecnica relativa.",
+    "fieldDetails": [
+      "Grammatura della carta (g/m²) o spessore del film (μm), finitura e rivestimento della superficie stampabile.",
+      "Tipo di adesivo e grammatura di spalmatura (g/m²).",
+      "Materiale, grammatura o spessore del supporto, forza di rilascio e relativo metodo di prova.",
+      "Larghezza, lunghezza, diametro interno dell’anima e direzione di avvolgimento.",
+      "Temperatura di applicazione, intervallo di temperatura in esercizio e prova con confezione e attrezzatura effettive."
+    ],
+    "specsLink": "Confronta le opzioni di campionatura A–D",
+    "filterLink": "Cerca i materiali",
+    "sampleLink": "Richiedi un campione"
+  },
+  "de": {
+    "heading": "Etikettenmaterial nach Anwendung",
+    "intro": "Wählen Sie anhand von Oberfläche, Verpackungsform und Einsatzbedingungen. Prüfen Sie den Materialaufbau vor der Bestellung auf Ihrer Anlage.",
+    "scenarios": [
+      [
+        "Logistik und Einzelhandel",
+        "Für kurzlebige Etiketten kommt direktthermisches Papier infrage. Prüfen Sie beim Thermotransferdruck seidenmattes Papier mit einem kompatiblen Farbband.",
+        "Bringen Sie das Etikett am tatsächlichen Karton an und prüfen Sie nach der Handhabung die Lesbarkeit des Barcodes und die Haftung."
+      ],
+      [
+        "Starre Behälter",
+        "Bei Feuchtigkeit kommt BOPP infrage, bei trockener Anwendung gestrichenes Papier.",
+        "Prüfen Sie am tatsächlichen Behälter, ob das Etikett nach der erwarteten Einwirkung von Feuchtigkeit oder Kondenswasser haftet und die Kanten anliegen."
+      ],
+      [
+        "Flexible Verpackungen und Quetschflaschen",
+        "Prüfen Sie je nach Verformung PE-Folie oder synthetisches Papier.",
+        "Biegen oder drücken Sie die etikettierte Verpackung mehrmals und achten Sie auf Falten, Risse und abstehende Kanten."
+      ],
+      [
+        "Gerätekennzeichnung und industrielle Anwendungen",
+        "Bei möglicher Reibung oder Kontakt mit Reinigungsmitteln kommt PET für Geräteetiketten infrage.",
+        "Prüfen Sie Material und Druckbild mit den tatsächlich verwendeten Reinigungsmitteln und der zu erwartenden Abriebbelastung."
+      ]
+    ],
+    "specsHeading": "Angaben zur Rollenspezifikation",
+    "specsIntro": "Nennen Sie bei der Muster- oder Angebotsanfrage den gewünschten Materialaufbau, die Klebefläche und die Anforderungen Ihrer Anlage.",
+    "fieldLabels": [
+      "Obermaterial",
+      "Klebstoff",
+      "Trennmaterial",
+      "Rollenabmessungen",
+      "Aufbringung, Einsatz und Prüfung"
+    ],
+    "confirm": "Gleichen Sie den Materialaufbau und die Prüfbedingungen mit dem zugehörigen technischen Datenblatt ab.",
+    "fieldDetails": [
+      "Flächengewicht des Papiers (g/m²) oder Foliendicke (μm), Oberflächenfinish und Beschichtung der bedruckbaren Seite.",
+      "Klebstofftyp und Auftragsgewicht (g/m²).",
+      "Material, Flächengewicht oder Dicke des Trennmaterials sowie Trennkraft mit Prüfverfahren.",
+      "Rollenbreite, Rollenlänge, Hülseninnendurchmesser und Wickelrichtung.",
+      "Aufbringtemperatur, Einsatztemperaturbereich sowie Prüfung an der tatsächlichen Verpackung und Anlage."
+    ],
+    "specsLink": "Musteroptionen A–D vergleichen",
+    "filterLink": "Materialien finden",
+    "sampleLink": "Muster anfragen"
+  }
+}
