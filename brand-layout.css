@@ -415,6 +415,7 @@
 
 .section-intro-copy p {
   margin: .8em 0 0;
+  color: var(--cream);
   font-size: clamp(1rem, 1.2vw, 1.135rem);
   line-height: 1.7;
   overflow-wrap: anywhere;

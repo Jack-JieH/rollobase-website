@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-sections">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-contrast">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
