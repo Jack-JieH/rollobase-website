@@ -11,16 +11,41 @@ from priority_locales import ROUTES as PRIORITY_ROUTES, language_option
 
 ROOT = Path(__file__).parent
 DATE = '2026-11-29'
+PRACTICE_DATE = '2026-12-05'
 COLD_DATE = '2026-11-21'
 COLD = 'bopp-chilled-bottles'
 ORIGINAL_GUIDES = tuple(SLUGS) + (COLD,)
 NEW_GUIDES = ('glassine-vs-pet-liners', 'cold-chain-adhesive-trial', 'jumbo-roll-storage')
-GUIDES = ORIGINAL_GUIDES + NEW_GUIDES
+PRACTICE_GUIDES = ('die-cut-matrix-stripping', 'finished-label-barcode-verification', 'thermal-transfer-ribbon-compatibility')
+GUIDES = ORIGINAL_GUIDES + NEW_GUIDES + PRACTICE_GUIDES
 LIMITED = ('ko', 'ur-PK', 'it', 'de')
 CODES = {
     'es-419': 'es', 'en': 'en', 'zh-Hant': 'zh', 'zh-Hans': 'zh-cn', 'ru': 'ru',
     'ja': 'ja', 'pt-PT': 'pt', 'ko': 'ko', 'ur-PK': 'ur', 'it': 'it', 'de': 'de',
 }
+PRACTICE_IMAGES = dict(zip(PRACTICE_GUIDES, (
+    ('/photos/release-liner.webp', 880, 660),
+    ('/photos/news-barcode-quiet-zone.webp', 1000, 560),
+    ('/photos/ribbon-wax-resin.webp', 880, 660),
+)))
+IMAGE_ALTS = {
+    'es-419': ('Rollo de papel siliconado', 'Ejemplo de un código de barras con zona de silencio libre y otro con interferencias', 'Rollos de cinta de transferencia térmica'),
+    'en': ('Roll of release liner paper', 'Two barcodes illustrating a clear and an obstructed quiet zone', 'Rolls of thermal transfer ribbon'),
+    'zh-Hant': ('離型底紙卷', '條碼留白完整與留白遭侵入的對照示意', '熱轉印碳帶卷'),
+    'zh-Hans': ('离型底纸卷', '条码留白完整与留白被侵占的对照示意', '热转印碳带卷'),
+    'ru': ('Рулон антиадгезионной бумаги', 'Штрихкоды со свободной и перекрытой зоной покоя', 'Рулоны термотрансферной ленты'),
+    'ja': ('剥離紙のロール', '余白が確保されたバーコードと余白に印刷が入り込んだ例', '熱転写リボンのロール'),
+    'pt-PT': ('Bobine de papel siliconado', 'Códigos de barras com margens de silêncio livre e obstruída', 'Rolos de fita de transferência térmica'),
+    'ko': ('이형지 롤', '여백이 확보된 바코드와 여백이 침범된 바코드 비교', '열전사 리본 롤'),
+    'ur-PK': ('ریلیز لائنر کاغذ کا رول', 'بارکوڈ کے گرد صاف اور رکاوٹ والی خالی جگہ کی مثالیں', 'تھرمل ٹرانسفر ربن کے رول'),
+    'it': ('Rotolo di carta siliconata', 'Due codici a barre con zona di rispetto libera e con interferenze', 'Rotoli di nastro a trasferimento termico'),
+    'de': ('Rolle mit Trennpapier', 'Zwei Strichcodes mit freier und beeinträchtigter Ruhezone', 'Rollen mit Thermotransfer-Farbband'),
+}
+PRACTICE_CSS = '''
+.news-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#eef0f2;border-radius:8px}
+.news-card .news-cover{margin-bottom:16px}
+.news-article .news-cover{margin:22px 0 26px}
+'''
 CATALOG = {
     'es-419': '/materiales-autoadhesivos-bobinas-madre',
     'en': '/self-adhesive-labelstock-jumbo-rolls',
@@ -145,9 +170,18 @@ def add_news_nav(html, lang):
     )
 
 
-def card(route, title, description):
+def cover(guide, lang, decorative=False):
+    if guide not in PRACTICE_IMAGES:
+        return ''
+    url, width, height = PRACTICE_IMAGES[guide]
+    alt = '' if decorative else IMAGE_ALTS[lang][PRACTICE_GUIDES.index(guide)]
+    return (f'<img class="news-cover" src="{url}" width="{width}" height="{height}" '
+            f'alt="{escape(alt, quote=True)}" loading="lazy" decoding="async">')
+
+
+def card(route, title, description, image=''):
     return (
-        f'<article class="news-card"><h2><a href="{route}">{escape(title)}</a></h2>'
+        f'<article class="news-card">{image}<h2><a href="{route}">{escape(title)}</a></h2>'
         f'<p>{escape(description)}</p></article>'
     )
 
@@ -156,10 +190,13 @@ def article_body(guide, lang, copy):
     title, description, *sections = copy
     hub, _, sources, sample, catalog = HEADERS[lang]
     date = COLD_DATE if guide == COLD else DATE if guide in NEW_GUIDES else '2026-11-24'
+    if guide in PRACTICE_GUIDES:
+        date = PRACTICE_DATE
     source_links = NEW_REFS.get(guide, REFS.get(SLUGS.index(guide)) if guide in SLUGS else None)
     body = (
         f'<article class="news-article"><nav><a href="{hub_path(lang)}">{escape(hub)}</a></nav><h1>{escape(title)}</h1>'
         f'<p class="news-meta">RolloBase · <time datetime="{date}">{date}</time></p><p class="news-lead">{escape(description)}</p>'
+        + cover(guide, lang)
     )
     body += ''.join(f'<h2>{escape(heading)}</h2><p>{escape(text)}</p>' for heading, text in zip(sections[::2], sections[1::2]))
     if source_links:
@@ -173,7 +210,7 @@ def article_body(guide, lang, copy):
     return body, date
 
 
-def render_new(template, title, description, body, paths, lang, origin, date=None):
+def render_new(template, title, description, body, paths, lang, origin, date=None, image_url=''):
     shell = news_picker(template.split('</head>', 1)[1], paths, lang)
     shell = replace_once(r'(<main\b[^>]*>).*?(</main>)', lambda m: m[1] + body + m[2], shell)
     styles = ''.join(STYLESHEET.findall(template)).replace('<link rel="stylesheet" href="/news.css">', '')
@@ -183,8 +220,11 @@ def render_new(template, title, description, body, paths, lang, origin, date=Non
              'url':canonical, 'inLanguage':lang, 'publisher':{'@id':origin + '/#organization',
                                                               '@type':'Organization', 'name':'RolloBase'}}
     if date:
-        graph.update(headline=title, datePublished=date, dateModified=DATE,
+        graph.update(headline=title, datePublished=date, dateModified=max(date, DATE),
                      mainEntityOfPage=canonical, author={'@type':'Organization','name':'RolloBase'})
+    if image_url:
+        graph['image'] = image_url
+    social_image = f'<meta property="og:image" content="{image_url}">' if image_url else ''
     encoded = json.dumps(graph, ensure_ascii=False).replace('</', '<\\/')
     lang_attr = f'lang="{lang}"' + (' dir="rtl"' if lang == 'ur-PK' else '')
     return (
@@ -195,13 +235,18 @@ def render_new(template, title, description, body, paths, lang, origin, date=Non
         f'<meta property="og:title" content="{escape(title, quote=True)}">'
         f'<meta property="og:description" content="{escape(description, quote=True)}">'
         f'<meta property="og:url" content="{canonical}"><meta property="og:type" content="{"article" if date else "website"}">'
-        f'<meta property="og:site_name" content="RolloBase">{styles}<link rel="stylesheet" href="/news.css">'
+        f'<meta property="og:site_name" content="RolloBase">{social_image}{styles}<link rel="stylesheet" href="/news.css">'
         f'<script type="application/ld+json">{encoded}</script></head>{shell}'
     )
 
 
 def apply_news_library(dist, origin):
     data = json.loads((ROOT / 'news-library-copy.json').read_text(encoding='utf-8'))
+    data.update(json.loads((ROOT / 'news-practice-copy.json').read_text(encoding='utf-8')))
+    barcode_photo = ROOT / 'news-barcode-quiet-zone.webp'
+    (dist / 'photos' / barcode_photo.name).write_bytes(barcode_photo.read_bytes())
+    with (dist / 'news.css').open('a', encoding='utf-8') as stylesheet:
+        stylesheet.write(PRACTICE_CSS)
     templates = {}
     hubs = {lang: hub_path(lang) for lang in CODES}
     for lang in CODES:
@@ -234,16 +279,17 @@ def apply_news_library(dist, origin):
                     copy = list(copy[:2]) + [part for pair in zip(OLD_HEADINGS[lang], copy[2:]) for part in pair]
                 title, description = copy[:2]
                 body, date = article_body(guide, lang, copy)
-                html = render_new(templates[lang], title, description, body, paths, lang, origin, date)
-                new_cards[lang][guide] = card(route, title, description)
-                entries[route] = DATE
+                image_url = origin + PRACTICE_IMAGES[guide][0] if guide in PRACTICE_IMAGES else ''
+                html = render_new(templates[lang], title, description, body, paths, lang, origin, date, image_url)
+                new_cards[lang][guide] = card(route, title, description, cover(guide, lang, decorative=True))
+                entries[route] = max(date, DATE)
             file.parent.mkdir(parents=True, exist_ok=True)
             file.write_text(html, encoding='utf-8')
 
     for lang, route in hubs.items():
         file = file_for(dist, route)
         heading, description, *_ = HEADERS[lang]
-        cards = ''.join(new_cards[lang][guide] for guide in NEW_GUIDES + (COLD,) + tuple(SLUGS)
+        cards = ''.join(new_cards[lang][guide] for guide in PRACTICE_GUIDES + NEW_GUIDES + (COLD,) + tuple(SLUGS)
                         if guide in new_cards[lang])
         if file.exists():
             html = templates[lang]
@@ -253,7 +299,7 @@ def apply_news_library(dist, origin):
         else:
             body = f'<h1>{escape(heading)}</h1><p class="news-lead">{escape(description)}</p><div class="news-grid">{cards}</div>'
             html = render_new(templates[lang], heading, description, body, hubs, lang, origin)
-        entries[route] = DATE
+        entries[route] = PRACTICE_DATE
         file.write_text(html, encoding='utf-8')
 
     sitemap = dist / 'sitemap.xml'

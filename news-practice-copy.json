@@ -1,0 +1,338 @@
+{
+  "die-cut-matrix-stripping": {
+    "es-419": [
+      "¿Por qué se rompe la matriz al troquelar etiquetas autoadhesivas?",
+      "Si la matriz de descarte se rompe o arrastra etiquetas, guarda una muestra buena y una con la falla. Compara el corte, el liner y el retiro de matriz para ubicar el problema.",
+      "Revisa el corte y la posición de la falla",
+      "Busca tramos sin cortar o hilos de adhesivo en el contorno. Si la falla se repite en el mismo carril o cavidad, compara esa posición con las demás usando muestras de la misma bobina jumbo.",
+      "Inspecciona el liner después del troquelado",
+      "Despega varias etiquetas de distintas posiciones y revisa si el liner presenta marcas profundas, fisuras o cortes que lo atraviesan. Al cambiar el material o el espesor del liner, confirma con el proveedor del troquel que la herramienta y el yunque sean adecuados.",
+      "Compara el arranque con la velocidad de producción",
+      "Mantén el material, el diseño y el troquel. Compara el arranque con la velocidad habitual y registra dónde se rompe la matriz, levanta etiquetas o forma hilos de adhesivo. Anota el ángulo de retiro y la tensión. Si ajustas alguno, cambia solo una variable por prueba. La fuerza de despegue del adhesivo y la fuerza de separación del liner a alta velocidad miden propiedades distintas. Conserva muestras buenas y defectuosas para confirmar el ajuste en máquina."
+    ],
+    "en": [
+      "Why does the waste matrix break when die-cutting self-adhesive labels?",
+      "If the waste matrix breaks or lifts finished labels, keep a good sample and a defective one. Compare the cut, the release liner and the stripping conditions to narrow down the cause.",
+      "Check the cut and where the defect repeats",
+      "Look for uncut sections or adhesive strings along the cut edge. If the defect keeps appearing in the same lane or die cavity, compare that position with the other positions using samples from the same jumbo roll.",
+      "Inspect the release liner after die-cutting",
+      "Peel labels from several positions and check the liner for deep impressions, cracks or cuts through the liner. When changing the liner material or thickness, confirm die and anvil compatibility with the tooling supplier.",
+      "Compare startup and production speeds",
+      "Keep the material, label design and die the same. Compare startup with normal production speed and record where the waste matrix breaks, picks up labels or pulls adhesive strings. Record the stripping angle and tension. If you adjust the settings, change one variable per run. Adhesive peel adhesion and high-speed liner release measure different properties. Keep good and defective samples for confirmation on the production press."
+    ],
+    "zh-Hant": [
+      "不乾膠母卷模切後排廢斷裂，先檢查哪三處？",
+      "廢料帶斷裂或成品標籤被一併帶起時，先各留一份正常與異常的樣張，再比對刀線、離型底材與排廢條件。",
+      "確認刀線是否切完整",
+      "檢查刀線是否有未切斷的段落，或排廢時是否沿切口拉出膠絲。若總在同一排道或刀穴出現，用同一母卷的樣張和其他位置比對，標記異常發生的位置。",
+      "剝開標籤檢查離型底材",
+      "從不同位置剝開幾張標籤，查看離型底材有無深壓痕、裂口或切穿。更換底材材質或厚度時，請刀模供應商協助確認刀模與承壓輥是否適配。",
+      "比較起機與量產速度",
+      "固定材料、標籤圖形與刀模，比較起機與平常生產速度。記錄斷帶、帶標或拉膠的位置，以及當時的排廢角度和張力。需要調整時，一次只改一項。膠黏劑的剝離黏著力與底材的高速離型力測的是不同性能。保留正常與異常樣張，便於回到量產設備複驗。"
+    ],
+    "zh-Hans": [
+      "不干胶母卷模切后排废断带，先检查哪三处？",
+      "废料带断裂或成品标签被一并带起时，先各留一份正常与异常的样张，再对比刀线、离型底材与排废条件。",
+      "确认刀线是否切完整",
+      "检查刀线是否有未切断的段落，或排废时是否沿切口拉出胶丝。若总在同一排道或刀穴出现，用同一母卷的样张和其他位置对比，标记异常发生的位置。",
+      "揭开标签检查离型底材",
+      "从不同位置揭开几张标签，查看离型底材有无深压痕、裂口或切穿。更换底材材质或厚度时，请刀模供应商协助确认刀模与承压辊是否适配。",
+      "比较开机与量产速度",
+      "固定材料、标签图形与刀模，比较开机与平常生产速度。记录断带、带标或拉胶的位置，以及当时的排废角度和张力。需要调整时，每次只改一项。胶黏剂的剥离粘着力与底材的高速离型力测的是不同性能。保留正常与异常样张，便于回到量产设备复验。"
+    ],
+    "ru": [
+      "Почему рвётся облой при высечке самоклеящихся этикеток?",
+      "Если облой рвётся или поднимает готовые этикетки, сохраните образец без дефекта и образец с дефектом. Сравните линию высечки, подложку и условия снятия облоя.",
+      "Проверьте контур высечки и место дефекта",
+      "Осмотрите контур на наличие непрорезанных участков и клеевых нитей. Если дефект повторяется на одной дорожке или в одной позиции штампа, сравните её с остальными позициями на образцах из того же рулона.",
+      "Осмотрите антиадгезионную подложку после высечки",
+      "Снимите несколько этикеток с разных участков и проверьте, есть ли на подложке глубокие следы, трещины или сквозные прорезы. При смене материала или толщины подложки уточните у поставщика оснастки, подходят ли штамп и опорный вал.",
+      "Сравните пусковую и рабочую скорости",
+      "Используйте один материал, макет и штамп. Отмечайте места обрыва облоя, подъёма этикеток или появления клеевых нитей. Запишите угол снятия и натяжение. При необходимости меняйте по одному параметру за прогон. Адгезия при отслаивании и усилие отделения от подложки на высокой скорости характеризуют разные свойства. Сохраните оба образца для повторной проверки на производственной машине."
+    ],
+    "ja": [
+      "粘着ラベルの型抜き後にカスが切れるとき、どこを確認する？",
+      "カスが途中で切れたり、製品ラベルが一緒にはがれたりしたら、良品と不良品を残します。抜き線、剥離ライナー、カス上げの条件を順に比べます。",
+      "抜き線と不具合の発生位置を確認",
+      "抜き残しや、カス上げ時に切り口から粘着剤が糸を引く箇所がないか確認します。同じ列や同じ刃型位置で繰り返す場合は、同じ原反ロールから取ったほかの位置のサンプルと比べます。",
+      "剥離ライナーに傷がないか確認",
+      "位置を変えながらラベルを数枚はがし、剥離ライナーに深い押し跡、亀裂、切り抜けがないかを見ます。ライナーの材質や厚みを変える場合は、刃型と受け側ローラーの適合を刃型メーカーに確認します。",
+      "立ち上げ時と量産時の速度で比較",
+      "原反、ラベル形状、刃型をそろえ、立ち上げ時と通常の生産速度で比べます。カス切れ、ラベル浮き、粘着剤の糸引きの位置と、そのときのカス上げ角度や張力を記録します。調整する場合は一度に一条件だけ変えます。粘着力の剥離試験とライナーの高速剥離力は異なる特性を測ります。良品と不良品を残し、量産機で結果を再確認します。"
+    ],
+    "pt-PT": [
+      "Porque rompe a matriz de desperdício no corte de etiquetas autoadesivas?",
+      "Se a matriz de desperdício romper ou levantar etiquetas, guarde uma amostra boa e outra com defeito. Compare o corte, o suporte siliconado e as condições de remoção.",
+      "Verifique o corte e onde a falha se repete",
+      "Procure zonas que ficaram por cortar ou fios de adesivo junto à linha de corte. Se a falha ocorrer sempre na mesma pista ou cavidade, compare essa posição com as restantes em amostras da mesma bobina-mãe.",
+      "Inspecione o suporte siliconado após o corte",
+      "Descole etiquetas em vários pontos e procure marcas profundas, fissuras ou cortes que atravessem o suporte. Se mudar o material ou a espessura do suporte, confirme com o fornecedor do cortante a compatibilidade da ferramenta e do cilindro de apoio.",
+      "Compare a velocidade de arranque com a de produção",
+      "Mantenha o material, o desenho e o cortante. Registe onde a matriz rompe, levanta etiquetas ou puxa fios de adesivo. Anote também o ângulo de remoção e a tensão. Se for necessário ajustar a máquina, altere uma variável por ensaio. A adesão por descasque e a força de separação do suporte a alta velocidade medem propriedades diferentes. Guarde ambos os tipos de amostra para repetir a verificação na máquina de produção."
+    ],
+    "ko": [
+      "점착 라벨을 다이커팅한 뒤 매트릭스가 끊어지면 어디부터 확인할까요?",
+      "폐기 매트릭스가 끊어지거나 완성 라벨이 함께 들리면 정상 샘플과 불량 샘플을 각각 보관합니다. 절단선, 이형지, 매트릭스 제거 조건을 차례로 비교합니다.",
+      "절단선과 불량 발생 위치 확인",
+      "완전히 잘리지 않은 부분이나 절단선을 따라 점착제가 실처럼 늘어나는 곳이 있는지 살핍니다. 같은 열이나 칼날 위치에서 반복되면 같은 원단 롤에서 채취한 다른 위치의 샘플과 비교합니다.",
+      "다이커팅 후 이형지 손상 확인",
+      "서로 다른 위치에서 라벨을 몇 장 떼어내어 이형지에 깊은 눌림 자국, 균열, 관통 절단이 있는지 봅니다. 이형지의 재질이나 두께를 바꿀 때는 칼날과 받침 롤러의 적합성을 금형 공급사에 확인합니다.",
+      "시동 속도와 양산 속도 비교",
+      "원단, 라벨 도안, 칼날을 그대로 두고 시동 속도와 평소 생산 속도를 비교합니다. 매트릭스가 끊어진 곳, 라벨이 들린 곳, 점착제가 늘어난 곳과 당시의 박리 각도와 장력을 기록합니다. 조정할 때는 시험마다 한 가지 변수만 바꿉니다. 점착제의 박리 접착력과 이형지의 고속 박리력은 서로 다른 특성을 측정합니다. 정상 샘플과 불량 샘플을 남겨 양산 설비에서 다시 확인합니다."
+    ],
+    "ur-PK": [
+      "خود چپکنے والے لیبلز کی ڈائی کٹنگ کے بعد اضافی جالی کیوں ٹوٹتی ہے؟",
+      "اگر اضافی جالی ٹوٹے یا تیار لیبل بھی ساتھ اٹھ جائیں تو ایک درست اور ایک خراب نمونہ محفوظ کریں۔ کٹ کی لکیر، ریلیز لائنر اور جالی اتارنے کے حالات کا موازنہ کریں۔",
+      "کٹ کی لکیر اور خرابی کی جگہ دیکھیں",
+      "کناروں پر ایسے حصے تلاش کریں جو پوری طرح نہ کٹے ہوں یا جن پر گوند کے دھاگے کھنچتے ہوں۔ اگر خرابی ایک ہی قطار یا ڈائی کی ایک ہی جگہ پر دہرائی جائے تو اسی جمبو رول کے دوسرے حصوں کے نمونوں سے موازنہ کریں۔",
+      "ڈائی کٹنگ کے بعد ریلیز لائنر دیکھیں",
+      "مختلف جگہوں سے چند لیبل ہٹا کر لائنر پر گہرے نشان، دراڑ یا آر پار کٹ تلاش کریں۔ اگر لائنر کا مواد یا موٹائی بدلیں تو ڈائی فراہم کرنے والے سے پوچھیں کہ ڈائی اور اس کے نیچے والا رولر اس لائنر کے لیے موزوں ہیں۔",
+      "ابتدائی اور پیداواری رفتار کا موازنہ کریں",
+      "مواد، ڈیزائن اور ڈائی ایک جیسے رکھیں۔ جالی ٹوٹنے، لیبل اٹھنے یا گوند کے دھاگے بننے کی جگہ کے ساتھ جالی اتارنے کا زاویہ اور کھنچاؤ درج کریں۔ ترتیبات بدلنی ہوں تو ہر آزمائش میں صرف ایک چیز تبدیل کریں۔ چپکنے والی تہہ کی اکھاڑنے کی قوت اور تیز رفتار پر لائنر سے الگ ہونے کی قوت مختلف خصوصیات کو ظاہر کرتی ہیں۔ دونوں نمونے پیداواری مشین پر دوبارہ جانچ کے لیے محفوظ رکھیں۔"
+    ],
+    "it": [
+      "Perché la matrice di scarto si rompe dopo la fustellatura delle etichette autoadesive?",
+      "Se la matrice di scarto si rompe o solleva le etichette finite, conserva un campione conforme e uno difettoso. Confronta il taglio, il liner e le condizioni di sfridatura.",
+      "Controlla il taglio e la posizione del difetto",
+      "Cerca tratti rimasti uniti o filamenti di adesivo lungo il bordo. Se il difetto si ripete nella stessa pista o cavità della fustella, confronta quella posizione con le altre su campioni della stessa bobina madre.",
+      "Controlla il liner dopo la fustellatura",
+      "Stacca alcune etichette in punti diversi e verifica se nel liner ci sono impronte profonde, fessure o tagli passanti. Se cambi il materiale o lo spessore del liner, verifica con il fornitore della fustella che l’utensile e il cilindro di contrasto siano adatti.",
+      "Confronta la velocità di avviamento con quella di produzione",
+      "Mantieni invariati materiale, sagoma e fustella. Registra dove lo sfrido si rompe, solleva le etichette o trascina l’adesivo. Annota anche l’angolo di sfridatura e la tensione. Se vari le impostazioni, cambia un solo parametro per prova. L’adesione al distacco e la forza di rilascio del liner ad alta velocità misurano proprietà diverse. Conserva entrambi i campioni per una verifica sulla macchina di produzione."
+    ],
+    "de": [
+      "Warum reißt das Stanzgitter bei selbstklebenden Etiketten?",
+      "Wenn das Stanzgitter reißt oder Etiketten mit abhebt, behalten Sie ein fehlerfreies und ein fehlerhaftes Muster. Vergleichen Sie die Stanzlinie, das Trägermaterial und die Bedingungen beim Entgittern.",
+      "Schnittkontur und Fehlerposition prüfen",
+      "Achten Sie auf nicht durchtrennte Abschnitte und Klebstofffäden entlang der Stanzlinie. Wiederholt sich der Fehler in derselben Bahn oder an derselben Stanzposition, vergleichen Sie diese Stelle mit anderen Positionen auf derselben Mutterrolle.",
+      "Trägermaterial nach dem Stanzen kontrollieren",
+      "Ziehen Sie an mehreren Stellen Etiketten ab und prüfen Sie das Trägermaterial auf tiefe Druckspuren, Risse und Durchstiche. Klären Sie beim Wechsel des Trägermaterials oder der Dicke mit dem Werkzeuglieferanten, ob Stanzwerkzeug und Gegenstanzzylinder dafür geeignet sind.",
+      "Anfahrgeschwindigkeit und Produktionsgeschwindigkeit vergleichen",
+      "Halten Sie Material, Etikettenform und Werkzeug konstant. Protokollieren Sie, wo das Gitter reißt, Etiketten abhebt oder Klebstofffäden zieht. Notieren Sie Abzugswinkel und Bahnspannung. Ändern Sie bei Bedarf pro Versuch nur einen Parameter. Die Schälhaftung des Klebstoffs und die Trennkraft des Trägers bei hoher Abzugsgeschwindigkeit beschreiben unterschiedliche Eigenschaften. Bewahren Sie beide Muster für die Nachprüfung auf der Produktionsmaschine auf."
+    ]
+  },
+  "finished-label-barcode-verification": {
+    "es-419": [
+      "Cómo verificar el código de barras al cambiar el material frontal de una etiqueta autoadhesiva",
+      "Prueba el código ya aplicado al envase real. El mismo procedimiento sirve para etiquetas logísticas de papel térmico directo y etiquetas de BOPP transparente para botellas.",
+      "Prepara muestras comparables en condiciones de producción",
+      "Imprime el mismo diseño y los mismos datos codificados sobre el material actual y el nuevo. Usa el equipo y el proceso previstos para la tirada. Si la etiqueta llevará laminado o barniz, aplica el mismo acabado a ambas muestras y pégalas en el envase real antes de compararlas.",
+      "Revisa la zona de silencio, el contraste y la ubicación",
+      "Asegúrate de que el texto, los gráficos y el borde del troquelado respeten el espacio requerido alrededor del código. Prueba la etiqueta térmica directa sobre la caja que se usará en la operación. Coloca el BOPP transparente en la botella real para comprobar el efecto del color del envase o de su contenido, los reflejos y la curvatura. Evita los pliegues y las uniones que deformen el símbolo.",
+      "Prueba la lectura, comprueba los datos y verifica la calidad",
+      "Usa el lector del cliente en la posición habitual de trabajo y compara los datos decodificados con los esperados. Para la aceptación formal, usa un verificador adecuado y aplica los requisitos de la simbología y del uso previsto. Conserva una muestra y registra el material frontal, el envase, los ajustes de impresión y el acabado para repetir la prueba."
+    ],
+    "en": [
+      "How to verify barcodes after changing label facestock",
+      "Test the barcode on the finished package after changing pressure-sensitive label facestock. The same workflow applies to direct thermal shipping labels and clear BOPP bottle labels.",
+      "Make a side-by-side trial under production conditions",
+      "Print the same artwork and encoded data on the current and proposed facestock. Use the planned production equipment and process. If the label will be laminated or varnished, finish both samples the same way and apply them to actual packaging before comparing them.",
+      "Check the quiet zone, contrast and placement on the package",
+      "Keep text, graphics and die-cut edges clear of the space required around the barcode. Trial a direct thermal shipping label on the carton it will be used on. For clear BOPP, check the label on the actual bottle. The color of the container or its contents, glare and curvature can all affect readability. Avoid folds and seams that distort the symbol.",
+      "Scan in use, check the data and verify print quality",
+      "Test with the customer's scanner from the usual working position and compare the decoded data with the expected values. For formal acceptance, use a suitable barcode verifier and apply the requirements for the symbology and intended use. Keep a sample and record the facestock, package, print settings and finishing steps so the trial can be repeated."
+    ],
+    "zh-Hant": [
+      "不乾膠標籤換面材後，如何驗證成品條碼？",
+      "將新面材印成標籤、貼到實際包裝上，再檢查條碼的留白、對比和編碼資料。從熱感紙物流標籤到透明 BOPP 瓶標，都可以用同一套流程驗收。",
+      "用量產條件做一組對照樣",
+      "用相同的條碼圖稿和資料，比較原面材與新面材。試樣採用預計量產的設備與加工方式。若成品會覆膜或上光，兩組都要完成相同的加工，再貼到實際包裝上比較。",
+      "在實際包裝上檢查留白、對比和位置",
+      "確認文字、圖案或模切邊緣有沒有侵入條碼周圍的留白區。熱感紙物流標籤可貼在實際使用的紙箱上測讀。透明 BOPP 瓶標則要貼到實際瓶身，觀察瓶身或內容物顏色、反光和曲面對讀碼的影響。也要避開會使條碼變形的折線與接縫。",
+      "做現場掃讀、核對資料，再驗證印刷品質",
+      "用客戶現場的掃描器，在正常作業位置和角度試讀。把讀出的資料與預期內容逐項核對。若有正式驗收要求，再依碼制與用途，使用適用的條碼驗證器取得品質報告。留下樣張並記錄面材、包裝、印刷與加工設定，方便日後換料時重做對照。"
+    ],
+    "zh-Hans": [
+      "不干胶标签更换面材后，如何验证成品条码？",
+      "将新面材印成标签，贴到实际包装上，再检查条码的留白区、对比度和编码数据。热敏纸物流标签和透明 BOPP 瓶标都可以用这套流程验收。",
+      "按量产条件制作对照样品",
+      "用相同的条码图稿和数据，比对原面材与新面材。试样应采用计划用于量产的设备和加工工艺。如果成品需要覆膜或上光，两组样品都完成同样的加工，再贴到实际包装上比较。",
+      "在实际包装上检查留白、对比度和贴标位置",
+      "确认文字、图案或模切边缘有没有侵入条码周围的留白区。热敏纸物流标签可贴在实际使用的纸箱上试扫。透明 BOPP 瓶标要贴在实际瓶身上，观察瓶身或内容物颜色、反光和曲面对识读的影响。也要避开会使条码变形的折线和接缝。",
+      "进行现场试扫、核对数据和正式验证",
+      "用客户现场的扫描器，在正常作业位置和角度试扫，并逐项核对扫描结果与预期数据。如有正式验收要求，按码制和用途选择适用的条码验证仪并出具质量报告。留样并记录面材、包装、印刷和加工设置，便于下次换料时复测。"
+    ],
+    "ru": [
+      "Как проверить штрихкод после замены лицевого материала самоклеящейся этикетки",
+      "Проверьте штрихкод на готовой упаковке. Такой порядок подходит и для логистических этикеток с прямой термопечатью, и для прозрачных этикеток из БОПП на бутылках.",
+      "Подготовьте образцы в условиях серийного выпуска",
+      "Напечатайте один и тот же макет с одинаковыми данными на текущем и новом лицевом материале. Используйте оборудование и технологический процесс, запланированные для тиража. Если предусмотрены ламинация или лакирование, обработайте оба образца одинаково и наклейте их на упаковку, которая будет использоваться в продаже или отгрузке.",
+      "Оцените свободную зону, контраст и положение на упаковке",
+      "Убедитесь, что текст, графика и край высечки не заходят в свободную зону вокруг кода. Логистическую термоэтикетку проверьте на используемой коробке. Прозрачную этикетку из БОПП наклейте на фактическую бутылку и оцените влияние цвета тары или содержимого, бликов и кривизны. Избегайте сгибов и швов, которые искажают символ.",
+      "Проверьте считывание, данные и качество печати",
+      "Считайте код сканером клиента с обычной рабочей позиции и сверьте полученные данные с ожидаемыми. Для формальной приёмки используйте подходящий верификатор и требования, применимые к формату кода и его назначению. Сохраните образец и запишите лицевой материал, тип упаковки, параметры печати и отделки."
+    ],
+    "ja": [
+      "粘着ラベルの表面基材を変えたら、バーコードはどう検証する？",
+      "新しい基材に印字し、実際の包装に貼ってから読み取りを確認します。物流用の感熱紙ラベルにも、透明BOPPのボトルラベルにも使える手順です。",
+      "量産条件で比較サンプルを作る",
+      "現行品と新しい表面基材に、同じデザインと同じデータのバーコードを印字します。量産で使う設備と工程で作り、ラミネートやニス加工がある場合は両方に同じ仕上げを施します。実際の包装に貼ってから比較します。",
+      "包装に貼った状態で余白、コントラスト、位置を見る",
+      "文字や図柄、抜き加工の端がバーコードに必要な余白（クワイエットゾーン）にかかっていないか確認します。感熱紙の物流ラベルは運用時の段ボール箱に、透明BOPPラベルは実際に使うボトルに貼ります。容器や中身の色、反射、曲面による読み取りへの影響を確認し、コードがゆがむ折り目や継ぎ目は避けます。",
+      "現場での読み取り、データ照合、印字品質検証を行う",
+      "お客様の現場で使うスキャナーで、通常の作業位置から読み取り、読み取ったデータと予定のデータを照合します。正式な受入検査では、コードの種類と用途に合ったバーコード検証機と評価条件を使い、結果を残します。次の材料変更に備え、サンプルと基材、包装、印字条件、仕上げの記録を保管します。"
+    ],
+    "pt-PT": [
+      "Como verificar o código de barras após mudar o material frontal da etiqueta",
+      "Teste o código na embalagem final. O mesmo procedimento aplica-se a etiquetas logísticas de papel térmico direto e a etiquetas em BOPP transparente para garrafas.",
+      "Prepare amostras nas condições de produção",
+      "Imprima o mesmo original e os mesmos dados no material frontal atual e no novo. Use o equipamento e o processo previstos para a produção. Se a etiqueta for laminada ou envernizada, aplique o mesmo acabamento às duas amostras. Compare-as depois de coladas na embalagem real.",
+      "Confirme a margem livre, o contraste e a posição do código",
+      "Garanta que o texto, os elementos gráficos e o bordo do corte não invadem a zona de silêncio do código. Teste a etiqueta térmica na caixa de cartão que será utilizada. No caso do BOPP transparente, aplique a etiqueta na garrafa real e avalie a influência da cor do recipiente ou do conteúdo, dos reflexos e da curvatura. Evite dobras e juntas que deformem o símbolo.",
+      "Teste a leitura, confira os dados e verifique a impressão",
+      "Use o leitor do cliente na posição habitual de trabalho e compare os dados descodificados com os previstos. Para a aceitação formal, utilize um verificador adequado e aplique os requisitos da simbologia e da utilização prevista. Guarde uma amostra e registe o material frontal, a embalagem, as definições de impressão e o acabamento."
+    ],
+    "ko": [
+      "점착 라벨의 표면재를 바꾼 뒤 바코드를 검증하는 방법",
+      "새 표면재에 바코드를 인쇄하고 실제 포장에 붙인 상태에서 시험합니다. 감열지 물류 라벨과 투명 BOPP 병 라벨에 모두 적용할 수 있는 절차입니다.",
+      "양산 조건으로 비교 샘플 만들기",
+      "기존 표면재와 새 표면재에 동일한 디자인과 데이터를 인쇄합니다. 양산에 사용할 장비와 공정을 적용합니다. 라미네이팅이나 바니시 코팅을 할 예정이라면 두 샘플에 같은 후가공을 하고 실제 포장에 붙인 뒤 비교합니다.",
+      "포장에 붙인 채 여백, 대비, 위치 확인하기",
+      "문자나 그래픽, 톰슨 가공 가장자리가 바코드 주변에 필요한 여백인 콰이어트 존을 침범하지 않는지 확인합니다. 감열지 물류 라벨은 실제 사용할 골판지 상자에 붙입니다. 투명 BOPP 라벨은 실제 병에 붙여 용기 또는 내용물의 색, 반사, 곡률이 판독에 미치는 영향을 봅니다. 바코드가 변형되는 접힌 부분이나 이음매는 피합니다.",
+      "현장 판독, 데이터 대조, 인쇄 품질 검증하기",
+      "고객이 사용하는 스캐너로 평소 작업 위치에서 읽고, 판독한 데이터가 예정된 값과 일치하는지 확인합니다. 정식 검수가 필요하면 바코드 종류와 용도에 맞는 검증기와 평가 기준을 적용합니다. 샘플과 함께 표면재, 포장, 인쇄 설정, 후가공 조건을 기록해 두면 재시험에 도움이 됩니다."
+    ],
+    "ur-PK": [
+      "خود چپکنے والے لیبل کا سطحی مواد بدلنے کے بعد بارکوڈ کی جانچ کیسے کریں؟",
+      "نئے مواد پر بارکوڈ پرنٹ کریں اور لیبل اصل پیکج پر لگا کر جانچیں۔ یہ طریقہ براہ راست تھرمل کاغذ کے ترسیلی لیبل اور شفاف BOPP بوتل لیبل دونوں کے لیے موزوں ہے۔",
+      "اصل پیداواری عمل کے مطابق نمونے تیار کریں",
+      "موجودہ اور نئے سطحی مواد پر ایک ہی ڈیزائن اور ایک ہی ڈیٹا پرنٹ کریں۔ وہی مشین اور طریقہ استعمال کریں جو پیداوار میں استعمال ہوں گے۔ اگر لیبل پر لیمینیشن یا وارنش ہونی ہے تو دونوں نمونوں پر ایک جیسی فنشنگ کریں اور انہیں اصل پیکج پر لگا کر موازنہ کریں۔",
+      "پیکج پر خالی حاشیہ، رنگوں کا فرق اور جگہ دیکھیں",
+      "دیکھیں کہ متن، تصویر یا ڈائی کٹ کا کنارہ بارکوڈ کے لیے مقررہ خالی حاشیے میں داخل تو نہیں ہوتا۔ براہ راست تھرمل لیبل کو اسی گتے کے ڈبے پر آزمائیں جو ترسیل میں استعمال ہوگا۔ شفاف BOPP لیبل اصل بوتل پر لگائیں اور بوتل یا اس کے اندر موجود چیز کے رنگ، چمک اور خم کا اثر دیکھیں۔ اس جگہ لیبل نہ لگائیں جہاں تہ یا جوڑ سے کوڈ کی شکل بگڑ جائے۔",
+      "اسکین کریں، ڈیٹا ملائیں اور پرنٹ کی باقاعدہ جانچ کریں",
+      "گاہک کے اسکینر سے معمول کی کام کرنے والی جگہ سے کوڈ پڑھیں اور حاصل ہونے والا ڈیٹا مطلوبہ ڈیٹا سے ملائیں۔ اگر رسمی منظوری درکار ہو تو کوڈ کی قسم اور استعمال کے مطابق مناسب بارکوڈ ویریفائر اور معیار استعمال کریں۔ ایک نمونہ محفوظ رکھیں اور سطحی مواد، پیکج، پرنٹ کی ترتیبات اور فنشنگ کا ریکارڈ رکھیں۔"
+    ],
+    "it": [
+      "Come verificare i codici a barre dopo il cambio del frontale dell’etichetta",
+      "Prova il codice sulla confezione finita. Il procedimento vale sia per le etichette logistiche in carta termica diretta sia per quelle in BOPP trasparente per bottiglie.",
+      "Prepara campioni confrontabili nelle condizioni produttive",
+      "Stampa la stessa grafica e gli stessi dati codificati sul materiale frontale in uso e su quello nuovo. Usa le attrezzature e il processo previsti per la produzione. Se è prevista una laminazione o una verniciatura, applica la stessa finitura a entrambi i campioni e confrontali una volta applicati alla confezione reale.",
+      "Controlla zona di rispetto, contrasto e posizione",
+      "Assicurati che testi, elementi grafici e bordi di fustellatura rispettino lo spazio libero intorno al codice. Prova l’etichetta termica diretta sulla scatola prevista. Per il BOPP trasparente usa la bottiglia reale e valuta il colore del contenitore o del contenuto, i riflessi e la curvatura. Evita pieghe e giunzioni che deformano il simbolo.",
+      "Prova la lettura, controlla i dati e verifica la qualità",
+      "Usa il lettore del cliente dalla consueta posizione di lavoro e confronta i dati decodificati con quelli attesi. Per l’accettazione formale usa un verificatore idoneo e segui i requisiti della simbologia e dell’applicazione. Conserva un campione e annota materiale frontale, confezione, impostazioni di stampa e finitura."
+    ],
+    "de": [
+      "Barcodes nach einem Wechsel des Etiketten-Obermaterials prüfen",
+      "Prüfen Sie den Barcode auf der fertigen Verpackung. Das Vorgehen eignet sich für Thermodirektetiketten in der Logistik und für Flaschenetiketten aus transparenter BOPP-Folie.",
+      "Vergleichsmuster unter Produktionsbedingungen herstellen",
+      "Drucken Sie dasselbe Layout mit identischen Codedaten auf das bisherige und das neue Obermaterial. Verwenden Sie die für die Serie vorgesehenen Maschinen und Verfahren. Falls eine Laminierung oder Lackierung geplant ist, veredeln Sie beide Muster gleich und bringen Sie diese vor dem Vergleich auf der Originalverpackung an.",
+      "Ruhezone, Kontrast und Position auf der Verpackung prüfen",
+      "Text, Grafiken und Stanzkanten dürfen nicht in die erforderliche freie Zone um den Barcode hineinragen. Prüfen Sie Thermodirektetiketten auf dem vorgesehenen Versandkarton. Bei transparenter BOPP-Folie beurteilen Sie Farbe der Flasche oder ihres Inhalts, Reflexionen und Krümmung am Originalgebinde. Vermeiden Sie Falze und Nähte, die den Code verformen.",
+      "Lesetest, Datenabgleich und Verifikation einplanen",
+      "Lesen Sie den Code mit dem Scanner des Kunden aus der üblichen Arbeitsposition und vergleichen Sie die ausgelesenen Daten mit den Sollwerten. Nutzen Sie für die formale Abnahme ein geeignetes Barcode-Prüfgerät und die Vorgaben für Codeart und Einsatzfall. Bewahren Sie ein Muster auf und dokumentieren Sie Obermaterial, Verpackung, Druckeinstellungen und Veredelung."
+    ]
+  },
+  "thermal-transfer-ribbon-compatibility": {
+    "es-419": [
+      "¿Hay que volver a probar la cinta de transferencia térmica al cambiar el material de la etiqueta?",
+      "Si cambia el material frontal de la etiqueta, haga una prueba con la cinta actual antes de decidir si necesita otra.",
+      "Confirme el método de impresión y la configuración de la impresora",
+      "La impresión térmica directa usa un material termosensible y funciona sin cinta. Para transferencia térmica, consulte el manual del equipo y compruebe el tipo de cabezal, si la cinta debe llevar la tinta hacia dentro o hacia fuera, el ancho permitido y las dimensiones del núcleo.",
+      "Compare las cintas con el mismo diseño",
+      "Use el material nuevo y la cinta actual como punto de partida. Imprima texto pequeño, códigos de barras y áreas de color sólido. Si necesita comparar cintas de cera, cera-resina o resina, mantenga el diseño y el material. Dentro de cada serie de pruebas, cambie solo un ajuste a la vez, como la velocidad o la intensidad de impresión, y registre el resultado.",
+      "Revise la muestra en las condiciones reales de uso",
+      "Compruebe que el texto siga legible y que los códigos se puedan leer después del roce, la limpieza o el almacenamiento previstos. Al solicitar muestras, indique el modelo de impresora, la cinta actual y las condiciones de uso. Si dispone de una etiqueta aprobada, úsela como referencia."
+    ],
+    "en": [
+      "Should you retest your thermal transfer ribbon when the label facestock changes?",
+      "When you change label facestock, start by testing your current thermal transfer ribbon on the new material.",
+      "Confirm the print method and printer setup",
+      "Direct thermal printing uses heat-sensitive media and requires no ribbon. For thermal transfer, check the printer manual for printhead type, ink-side-in or ink-side-out winding, supported ribbon width and core dimensions.",
+      "Compare ribbons using the same artwork",
+      "Start with your current ribbon on the new facestock. Print fine text, barcodes and solid areas. If you need to compare wax, wax-resin or resin ribbons, keep the artwork and facestock the same. Within each set of trials, change one setting at a time, such as speed or darkness, and record the result.",
+      "Evaluate samples under actual use conditions",
+      "Check text legibility and barcode readability after the expected rubbing, cleaning or storage. When requesting samples, provide the printer model, current ribbon and conditions of use. If you have an approved label, use it as a reference."
+    ],
+    "zh-Hant": [
+      "熱轉印標籤換面材後，碳帶要一起重試嗎？",
+      "更換標籤面材後，先用現有碳帶在新材料上試印，再決定是否需要更換碳帶。",
+      "先確認印刷方式與機型",
+      "直熱式列印使用熱感面材，無須碳帶。採用熱轉印時，請查閱印表機手冊，核對印字頭類型、碳帶墨層朝內或朝外，以及設備支援的碳帶幅寬與卷芯尺寸。",
+      "用同一份圖稿比較碳帶",
+      "先用現有碳帶在新面材上印細字、條碼與實地色塊，留下基準樣張。如需比較蠟基、蠟樹脂混合基或樹脂基碳帶，固定圖稿與面材。每組測試一次只調整一項設定，例如列印速度或濃度，並記錄結果。",
+      "按標籤實際用途驗收",
+      "依預期用途做摩擦、清潔或儲存測試，再檢查文字是否清晰、條碼能否掃讀。索樣時可附印表機機型、現用碳帶與使用條件。若手上有已驗收的成品標籤，也可用來對照。"
+    ],
+    "zh-Hans": [
+      "热转印标签换面材后，碳带要一起重试吗？",
+      "更换标签面材后，先用现有碳带在新材料上试印，再决定是否需要更换碳带。",
+      "先确认打印方式和设备型号",
+      "直接热敏打印使用热敏面材，无需碳带。采用热转印时，请查阅打印机手册，核对打印头类型、碳带墨层朝内还是朝外，以及设备支持的碳带宽度和卷芯尺寸。",
+      "用同一份图稿比较碳带",
+      "先用现有碳带在新面材上印细字、条码和实地色块，留下基准样张。如需比较蜡基、蜡树脂混合基或树脂基碳带，固定图稿和面材。每组测试一次只调整一项设置，例如打印速度或浓度，并记录结果。",
+      "按标签实际用途验收",
+      "根据预期用途做摩擦、清洁或储存测试，再检查文字是否清晰、条码能否扫描。索样时可提供打印机型号、现用碳带和使用条件。如果手上有已验收的成品标签，也可以用来对照。"
+    ],
+    "ru": [
+      "Нужно ли заново испытывать термотрансферную ленту при смене лицевого материала этикетки?",
+      "При смене лицевого материала этикетки сначала сделайте пробный отпечаток на новом материале с текущей лентой.",
+      "Уточните способ печати и параметры принтера",
+      "При прямой термопечати используют термочувствительный материал, и красящая лента не нужна. Для термотрансферной печати проверьте по руководству к принтеру тип печатающей головки, намотку красящим слоем внутрь или наружу, допустимую ширину ленты и размеры втулки.",
+      "Сравните ленты на одном макете",
+      "Для начала напечатайте мелкий текст, штрихкоды и сплошные заливки текущей лентой на новом материале. При сравнении восковых, воскосмоляных и смоляных лент используйте один макет и тот же лицевой материал. В каждой серии меняйте по одному параметру, например скорость или интенсивность печати, и записывайте результат.",
+      "Проверьте образцы в рабочих условиях",
+      "После трения, очистки или хранения в условиях предполагаемой эксплуатации проверьте читаемость текста и возможность сканирования штрихкода. При запросе образцов укажите модель принтера, текущую ленту и условия эксплуатации. Если есть утверждённая этикетка, используйте её для сравнения."
+    ],
+    "ja": [
+      "ラベルの表面基材を変えたら、熱転写リボンも再評価が必要？",
+      "ラベルの表面基材を変更するときは、まず使用中の熱転写リボンで新しい基材に試し刷りします。",
+      "印字方式とプリンターの仕様を確認",
+      "直接感熱方式は感熱基材を使い、リボンは不要です。熱転写方式では、プリンターの取扱説明書で印字ヘッドの種類、リボンのインク面の向き（内巻き／外巻き）、対応するリボン幅と巻芯寸法を確認します。",
+      "同じ版下でリボンを比較",
+      "現在のリボンで細かい文字、バーコード、ベタ面を印字し、比較用のサンプルを作ります。ワックス系、ワックス・レジン混合系、レジン系を比較する場合は、版下と表面基材をそろえます。条件を詰めるときは、印字速度や濃度などの設定を一つずつ変更して結果を記録します。",
+      "実際の使用条件でサンプルを判定",
+      "使用時に想定される摩擦、清掃、保管を再現し、文字の判読性とバーコードの読み取りを確認します。サンプル依頼時は、プリンターの型式、使用中のリボン、使用条件をお知らせください。承認済みのラベルがあれば、比較に使えます。"
+    ],
+    "pt-PT": [
+      "É preciso voltar a testar a fita de transferência térmica ao mudar o frontal da etiqueta?",
+      "Ao mudar o material frontal da etiqueta, comece por testar a fita de transferência térmica que já utiliza.",
+      "Confirme o método de impressão e as especificações da impressora",
+      "A impressão térmica direta usa um material termossensível e dispensa a fita. Para transferência térmica, consulte o manual da impressora e verifique o tipo de cabeça de impressão, se o lado com tinta deve ficar para dentro ou para fora, a largura de fita admitida e as dimensões do mandril.",
+      "Compare as fitas com a mesma arte-final",
+      "Imprima texto pequeno, códigos de barras e áreas de cor sólida no novo frontal com a fita atual. Se precisar de comparar fitas de cera, cera-resina ou resina, mantenha a arte-final e o material. Em cada série de ensaios, altere uma definição de cada vez, como a velocidade ou a intensidade de impressão, e registe o resultado.",
+      "Avalie as amostras nas condições reais de utilização",
+      "Depois de sujeitar as amostras à fricção, limpeza ou armazenagem previstas, verifique se o texto continua legível e os códigos de barras podem ser lidos. Ao pedir amostras, indique o modelo da impressora, a fita atual e as condições de utilização. Se tiver uma etiqueta aprovada, use-a como referência."
+    ],
+    "ko": [
+      "라벨 표면재를 바꾸면 열전사 리본도 다시 시험해야 할까요?",
+      "라벨 표면재를 바꿀 때는 먼저 사용 중인 열전사 리본으로 새 소재에 시험 인쇄해 보세요.",
+      "인쇄 방식과 프린터 사양을 확인합니다",
+      "직접 감열 방식은 감열 소재를 사용하므로 리본이 필요 없습니다. 열전사 방식이라면 프린터 설명서에서 인쇄 헤드 유형, 리본의 잉크면이 안쪽인지 바깥쪽인지, 지원하는 리본 폭과 코어 치수를 확인합니다.",
+      "같은 디자인으로 리본을 비교합니다",
+      "기존 리본으로 새 표면재에 작은 글자, 바코드, 단색 면을 인쇄해 기준 샘플을 만듭니다. 왁스, 왁스·레진 혼합, 레진 리본을 비교할 때는 디자인과 표면재를 그대로 유지합니다. 각 시험에서는 인쇄 속도나 농도 중 한 가지 설정만 바꾸고 결과를 기록합니다.",
+      "실제 사용 조건에서 샘플을 평가합니다",
+      "예상되는 마찰, 세척, 보관 조건을 재현한 뒤 글자가 또렷한지, 바코드가 읽히는지 확인합니다. 샘플을 요청할 때는 프린터 모델, 현재 쓰는 리본, 사용 조건을 알려주세요. 승인된 라벨이 있다면 비교 기준으로 활용할 수 있습니다."
+    ],
+    "ur-PK": [
+      "لیبل کی سطح کا مواد بدلنے پر کیا تھرمل ٹرانسفر ربن دوبارہ آزمانا چاہیے؟",
+      "لیبل کی سطح کا مواد بدلیں تو پہلے موجودہ تھرمل ٹرانسفر ربن سے نئے مواد پر آزمائشی پرنٹ لیں۔",
+      "پرنٹنگ کا طریقہ اور پرنٹر کی تفصیلات دیکھیں",
+      "براہِ راست تھرمل پرنٹنگ میں حرارت سے حساس مواد استعمال ہوتا ہے اور ربن کی ضرورت نہیں ہوتی۔ تھرمل ٹرانسفر کے لیے پرنٹر کی ہدایات میں پرنٹ ہیڈ کی قسم، رول میں ربن کی سیاہی والی سطح کی سمت، ربن کی قابلِ قبول چوڑائی اور کور کے ابعاد دیکھیں۔",
+      "ایک ہی ڈیزائن پر ربن کا موازنہ کریں",
+      "موجودہ ربن سے نئے مواد پر باریک متن، بارکوڈ اور ٹھوس رنگ والے حصے پرنٹ کریں۔ ویکس، ویکس ریزن یا ریزن ربن کا موازنہ کرنا ہو تو ڈیزائن اور سطح کا مواد ایک ہی رکھیں۔ ہر آزمائش میں صرف ایک سیٹنگ بدلیں، مثلاً پرنٹنگ کی رفتار یا پرنٹ کی گہری رنگت، اور نتیجہ درج کریں۔",
+      "اصل استعمال کی صورت میں نمونے جانچیں",
+      "متوقع رگڑ، صفائی یا ذخیرہ کرنے کی صورت میں نمونوں کو آزما کر دیکھیں کہ متن پڑھنے کے قابل ہے اور بارکوڈ اسکین ہو جاتا ہے۔ نمونہ مانگتے وقت پرنٹر کا ماڈل، استعمال شدہ ربن اور عملی حالات بتائیں۔ منظور شدہ لیبل موجود ہو تو اسے موازنے کے لیے استعمال کریں۔"
+    ],
+    "it": [
+      "Occorre riprovare il nastro a trasferimento termico quando cambia il frontale dell’etichetta?",
+      "Quando cambia il materiale frontale dell’etichetta, fai una prova di stampa sul nuovo materiale con il nastro già in uso.",
+      "Verifica il metodo di stampa e le specifiche della stampante",
+      "La stampa termica diretta usa un materiale termosensibile e non richiede il nastro. Per il trasferimento termico, consulta il manuale della stampante per verificare il tipo di testina, l’avvolgimento con l’inchiostro all’interno o all’esterno, la larghezza ammessa e le dimensioni dell’anima.",
+      "Confronta i nastri con lo stesso file di stampa",
+      "Stampa caratteri piccoli, codici a barre e campiture piene sul nuovo frontale con il nastro attuale. Se devi confrontare nastri a cera, cera-resina o resina, usa lo stesso file e lo stesso frontale. Cambia una sola impostazione alla volta, per esempio la velocità o l’intensità di stampa, e annota il risultato.",
+      "Valuta i campioni nelle condizioni d’uso reali",
+      "Dopo aver riprodotto lo sfregamento, la pulizia o lo stoccaggio previsti, verifica la leggibilità del testo e la lettura dei codici a barre. Quando richiedi campioni, indica il modello di stampante, il nastro in uso e le condizioni di impiego. Se hai un’etichetta approvata, usala come riferimento."
+    ],
+    "de": [
+      "Sollte das Thermotransfer-Farbband bei einem Wechsel des Etikettenmaterials erneut getestet werden?",
+      "Testen Sie bei einem Wechsel des Etiketten-Obermaterials zuerst das bisherige Thermotransfer-Farbband auf dem neuen Material.",
+      "Druckverfahren und Druckerspezifikation prüfen",
+      "Thermodirektdruck arbeitet mit wärmeempfindlichem Material und kommt ohne Farbband aus. Prüfen Sie beim Thermotransferdruck anhand des Druckerhandbuchs den Druckkopftyp, die Wicklung mit der Farbseite innen oder außen, die zulässige Farbbandbreite und die Hülsenmaße.",
+      "Farbbänder mit derselben Druckvorlage vergleichen",
+      "Drucken Sie kleine Schrift, Barcodes und Vollflächen zunächst mit dem bisherigen Farbband auf das neue Obermaterial. Beim Vergleich von Wachs-, Wachs-Harz- oder Harzfarbbändern bleiben Druckvorlage und Obermaterial gleich. Ändern Sie innerhalb einer Testreihe jeweils nur eine Einstellung, zum Beispiel Geschwindigkeit oder Druckdichte, und protokollieren Sie das Ergebnis.",
+      "Muster unter realen Einsatzbedingungen bewerten",
+      "Prüfen Sie nach der vorgesehenen Reibungsbelastung, Reinigung oder Lagerung, ob die Schrift lesbar ist und sich die Barcodes scannen lassen. Geben Sie bei der Musteranfrage das Druckermodell, das aktuelle Farbband und die Einsatzbedingungen an. Ein freigegebenes Etikett eignet sich als Vergleichsmuster."
+    ]
+  }
+}
