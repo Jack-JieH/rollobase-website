@@ -452,6 +452,44 @@
 }
 .section-intro-media figcaption a { color: var(--forest); text-decoration: underline; }
 
+.brand-banner--technical,
+.brand-banner--technical .section-intro {
+  grid-template-columns: minmax(0, 1fr);
+}
+.brand-banner--technical .section-intro {
+  gap: 0;
+  padding-block-end: clamp(16px, 2.5vw, 30px);
+}
+.brand-banner--technical .section-intro-copy {
+  position: relative;
+  z-index: 1;
+  max-inline-size: 46rem;
+}
+.section-intro-watermark {
+  justify-self: end;
+  inline-size: min(80%, 52rem);
+  margin: 14px 0 0;
+}
+.section-intro-watermark img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  opacity: .3;
+}
+.section-intro-watermark figcaption {
+  position: static;
+  padding: 0;
+  margin-block-start: 4px;
+  background: transparent;
+  color: #d9e8f6;
+  font-size: .78rem;
+  text-align: end;
+}
+@media (min-width: 961px) {
+  .section-intro-watermark { margin-block-start: -56px; }
+  .section-intro-watermark img { opacity: .18; }
+}
+
 .unified-site #select-by-use .section-intro-copy {
   display: block;
   color: var(--cream);
@@ -462,6 +500,7 @@
 @media (max-width: 660px) {
   .section-intro { grid-template-columns: minmax(0, 1fr); gap: 17px; padding-block: 23px; }
   .section-intro-media img { height: clamp(165px, 51vw, 225px); }
+  .section-intro-watermark { inline-size: 100%; }
 }
 
 .application-guide { scroll-margin-block-start: 20px; }

@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-solution-pages">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-coater-watermark">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -89,7 +89,11 @@ def section_intro(kind, content, copy, photos):
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
-    serial = ' section-intro-media--contain' if key in ('jumbo-coated', 'news-barcode', 'coater') else ''
+    media_class = 'section-intro-media'
+    if key in ('jumbo-coated', 'news-barcode'):
+        media_class += ' section-intro-media--contain'
+    elif key == 'coater':
+        media_class = 'section-intro-watermark'
     credit = ''
     if key == 'parcel':
         credit = (
@@ -101,7 +105,7 @@ def section_intro(kind, content, copy, photos):
         credit = f'<figcaption>{escape(copy["techCaption"])}</figcaption>'
     return (
         '<div class="section-intro wrap">'
-        f'<div class="section-intro-copy">{content}</div><figure class="section-intro-media{serial}">'
+        f'<div class="section-intro-copy">{content}</div><figure class="{media_class}">'
         f'<img src="/photos/{escape(photo["file"], quote=True)}" width="{width}" height="{height}" '
         f'alt="{escape(copy[alt], quote=True)}" decoding="async">{credit}</figure></div>'
     )
@@ -159,8 +163,8 @@ def apply_brand_layout(dist):
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
     section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
     section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
-    coater = 'roll-to-roll-coater.webp'
-    section_photos['coater'] = {'file': coater, 'size': (1200, 800)}
+    coater = 'roll-to-roll-coater-watermark.webp'
+    section_photos['coater'] = {'file': coater, 'size': (1200, 472)}
     (dist / 'photos' / coater).write_bytes((source / coater).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())
