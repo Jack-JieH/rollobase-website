@@ -1,11 +1,14 @@
 """Place full-bleed banners above the shared catalogue layout."""
+from html import escape
+import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261204-app">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-sections">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -19,6 +22,27 @@ NEWS = re.compile(r'\s*' + LEAD + r'(?=\s*<div class="news-grid">)', re.S)
 COMPANY = re.compile(r'\s*<section class="company-story" id="company">' + LEAD, re.S)
 CANONICAL = re.compile(r'<link rel="canonical" href="https?://[^/]+([^"]+)">')
 HEADER_NAV = re.compile(r'(<div class="nav-band"><nav class="wrap">)(.*?)(</nav>)', re.S)
+PAGE_LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
+TECHNICAL_PAGES = {
+    '/productos', '/products', '/products-zh', '/guide-zh-cn', '/products-ru', '/products-ja',
+    '/pt/guia-tecnico-materiais.htm',
+}
+SECTION_PHOTOS = {
+    'company': ('roll', 'companyAlt'),
+    'catalog': ('jumbo-coated', 'catalogAlt'),
+    'applications': ('rigid', 'appsAlt'),
+    'technical': ('press', 'techAlt'),
+    'request': ('parcel', 'samplesAlt'),
+    'news': ('news-barcode', 'newsAlt'),
+}
+SECTION_BANNER = re.compile(
+    r'<section class="brand-banner brand-banner--(?P<kind>company|catalog|news)"(?P<attrs>[^>]*)>'
+    r'<div class="brand-banner-content wrap">(?P<content>.*?)</div></section>',
+    re.S,
+)
+APPLICATIONS = re.compile(
+    r'(<section class="home-applications" id="select-by-use">)<div class="wrap">(<h2>.*?</h2>)', re.S
+)
 def banner(kind, content, anchor=''):
     return (
         f'<section class="brand-banner brand-banner--{kind}"{anchor}>'
@@ -61,8 +85,78 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
+def section_intro(kind, content, copy, photos):
+    key, alt = SECTION_PHOTOS[kind]
+    photo = photos[key]
+    width, height = photo['size']
+    serial = ' section-intro-media--contain' if key in ('jumbo-coated', 'news-barcode') else ''
+    credit = ''
+    if key in ('press', 'parcel'):
+        credit = (
+            f'<figcaption><a href="{escape(photo["page"], quote=True)}">{escape(photo["author"])}</a>'
+            f' · <a href="{escape(photo["license_url"], quote=True)}">{escape(photo["license"])}</a>'
+            f'{(" · " + escape(copy["cropNote"])) if photo.get("cropped") else ""}</figcaption>'
+        )
+    return (
+        '<div class="section-intro wrap">'
+        f'<div class="section-intro-copy">{content}</div><figure class="section-intro-media{serial}">'
+        f'<img src="/photos/{escape(photo["file"], quote=True)}" width="{width}" height="{height}" '
+        f'alt="{escape(copy[alt], quote=True)}" decoding="async">{credit}</figure></div>'
+    )
+
+
+def add_section_banners(html, copy, photos):
+    def full_banner(kind, content, attrs=''):
+        intro = section_intro(kind, content, copy, photos)
+        return f'<section class="brand-banner brand-banner--{kind} brand-banner--section"{attrs}>{intro}</section>'
+
+    html = SECTION_BANNER.sub(
+        lambda found: full_banner(
+            found['kind'],
+            re.sub(r'<p\b[^>]*>.*?</p>', lambda _: f'<p>{escape(copy["catalog"])}</p>', found['content'], count=1, flags=re.S)
+            if found['kind'] == 'catalog' else found['content'],
+            found['attrs'],
+        ),
+        html,
+        count=1,
+    )
+    html = APPLICATIONS.sub(
+        lambda found: found[1] + section_intro(
+            'applications', found[2] + f'<p>{escape(copy["applications"])}</p>', copy, photos
+        ) + '<div class="wrap">', html, count=1,
+    )
+
+    canonical = urlsplit(CANONICAL.search(html)[1]).path
+    kind = 'technical' if canonical in TECHNICAL_PAGES else 'request' if '<form id="inquiry"' in html else ''
+    if not kind:
+        return html
+
+    def move_lead(match):
+        body = match['body']
+        lead = re.search(LEAD, body, re.S)
+        if not lead:
+            raise ValueError(f'Missing section introduction: {canonical}')
+        remaining = body[:lead.start()] + body[lead.end():]
+        if kind == 'technical':
+            remaining = remaining.replace('<section class="lead"><div></div>',
+                                          '<section class="lead section-technical-detail">', 1)
+        content = match['main'].replace('<main', '<div', 1)
+        return (
+            '</header><main class="brand-page">' + full_banner(kind, lead[1]) + match['breadcrumb']
+            + match['layout'] + content + remaining + '</div></div></main>'
+        )
+
+    published, replacements = SHELL.subn(move_lead, html, count=1)
+    if replacements != 1:
+        raise ValueError(f'Missing section layout: {canonical}')
+    return published
+
+
 def apply_brand_layout(dist):
     source = Path(__file__).parent
+    section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
+    section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
+    section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())
     pages = {}
@@ -76,4 +170,4 @@ def apply_brand_layout(dist):
         )
     apply_site_design(pages)
     for page, html in pages.items():
-        page.write_text(html, encoding='utf-8')
+        page.write_text(add_section_banners(html, section_copy[PAGE_LANG.search(html)[1]], section_photos), encoding='utf-8')
