@@ -31,7 +31,7 @@ SECTION_PHOTOS = {
     'company': ('roll', 'companyAlt'),
     'catalog': ('jumbo-coated', 'catalogAlt'),
     'applications': ('rigid', 'appsAlt'),
-    'technical': ('press', 'techAlt'),
+    'technical': ('coater', 'techAlt'),
     'request': ('parcel', 'samplesAlt'),
     'news': ('news-barcode', 'newsAlt'),
 }
@@ -89,14 +89,16 @@ def section_intro(kind, content, copy, photos):
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
-    serial = ' section-intro-media--contain' if key in ('jumbo-coated', 'news-barcode') else ''
+    serial = ' section-intro-media--contain' if key in ('jumbo-coated', 'news-barcode', 'coater') else ''
     credit = ''
-    if key in ('press', 'parcel'):
+    if key == 'parcel':
         credit = (
             f'<figcaption><a href="{escape(photo["page"], quote=True)}">{escape(photo["author"])}</a>'
             f' · <a href="{escape(photo["license_url"], quote=True)}">{escape(photo["license"])}</a>'
             f'{(" · " + escape(copy["cropNote"])) if photo.get("cropped") else ""}</figcaption>'
         )
+    elif key == 'coater':
+        credit = f'<figcaption>{escape(copy["techCaption"])}</figcaption>'
     return (
         '<div class="section-intro wrap">'
         f'<div class="section-intro-copy">{content}</div><figure class="section-intro-media{serial}">'
@@ -157,6 +159,9 @@ def apply_brand_layout(dist):
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
     section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
     section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
+    coater = 'roll-to-roll-coater.webp'
+    section_photos['coater'] = {'file': coater, 'size': (1200, 800)}
+    (dist / 'photos' / coater).write_bytes((source / coater).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())
     pages = {}
