@@ -230,9 +230,10 @@ def add_application_guide(html, copy, material_solutions, routes):
     sample = f'<a class="button" href="{url_with(request, mode="sample")}">{escape(copy["sampleLink"])}</a>'
     guide = (
         f'<section class="catalog-guidance application-guide" id="application-solutions" aria-labelledby="application-title">'
+        f'<div class="material-solutions-panel">'
         f'<h2 id="application-title">{escape(material_solutions["title"])}</h2>'
         f'<p>{escape(material_solutions["intro"])}</p>'
-        f'<div class="application-scenarios application-scenarios--materials">{"".join(material_cards)}</div>'
+        f'<div class="application-scenarios application-scenarios--materials">{"".join(material_cards)}</div></div>'
         f'<h2>{escape(copy["heading"])}</h2><p>{escape(copy["intro"])}</p>'
         f'<div class="application-scenarios">{"".join(cards)}</div>'
         f'<h2>{escape(copy["specsHeading"])}</h2><p>{escape(copy["specsIntro"])}</p>'
