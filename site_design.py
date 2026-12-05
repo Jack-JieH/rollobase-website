@@ -36,6 +36,12 @@ LABELS = {
     'de': 'Deutsch|Anwendungen|Passendes Material finden|Nach Material|Nach Anwendung|Angebot anfragen|Weißes BOPP|Transparentes BOPP|Jumborollen mit Thermotransferband|Produktfoto folgt|Obermaterial|Klebstoff|Trennmaterial|Sortenbezogen bestätigen|Rollenmaße und weitere Angaben (optional)|Name der Kontaktperson|Firma (optional)|E-Mail oder WhatsApp|Voraussichtliche Menge und Einheit|Bestimmungsland|Noch offen|Menü',
 }
 LABELS = {lang: dict(zip(LABEL_NAMES, row.split('|'))) for lang, row in LABELS.items()}
+ABOUT_EN_LABELS = {
+    'ko': '회사 소개 (EN)',
+    'ur-PK': 'کمپنی کا تعارف (EN)',
+    'it': 'Chi siamo (EN)',
+    'de': 'Über uns (EN)',
+}
 
 
 def plain(value):
@@ -78,17 +84,20 @@ def header(html, labels, routes):
     home = routes.get('home')
     catalog = routes['catalog']
     request = routes['request']
-    current_nav = [(p, t) for p, t in links if p not in (home, catalog, request)]
-    nav_links = [(catalog, next((t for p, t in links if p == catalog), escape(labels['materials'])))]
+    company = routes.get('company')
+    current_nav = [(p, t) for p, t in links if p not in (home, catalog, request, company)]
+    if company:
+        nav_links = [(p, t) for p, t in links if p == company]
+    else:
+        nav_links = [('/about', escape(ABOUT_EN_LABELS[LANG.search(html)[1]]))]
+    nav_links.append((catalog, next((t for p, t in links if p == catalog), escape(labels['materials']))))
     if home:
         nav_links.append((home + '#select-by-use', escape(labels['apps'])))
-    if len(current_nav) >= 3:
-        company, technical, *remaining = current_nav
-        current_nav = [technical, company, *remaining]
     nav_links += current_nav
     nav_links.append((request, next((t for p, t in links if p == request), escape(labels['quote']))))
     markup = ''.join(
-        '<a href="' + escape(p, quote=True) + '"' + (' aria-current="page"' if p == current else '') + f'>{t}</a>'
+        '<a href="' + escape(p, quote=True) + '"' + (' aria-current="page"' if p == current else '')
+        + (' hreflang="en"' if company is None and p == '/about' else '') + f'>{t}</a>'
         for p, t in nav_links
     )
     quote = f'<a class="button purchase-quote" href="{url_with(request, mode="quote")}">{escape(labels["quote"])}</a>'
@@ -242,6 +251,8 @@ def apply_site_design(pages):
         if 'brand-banner--catalog"' in html:
             locale['catalog'] = route(html)
             catalogs[lang] = html
+        if 'brand-banner--company"' in html:
+            locale['company'] = route(html)
         if '<form id="inquiry"' in html:
             locale['request'] = route(html)
 
