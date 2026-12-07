@@ -1,0 +1,739 @@
+{
+  "es": {
+    "headline": [
+      "Bobinas jumbo para etiquetas autoadhesivas",
+      "de papel y película"
+    ],
+    "lead": "Para códigos de barras, etiquetas de envases y de equipos. Empiece por la aplicación y pruebe la impresión y la adherencia con una muestra.",
+    "find": "Elegir por aplicación",
+    "catalog": "Ver catálogo",
+    "catalogSearch": "Buscar materiales",
+    "title": "Encuentre material para su etiqueta",
+    "hint": "Seleccione dónde se colocará la etiqueta.",
+    "all": "Todos los materiales",
+    "uses": [
+      "Logística y códigos de barras",
+      "Botellas y envases rígidos",
+      "Envases flexibles y botellas exprimibles",
+      "Identificación de equipos"
+    ],
+    "results": "{use} · Opciones para evaluar ({count})",
+    "compare": "Comparar opciones ({count})",
+    "closeCompare": "Cerrar la comparación",
+    "compareHeaders": [
+      "Material",
+      "Aplicaciones",
+      "Qué comprobar con la muestra"
+    ],
+    "orderSample": "Pedir muestra",
+    "sampleTitle": "Solicitud de muestra",
+    "sampleLead": "Indique en el formulario la superficie, las condiciones de uso y las medidas de la bobina.",
+    "sampleChosen": "Material seleccionado",
+    "sampleOpen": "Abrir formulario de muestras",
+    "close": "Cerrar",
+    "woodfree": "Ver la comparación de papel sin estucar A–D",
+    "useExample": "Ejemplo de aplicación",
+    "products": [
+      [
+        "Papel térmico directo",
+        "Etiquetas de envío, códigos de barras de corta duración y etiquetas de pesaje.",
+        "Densidad de impresión y legibilidad del código de barras."
+      ],
+      [
+        "Papel semibrillante",
+        "Cajas de productos secos y códigos de barras impresos por transferencia térmica.",
+        "Cinta compatible y resistencia de la impresión al roce."
+      ],
+      [
+        "Película BOPP",
+        "Etiquetas de presentación para botellas y envases rígidos.",
+        "Turbidez del adhesivo, apariencia tras el contacto con agua y adherencia de la tinta."
+      ],
+      [
+        "Película de PE",
+        "Botellas exprimibles, como las de champú.",
+        "Llenar y apretar varias veces el envase para observar arrugas y levantamiento de bordes."
+      ],
+      [
+        "Papel sintético",
+        "Opción para evaluar en botellas exprimibles o etiquetas expuestas a la humedad.",
+        "Levantamiento de bordes y arrugas tras varios ciclos de presión."
+      ],
+      [
+        "Película PET",
+        "Placas de identificación de equipos y etiquetas de activos.",
+        "Roce, contacto con productos de limpieza y temperatura de uso."
+      ]
+    ]
+  },
+  "en": {
+    "headline": [
+      "Paper and film",
+      "self-adhesive jumbo rolls"
+    ],
+    "lead": "From shipping barcodes to bottle and equipment labels, start with the application. Then test print quality and adhesion with a sample.",
+    "find": "Choose by application",
+    "catalog": "Browse the catalog",
+    "catalogSearch": "Search materials",
+    "title": "Find labelstock by application",
+    "hint": "Choose where the label will be used.",
+    "all": "All materials",
+    "uses": [
+      "Logistics and barcodes",
+      "Rigid bottles and containers",
+      "Flexible packs and squeeze bottles",
+      "Equipment identification"
+    ],
+    "results": "{use} · Options to evaluate ({count})",
+    "compare": "Compare options ({count})",
+    "closeCompare": "Close comparison",
+    "compareHeaders": [
+      "Material",
+      "Suitable for",
+      "What to check with a sample"
+    ],
+    "orderSample": "Request a sample",
+    "sampleTitle": "Sample request",
+    "sampleLead": "Use the form to add the labeling surface, use conditions and roll dimensions.",
+    "sampleChosen": "Selected material",
+    "sampleOpen": "Open sample request form",
+    "close": "Close",
+    "woodfree": "See the full uncoated woodfree A–D comparison",
+    "useExample": "Application example",
+    "products": [
+      [
+        "Direct thermal paper",
+        "Shipping labels, short-life barcodes and scale labels.",
+        "Print density and barcode readability."
+      ],
+      [
+        "Semi-gloss coated paper",
+        "Dry retail cartons and thermal-transfer barcodes.",
+        "Ribbon compatibility and print rub resistance."
+      ],
+      [
+        "BOPP film",
+        "Product labels for rigid bottles and containers.",
+        "Adhesive haze, appearance after water exposure and ink adhesion."
+      ],
+      [
+        "PE film",
+        "Squeezable containers such as shampoo bottles.",
+        "Fill and squeeze the container repeatedly to check for wrinkles and edge lift."
+      ],
+      [
+        "Synthetic paper",
+        "A candidate for squeeze bottles or labels exposed to moisture.",
+        "Edge lift and wrinkling after repeated squeezing."
+      ],
+      [
+        "PET film",
+        "Equipment nameplates and asset labels.",
+        "Abrasion, exposure to cleaning agents and actual service temperature."
+      ]
+    ]
+  },
+  "zh-Hant": {
+    "headline": [
+      "紙類與薄膜",
+      "不乾膠母卷"
+    ],
+    "lead": "從物流條碼、瓶身到設備標籤。先找到合適的材料，再用樣品確認印刷與貼標效果。",
+    "find": "依用途選材",
+    "catalog": "查看產品目錄",
+    "catalogSearch": "搜尋材料",
+    "title": "依標籤用途找材料",
+    "hint": "先選標籤要用在哪裡。",
+    "all": "全部材料",
+    "uses": [
+      "物流與條碼",
+      "硬質瓶罐",
+      "軟包裝與擠壓瓶",
+      "設備識別"
+    ],
+    "results": "{use} ｜ {count} 項材料可評估",
+    "compare": "比較這 {count} 項",
+    "closeCompare": "收合比較",
+    "compareHeaders": [
+      "材料",
+      "適用情境",
+      "打樣時確認"
+    ],
+    "orderSample": "索取這款樣品",
+    "sampleTitle": "索樣需求",
+    "sampleLead": "開啟表單後，可補充貼標表面、使用環境及卷材尺寸。",
+    "sampleChosen": "已選材料",
+    "sampleOpen": "開啟索樣表單",
+    "close": "關閉",
+    "woodfree": "查看模造紙 A～D 完整比較表",
+    "useExample": "應用示例",
+    "products": [
+      [
+        "直熱感紙",
+        "物流面單、短期條碼、秤重標籤。",
+        "印字濃度及條碼可讀性。"
+      ],
+      [
+        "半光銅版紙",
+        "乾燥商品外盒、熱轉印條碼。",
+        "碳帶搭配與印字耐磨性。"
+      ],
+      [
+        "BOPP 薄膜",
+        "硬質瓶罐外觀標籤。",
+        "膠層霧度、遇水後的外觀及油墨附著。"
+      ],
+      [
+        "PE 薄膜",
+        "洗髮精瓶等可擠壓容器。",
+        "實際填充後反覆擠壓，查看皺摺與翹邊。"
+      ],
+      [
+        "合成紙",
+        "可評估用於擠壓瓶或易接觸水氣的標籤。",
+        "反覆擠壓後的翹邊與皺摺。"
+      ],
+      [
+        "PET 薄膜",
+        "設備銘牌、資產標籤。",
+        "摩擦、清潔劑接觸及實際使用溫度。"
+      ]
+    ]
+  },
+  "zh-Hans": {
+    "headline": [
+      "纸类与薄膜",
+      "不干胶母卷"
+    ],
+    "lead": "从物流条码、瓶身到设备标签。先按用途选材，再用样品确认印刷和贴标效果。",
+    "find": "按用途选材",
+    "catalog": "查看产品目录",
+    "catalogSearch": "搜索材料",
+    "title": "按标签用途找材料",
+    "hint": "先选标签要用在哪里。",
+    "all": "全部材料",
+    "uses": [
+      "物流与条码",
+      "硬质瓶罐",
+      "软包装与挤压瓶",
+      "设备标识"
+    ],
+    "results": "{use} ｜ {count} 项材料可评估",
+    "compare": "对比这 {count} 项",
+    "closeCompare": "收起对比",
+    "compareHeaders": [
+      "材料",
+      "适用场景",
+      "打样时确认"
+    ],
+    "orderSample": "索取此款样品",
+    "sampleTitle": "样品申请",
+    "sampleLead": "打开表单后，可补充贴标表面、使用环境和卷材尺寸。",
+    "sampleChosen": "已选材料",
+    "sampleOpen": "打开样品申请表",
+    "close": "关闭",
+    "woodfree": "查看模造纸 A～D 完整对比表",
+    "useExample": "应用示例",
+    "products": [
+      [
+        "直接热敏纸",
+        "物流面单、短期条码、称重标签。",
+        "打印浓度及条码可读性。"
+      ],
+      [
+        "半光铜版纸",
+        "干燥商品外盒、热转印条码。",
+        "碳带匹配与打印耐磨性。"
+      ],
+      [
+        "BOPP 薄膜",
+        "硬质瓶罐的外观标签。",
+        "胶层雾度、遇水后的外观及油墨附着。"
+      ],
+      [
+        "PE 薄膜",
+        "洗发水瓶等可挤压容器。",
+        "实际灌装后反复挤压，观察起皱和翘边。"
+      ],
+      [
+        "合成纸",
+        "可评估用于挤压瓶或容易接触水汽的标签。",
+        "反复挤压后的翘边和皱褶。"
+      ],
+      [
+        "PET 薄膜",
+        "设备铭牌、资产标签。",
+        "摩擦、接触清洁剂及实际使用温度。"
+      ]
+    ]
+  },
+  "ru": {
+    "headline": [
+      "Бумага и плёнка",
+      "Самоклеящиеся материалы в рулонах"
+    ],
+    "lead": "Для штрихкодов, этикеток на тару и маркировки оборудования. Выберите материал по назначению и проверьте печать и приклеивание на образце.",
+    "find": "Выбрать по назначению",
+    "catalog": "Открыть каталог",
+    "catalogSearch": "Поиск материалов",
+    "title": "Подберите материал по назначению этикетки",
+    "hint": "Укажите, где будет использоваться этикетка.",
+    "all": "Все материалы",
+    "uses": [
+      "Логистика и штрихкоды",
+      "Жёсткие флаконы и тара",
+      "Гибкая упаковка и сжимаемые флаконы",
+      "Маркировка оборудования"
+    ],
+    "results": "{use} · Варианты для проверки ({count})",
+    "compare": "Сравнить варианты ({count})",
+    "closeCompare": "Свернуть сравнение",
+    "compareHeaders": [
+      "Материал",
+      "Применение",
+      "Что проверить на образце"
+    ],
+    "orderSample": "Запросить образец",
+    "sampleTitle": "Запрос образца",
+    "sampleLead": "В форме можно указать поверхность нанесения, условия эксплуатации и размеры рулона.",
+    "sampleChosen": "Выбранный материал",
+    "sampleOpen": "Открыть форму запроса",
+    "close": "Закрыть",
+    "woodfree": "Сравнить немелованную бумагу A–D",
+    "useExample": "Пример применения",
+    "products": [
+      [
+        "Бумага для прямой термопечати",
+        "Транспортные и весовые этикетки, штрихкоды с коротким сроком использования.",
+        "Плотность печати и считываемость штрихкода."
+      ],
+      [
+        "Полуглянцевая мелованная бумага",
+        "Сухая картонная упаковка и штрихкоды для термотрансферной печати.",
+        "Совместимость с красящей лентой и стойкость печати к истиранию."
+      ],
+      [
+        "Плёнка БОПП",
+        "Декоративные этикетки для жёсткой тары и флаконов.",
+        "Мутность клеевого слоя, внешний вид после контакта с водой и адгезия краски."
+      ],
+      [
+        "Плёнка ПЭ",
+        "Сжимаемые флаконы, например упаковка шампуня.",
+        "Многократно сжать наполненный флакон и проверить появление складок и отслоение краёв."
+      ],
+      [
+        "Синтетическая бумага",
+        "Вариант для сжимаемых флаконов или этикеток, контактирующих с влагой.",
+        "Отслоение краёв и образование складок при многократном сжатии."
+      ],
+      [
+        "Плёнка ПЭТ",
+        "Шильдики оборудования и инвентарные этикетки.",
+        "Истирание, воздействие чистящих средств и фактическая рабочая температура."
+      ]
+    ]
+  },
+  "ja": {
+    "headline": [
+      "紙・フィルムの",
+      "粘着ラベル原反"
+    ],
+    "lead": "物流バーコード、ボトル、設備表示のラベルに。用途に合う原反を選び、サンプルで印字と貼り付き具合を確認できます。",
+    "find": "用途から選ぶ",
+    "catalog": "製品カタログを見る",
+    "catalogSearch": "材料を検索",
+    "title": "ラベルの用途から材料を選ぶ",
+    "hint": "ラベルを使用する場面を選んでください。",
+    "all": "すべての材料",
+    "uses": [
+      "物流・バーコード",
+      "硬質ボトル・容器",
+      "軟包装・スクイズボトル",
+      "設備の識別表示"
+    ],
+    "results": "{use} ｜ 検討できる材料 {count} 件",
+    "compare": "{count} 件を比較",
+    "closeCompare": "比較を閉じる",
+    "compareHeaders": [
+      "材料",
+      "適した用途",
+      "サンプルでの確認項目"
+    ],
+    "orderSample": "サンプルを依頼",
+    "sampleTitle": "サンプル依頼",
+    "sampleLead": "フォームに被着面、使用環境、原反の寸法を追加できます。",
+    "sampleChosen": "選択済みの材料",
+    "sampleOpen": "サンプル依頼フォームを開く",
+    "close": "閉じる",
+    "woodfree": "上質紙 A～D の比較表を見る",
+    "useExample": "用途例",
+    "products": [
+      [
+        "感熱紙",
+        "配送ラベル、短期使用のバーコード、計量ラベル。",
+        "印字濃度とバーコードの読み取り性。"
+      ],
+      [
+        "半光沢コート紙",
+        "乾いた商品外箱や熱転写バーコード。",
+        "インクリボンとの相性と印字の耐摩耗性。"
+      ],
+      [
+        "BOPP フィルム",
+        "硬質ボトルや容器の化粧ラベル。",
+        "粘着剤層の曇り、水に触れた後の外観、インキの密着性。"
+      ],
+      [
+        "PE フィルム",
+        "シャンプーなどのスクイズボトル。",
+        "実際に中身を入れて繰り返し押し、しわや端部の浮きを確認。"
+      ],
+      [
+        "合成紙",
+        "スクイズボトルや水分に触れるラベルの検討候補。",
+        "繰り返し押した後の端部の浮きやしわ。"
+      ],
+      [
+        "PET フィルム",
+        "設備銘板や資産管理ラベル。",
+        "摩耗、洗浄剤への接触、実際の使用温度。"
+      ]
+    ]
+  },
+  "pt-PT": {
+    "headline": [
+      "Papel e película",
+      "em bobines-mãe autoadesivas"
+    ],
+    "lead": "Para códigos de barras, rótulos de embalagens e etiquetas de equipamentos. Escolha pela aplicação e teste a impressão e a aderência com uma amostra.",
+    "find": "Escolher por aplicação",
+    "catalog": "Ver catálogo",
+    "catalogSearch": "Pesquisar materiais",
+    "title": "Escolha o material pela aplicação da etiqueta",
+    "hint": "Selecione onde será aplicada a etiqueta.",
+    "all": "Todos os materiais",
+    "uses": [
+      "Logística e códigos de barras",
+      "Frascos e recipientes rígidos",
+      "Embalagens flexíveis e frascos compressíveis",
+      "Identificação de equipamentos"
+    ],
+    "results": "{use} · Opções a avaliar ({count})",
+    "compare": "Comparar opções ({count})",
+    "closeCompare": "Fechar comparação",
+    "compareHeaders": [
+      "Material",
+      "Aplicações",
+      "O que verificar na amostra"
+    ],
+    "orderSample": "Pedir amostra",
+    "sampleTitle": "Pedido de amostra",
+    "sampleLead": "No formulário, indique a superfície a etiquetar, as condições de utilização e as dimensões da bobine.",
+    "sampleChosen": "Material selecionado",
+    "sampleOpen": "Abrir formulário de pedido de amostra",
+    "close": "Fechar",
+    "woodfree": "Ver a comparação de papel não revestido A–D",
+    "useExample": "Exemplo de aplicação",
+    "products": [
+      [
+        "Papel térmico direto",
+        "Etiquetas de expedição, códigos de barras de curta duração e etiquetas de pesagem.",
+        "Densidade da impressão e legibilidade do código de barras."
+      ],
+      [
+        "Papel revestido semibrilhante",
+        "Caixas de produtos em ambiente seco e códigos de barras por transferência térmica.",
+        "Compatibilidade com a fita de transferência e resistência da impressão à fricção."
+      ],
+      [
+        "Película de BOPP",
+        "Rótulos de apresentação para frascos e recipientes rígidos.",
+        "Turbidez da camada adesiva, aspeto após contacto com água e aderência da tinta."
+      ],
+      [
+        "Película de PE",
+        "Frascos compressíveis, como embalagens de champô.",
+        "Encher e apertar repetidamente o frasco para verificar rugas e levantamento dos bordos."
+      ],
+      [
+        "Papel sintético",
+        "Opção a avaliar em frascos compressíveis ou etiquetas expostas à humidade.",
+        "Levantamento dos bordos e rugas após apertar repetidamente a embalagem."
+      ],
+      [
+        "Película de PET",
+        "Placas de identificação de equipamentos e etiquetas patrimoniais.",
+        "Abrasão, contacto com produtos de limpeza e temperatura efetiva de utilização."
+      ]
+    ]
+  },
+  "ko": {
+    "headline": [
+      "종이·필름",
+      "점착 라벨 원단"
+    ],
+    "lead": "물류 바코드부터 용기와 장비용 라벨까지, 용도에 맞는 원단을 고르고 샘플로 인쇄 품질과 부착 상태를 확인하세요.",
+    "find": "용도별로 원단 찾기",
+    "catalog": "제품 목록 보기",
+    "catalogSearch": "원단 검색",
+    "title": "라벨 용도에 맞는 원단 찾기",
+    "hint": "라벨을 어디에 사용할지 선택하세요.",
+    "all": "전체 원단",
+    "uses": [
+      "물류·바코드",
+      "경질 병·용기",
+      "연포장·압착 용기",
+      "장비 식별"
+    ],
+    "results": "{use} · 검토할 원단 {count}종",
+    "compare": "원단 {count}종 비교",
+    "closeCompare": "비교 닫기",
+    "compareHeaders": [
+      "원단",
+      "적합한 용도",
+      "샘플 확인 항목"
+    ],
+    "orderSample": "이 원단의 샘플 요청",
+    "sampleTitle": "샘플 요청",
+    "sampleLead": "요청 양식에 라벨을 붙일 표면, 사용 환경, 롤 규격을 추가할 수 있습니다.",
+    "sampleChosen": "선택한 원단",
+    "sampleOpen": "샘플 요청 양식 열기",
+    "close": "닫기",
+    "woodfree": "비도공지 A–D 비교표 보기",
+    "useExample": "적용 사례",
+    "products": [
+      [
+        "직접 감열지",
+        "배송 라벨, 단기 바코드, 계량 라벨.",
+        "인쇄 농도와 바코드 판독성."
+      ],
+      [
+        "반광 코팅지",
+        "건조 환경의 제품 외부 포장과 열전사 바코드.",
+        "리본 적합성과 인쇄 내마모성."
+      ],
+      [
+        "BOPP 필름",
+        "경질 병과 용기의 외관 라벨.",
+        "점착층의 헤이즈, 물 접촉 후 외관, 잉크 밀착성."
+      ],
+      [
+        "PE 필름",
+        "샴푸병처럼 눌러서 내용물을 짜는 용기.",
+        "실제로 내용물을 넣은 뒤 반복해서 눌러 주름과 가장자리 들뜸을 확인."
+      ],
+      [
+        "합성지",
+        "압착 용기 또는 습기에 노출되는 라벨에 검토할 수 있는 원단.",
+        "반복해서 눌렀을 때 가장자리 들뜸과 주름."
+      ],
+      [
+        "PET 필름",
+        "장비 명판, 자산 식별 라벨.",
+        "마찰, 세정제 접촉, 실제 사용 온도."
+      ]
+    ]
+  },
+  "ur-PK": {
+    "headline": [
+      "کاغذ اور فلم",
+      "خود چپکنے والے جمبو رول"
+    ],
+    "lead": "لاجسٹکس کے بارکوڈ، بوتلوں اور آلات کے لیبل کے لیے استعمال کے مطابق مواد منتخب کریں۔ پھر نمونے پر چھپائی اور چپکاؤ جانچیں۔",
+    "find": "استعمال کے مطابق منتخب کریں",
+    "catalog": "مصنوعات کی فہرست دیکھیں",
+    "catalogSearch": "مواد تلاش کریں",
+    "title": "لیبل کے استعمال کے مطابق مواد تلاش کریں",
+    "hint": "منتخب کریں کہ لیبل کہاں استعمال ہوگا۔",
+    "all": "تمام مواد",
+    "uses": [
+      "لاجسٹکس اور بارکوڈ",
+      "سخت بوتلیں اور کنٹینر",
+      "لچک دار پیکنگ اور دبائی جانے والی بوتلیں",
+      "آلات کی شناخت"
+    ],
+    "results": "{use} · جانچ کے لیے دستیاب انتخاب ({count})",
+    "compare": "مواد کا موازنہ کریں ({count})",
+    "closeCompare": "موازنہ بند کریں",
+    "compareHeaders": [
+      "مواد",
+      "موزوں استعمال",
+      "نمونے پر کیا جانچیں"
+    ],
+    "orderSample": "اس مواد کا نمونہ طلب کریں",
+    "sampleTitle": "نمونے کی درخواست",
+    "sampleLead": "فارم میں لیبل لگانے کی سطح، استعمال کے حالات اور رول کے سائز کی تفصیل شامل کریں۔",
+    "sampleChosen": "منتخب مواد",
+    "sampleOpen": "نمونے کی درخواست کا فارم کھولیں",
+    "close": "بند کریں",
+    "woodfree": "بغیر کوٹنگ والے کاغذ کا A–D موازنہ دیکھیں",
+    "useExample": "استعمال کی مثال",
+    "products": [
+      [
+        "براہِ راست تھرمل کاغذ",
+        "ترسیلی لیبل، قلیل مدت کے بارکوڈ اور وزن کے لیبل۔",
+        "چھپائی کی گہرائی اور بارکوڈ پڑھنے کی صلاحیت۔"
+      ],
+      [
+        "نیم چمک دار کوٹڈ کاغذ",
+        "خشک ماحول میں مصنوعات کے کارٹن اور تھرمل ٹرانسفر سے چھپے بارکوڈ۔",
+        "ربن کی مطابقت اور رگڑ سے چھپائی پر پڑنے والا اثر۔"
+      ],
+      [
+        "BOPP فلم",
+        "سخت بوتلوں اور کنٹینروں پر مصنوعات کے لیبل۔",
+        "چپکنے والی تہہ کی دھندلاہٹ، پانی لگنے کے بعد ظاہری حالت اور سیاہی کا چپکاؤ۔"
+      ],
+      [
+        "PE فلم",
+        "شیمپو کی بوتل جیسے دبائے جانے والے کنٹینر۔",
+        "کنٹینر کو بھر کر بار بار دبائیں اور جھریاں یا کنارے اٹھنے کی جانچ کریں۔"
+      ],
+      [
+        "مصنوعی کاغذ",
+        "دبائی جانے والی بوتلوں یا نمی لگنے والے لیبل کے لیے قابلِ غور۔",
+        "بار بار دبانے کے بعد کنارے اٹھنا یا جھریاں پڑنا۔"
+      ],
+      [
+        "PET فلم",
+        "آلات کی نام پلیٹیں اور اثاثوں کے شناختی لیبل۔",
+        "رگڑ، صفائی کے محلول سے رابطہ اور استعمال کا اصل درجۂ حرارت۔"
+      ]
+    ]
+  },
+  "it": {
+    "headline": [
+      "Carta e film",
+      "in bobine madri autoadesive"
+    ],
+    "lead": "Dai codici a barre alle etichette per flaconi e attrezzature. Scegli il materiale in base all’applicazione e verifica stampa e adesione con un campione.",
+    "find": "Scegli per applicazione",
+    "catalog": "Consulta il catalogo",
+    "catalogSearch": "Cerca materiali",
+    "title": "Trova il materiale per la tua etichetta",
+    "hint": "Seleziona dove sarà applicata l’etichetta.",
+    "all": "Tutti i materiali",
+    "uses": [
+      "Logistica e codici a barre",
+      "Flaconi e contenitori rigidi",
+      "Imballaggi flessibili e flaconi comprimibili",
+      "Identificazione delle attrezzature"
+    ],
+    "results": "{use} · Materiali da valutare ({count})",
+    "compare": "Confronta materiali ({count})",
+    "closeCompare": "Chiudi il confronto",
+    "compareHeaders": [
+      "Materiale",
+      "Applicazioni",
+      "Cosa verificare sul campione"
+    ],
+    "orderSample": "Richiedi un campione",
+    "sampleTitle": "Richiesta campione",
+    "sampleLead": "Nel modulo puoi indicare la superficie da etichettare, le condizioni d’uso e le dimensioni della bobina.",
+    "sampleChosen": "Materiale selezionato",
+    "sampleOpen": "Apri il modulo di richiesta campione",
+    "close": "Chiudi",
+    "woodfree": "Consulta il confronto A–D delle carte non patinate",
+    "useExample": "Esempio di applicazione",
+    "products": [
+      [
+        "Carta termica diretta",
+        "Etichette di spedizione, codici a barre di breve durata ed etichette per bilance.",
+        "Densità di stampa e leggibilità del codice a barre."
+      ],
+      [
+        "Carta patinata semilucida",
+        "Scatole per prodotti in ambiente asciutto e codici a barre stampati a trasferimento termico.",
+        "Compatibilità con il nastro e resistenza della stampa allo sfregamento."
+      ],
+      [
+        "Film BOPP",
+        "Etichette di presentazione per flaconi e contenitori rigidi.",
+        "Opacità dello strato adesivo, aspetto dopo il contatto con l’acqua e adesione dell’inchiostro."
+      ],
+      [
+        "Film in PE",
+        "Flaconi comprimibili, come quelli per lo shampoo.",
+        "Riempire e comprimere ripetutamente il flacone per verificare grinze e distacco ai bordi."
+      ],
+      [
+        "Carta sintetica",
+        "Opzione da valutare per flaconi comprimibili o etichette esposte all’umidità.",
+        "Distacco dei bordi e grinze dopo ripetute compressioni."
+      ],
+      [
+        "Film in PET",
+        "Targhette per attrezzature ed etichette inventariali.",
+        "Abrasione, contatto con detergenti e temperatura effettiva d’uso."
+      ]
+    ]
+  },
+  "de": {
+    "headline": [
+      "Haftpapier und Haftfolie",
+      "in Jumborollen"
+    ],
+    "lead": "Für Versandbarcodes, Flaschenetiketten und Gerätekennzeichnung. Wählen Sie das Material nach Anwendung und prüfen Sie Druckbild und Haftung mit einem Muster.",
+    "find": "Nach Anwendung auswählen",
+    "catalog": "Zum Produktkatalog",
+    "catalogSearch": "Materialien suchen",
+    "title": "Etikettenmaterial nach Anwendung finden",
+    "hint": "Wählen Sie den Einsatzbereich des Etiketts.",
+    "all": "Alle Materialien",
+    "uses": [
+      "Logistik und Barcodes",
+      "Formstabile Flaschen und Behälter",
+      "Flexible Verpackungen und Quetschflaschen",
+      "Gerätekennzeichnung"
+    ],
+    "results": "{use} · Optionen für die Prüfung ({count})",
+    "compare": "Optionen vergleichen ({count})",
+    "closeCompare": "Vergleich schließen",
+    "compareHeaders": [
+      "Material",
+      "Geeignete Anwendungen",
+      "Prüfpunkte am Muster"
+    ],
+    "orderSample": "Muster anfragen",
+    "sampleTitle": "Musteranfrage",
+    "sampleLead": "Geben Sie im Formular die Etikettieroberfläche, die Einsatzbedingungen und die Rollenabmessungen an.",
+    "sampleChosen": "Ausgewähltes Material",
+    "sampleOpen": "Formular für Musteranfragen öffnen",
+    "close": "Schließen",
+    "woodfree": "Vergleich A–D für ungestrichene Papiere ansehen",
+    "useExample": "Anwendungsbeispiel",
+    "products": [
+      [
+        "Thermodirektpapier",
+        "Versandetiketten, kurzlebige Barcodes und Wiegeetiketten.",
+        "Druckdichte und Lesbarkeit des Barcodes."
+      ],
+      [
+        "Halbglänzend gestrichenes Papier",
+        "Produktkartons im Trockenen und Barcodes im Thermotransferdruck.",
+        "Eignung des Farbbandes und Abriebfestigkeit des Drucks."
+      ],
+      [
+        "BOPP-Folie",
+        "Produktetiketten für formstabile Flaschen und Behälter.",
+        "Trübung der Klebstoffschicht, Aussehen nach Wasserkontakt und Druckfarbenhaftung."
+      ],
+      [
+        "PE-Folie",
+        "Quetschflaschen, etwa für Shampoo.",
+        "Den gefüllten Behälter wiederholt zusammendrücken und auf Falten und abstehende Kanten prüfen."
+      ],
+      [
+        "Synthetikpapier",
+        "Option für Quetschflaschen oder Etiketten mit Feuchtigkeitskontakt.",
+        "Abstehende Kanten und Falten nach wiederholtem Zusammendrücken."
+      ],
+      [
+        "PET-Folie",
+        "Gerätetypenschilder und Inventaretiketten.",
+        "Abrieb, Kontakt mit Reinigungsmitteln und tatsächliche Einsatztemperatur."
+      ]
+    ]
+  }
+}

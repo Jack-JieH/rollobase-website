@@ -68,4 +68,6 @@ from company_featured import add_company_featured
 add_company_featured(dist)
 from public_content import clean_public_content
 clean_public_content(dist, os.environ['SITE_ORIGIN'])
+from label_selection import add_label_selection
+add_label_selection(dist)
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])
