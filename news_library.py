@@ -28,6 +28,32 @@ PRACTICE_IMAGES = dict(zip(PRACTICE_GUIDES, (
     ('/photos/news-barcode-quiet-zone.webp', 1000, 560),
     ('/photos/ribbon-wax-resin.webp', 880, 660),
 )))
+COVER_IMAGES = {
+    'choose-labelstock': ('jumbo-coated.webp', 880, 660, 'coated'),
+    'bopp-vs-pe': ('jumbo-bopp.webp', 880, 660, 'bopp'),
+    'thermal-vs-semigloss': ('jumbo-thermal.webp', 880, 660, 'thermal'),
+    'woodfree-a-d': ('paper-roll-detail.jpg', 820, 520, 'paper'),
+    'label-adhesion-troubleshooting': ('squeezable-bottles.jpg', 900, 600, 'bottles'),
+    'master-roll-quotation': ('jumbo-coated.webp', 880, 660, 'coated'),
+    COLD: ('cold-bottle.png', 250, 802, 'cold'),
+    'glassine-vs-pet-liners': ('release-liner.webp', 880, 660, 'liner'),
+    'cold-chain-adhesive-trial': ('cold-bottle.png', 250, 802, 'cold'),
+    'jumbo-roll-storage': ('jumbo-color-coated.webp', 880, 660, 'colored'),
+}
+ARTICLE_IMAGE_SUBJECTS = ('coated', 'bopp', 'thermal', 'paper', 'bottles', 'cold', 'liner', 'colored')
+ARTICLE_IMAGE_ALTS = {
+    'es-419': ('Bobina jumbo de papel semibrillante', 'Bobina jumbo de película BOPP', 'Bobina jumbo de papel térmico directo', 'Acercamiento del canto de un rollo de papel', 'Envases flexibles de plástico', 'Botella de plástico refrigerada con condensación', 'Rollo de papel siliconado', 'Bobinas de papel estucado de varios colores'),
+    'en': ('Jumbo roll of semi-gloss coated paper', 'Jumbo roll of BOPP film', 'Jumbo roll of direct thermal paper', 'Close-up of the edge of a paper roll', 'Squeezable plastic bottles', 'Chilled plastic bottle with condensation', 'Roll of release liner paper', 'Rolls of coated paper in several colours'),
+    'zh-Hant': ('半光銅版紙母卷', 'BOPP 薄膜母卷', '直熱感紙母卷', '紙卷端面特寫', '可擠壓塑膠瓶', '有凝結水氣的冷藏塑膠瓶', '離型底紙卷', '數捲不同顏色的銅版紙母卷'),
+    'zh-Hans': ('半光铜版纸母卷', 'BOPP 薄膜母卷', '直热敏纸母卷', '纸卷端面特写', '可挤压塑料瓶', '表面凝结水汽的冷藏塑料瓶', '离型底纸卷', '数卷不同颜色的铜版纸母卷'),
+    'ru': ('Джамбо-рулон полуглянцевой мелованной бумаги', 'Джамбо-рулон плёнки БОПП', 'Джамбо-рулон бумаги для прямой термопечати', 'Торец бумажного рулона крупным планом', 'Сжимаемые пластиковые флаконы', 'Охлаждённая пластиковая бутылка с конденсатом', 'Рулон антиадгезионной бумаги', 'Рулоны мелованной бумаги разных цветов'),
+    'ja': ('半光沢コート紙の原反', 'BOPP フィルムの原反', 'ダイレクト感熱紙の原反', '紙ロールの端面の拡大写真', '押し出して使うプラスチック容器', '結露した冷蔵プラスチックボトル', '剥離紙のロール', '複数色のカラーコート紙原反'),
+    'pt-PT': ('Bobine-mãe de papel revestido semibrilhante', 'Bobine-mãe de película BOPP', 'Bobine-mãe de papel térmico direto', 'Pormenor da extremidade de uma bobine de papel', 'Frascos de plástico flexíveis', 'Garrafa de plástico refrigerada com condensação', 'Bobine de papel siliconado', 'Bobines de papel revestido de várias cores'),
+    'ko': ('반광 코팅지 점보롤', 'BOPP 필름 점보롤', '직접 감열지 점보롤', '종이 롤 단면의 확대 사진', '눌러 쓰는 플라스틱 용기', '표면에 결로가 생긴 냉장 플라스틱병', '이형지 롤', '여러 색상의 코팅지 점보롤'),
+    'ur-PK': ('نیم چمک دار کوٹڈ کاغذ کا جمبو رول', 'BOPP فلم کا جمبو رول', 'براہ راست حرارتی کاغذ کا جمبو رول', 'کاغذ کے رول کے سرے کی قریب سے تصویر', 'دب جانے والی پلاسٹک کی بوتلیں', 'ٹھنڈی پلاسٹک کی بوتل جس پر نمی جمی ہوئی ہے', 'ریلیز لائنر کاغذ کا رول', 'مختلف رنگوں کے کوٹڈ کاغذ کے رول'),
+    'it': ('Bobina madre di carta patinata semilucida', 'Bobina madre di film BOPP', 'Bobina madre di carta termica diretta', 'Primo piano del bordo di un rotolo di carta', 'Flaconi di plastica comprimibili', 'Bottiglia di plastica refrigerata con condensa', 'Rotolo di carta siliconata', 'Bobine di carta patinata di vari colori'),
+    'de': ('Jumborolle aus halbglänzendem gestrichenem Papier', 'Jumborolle aus BOPP-Folie', 'Jumborolle aus Thermodirektpapier', 'Nahaufnahme der Stirnseite einer Papierrolle', 'Flexible Kunststoffflaschen', 'Gekühlte Kunststoffflasche mit Kondenswasser', 'Rolle mit Trennpapier', 'Rollen aus gestrichenem Papier in verschiedenen Farben'),
+}
 IMAGE_ALTS = {
     'es-419': ('Rollo de papel siliconado', 'Ejemplo de un código de barras con zona de silencio libre y otro con interferencias', 'Rollos de cinta de transferencia térmica'),
     'en': ('Roll of release liner paper', 'Two barcodes illustrating a clear and an obstructed quiet zone', 'Rolls of thermal transfer ribbon'),
@@ -42,10 +68,14 @@ IMAGE_ALTS = {
     'de': ('Rolle mit Trennpapier', 'Zwei Strichcodes mit freier und beeinträchtigter Ruhezone', 'Rollen mit Thermotransfer-Farbband'),
 }
 PRACTICE_CSS = '''
-.news-cover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#eef0f2;border-radius:8px}
+.news-cover,.news-article .news-photo{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#eef0f2;border-radius:8px}
 .news-card .news-cover{margin-bottom:16px}
-.news-article .news-cover{margin:22px 0 26px}
+main :is(.news-cover,.news-photo){margin:22px 0 26px}
+main .news-card .news-cover{margin:0 0 16px}
 '''
+NEWS_STYLESHEET = '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
+NEWS_CARD = re.compile(r'(<article class="news-card">)(.*?</article>)', re.S)
+CARD_LINK = re.compile(r'<h2><a href="([^"]+)"')
 CATALOG = {
     'es-419': '/materiales-autoadhesivos-bobinas-madre',
     'en': '/self-adhesive-labelstock-jumbo-rolls',
@@ -170,13 +200,31 @@ def add_news_nav(html, lang):
     )
 
 
+def cover_media(guide, lang):
+    if guide in PRACTICE_IMAGES:
+        return (*PRACTICE_IMAGES[guide], IMAGE_ALTS[lang][PRACTICE_GUIDES.index(guide)])
+    filename, width, height, subject = COVER_IMAGES[guide]
+    return f'/photos/{filename}', width, height, ARTICLE_IMAGE_ALTS[lang][ARTICLE_IMAGE_SUBJECTS.index(subject)]
+
+
 def cover(guide, lang, decorative=False):
-    if guide not in PRACTICE_IMAGES:
-        return ''
-    url, width, height = PRACTICE_IMAGES[guide]
-    alt = '' if decorative else IMAGE_ALTS[lang][PRACTICE_GUIDES.index(guide)]
+    url, width, height, alt = cover_media(guide, lang)
+    alt = '' if decorative else alt
     return (f'<img class="news-cover" src="{url}" width="{width}" height="{height}" '
             f'alt="{escape(alt, quote=True)}" loading="lazy" decoding="async">')
+
+
+def existing_article_cover(html, guide, lang, origin):
+    # The older article generator already placed product photography on four guides.
+    if 'class="news-photo"' not in html:
+        previous = r'<p class="news-lead">.*?</p>' if 'class="news-lead"' in html else r'<h1\b[^>]*>.*?</h1>'
+        html = replace_once(previous, lambda match: match[0] + cover(guide, lang), html)
+    source = cover_media(guide, lang)[0]
+    if 'property="og:image"' not in html:
+        html = html.replace('</head>', f'<meta property="og:image" content="{origin}{source}"></head>', 1)
+    if '<link rel="stylesheet" href="/news.css">' not in html:
+        return html.replace('</head>', NEWS_STYLESHEET + '</head>', 1)
+    return html.replace('<link rel="stylesheet" href="/news.css">', NEWS_STYLESHEET, 1)
 
 
 def card(route, title, description, image=''):
@@ -235,7 +283,7 @@ def render_new(template, title, description, body, paths, lang, origin, date=Non
         f'<meta property="og:title" content="{escape(title, quote=True)}">'
         f'<meta property="og:description" content="{escape(description, quote=True)}">'
         f'<meta property="og:url" content="{canonical}"><meta property="og:type" content="{"article" if date else "website"}">'
-        f'<meta property="og:site_name" content="RolloBase">{social_image}{styles}<link rel="stylesheet" href="/news.css">'
+        f'<meta property="og:site_name" content="RolloBase">{social_image}{styles}{NEWS_STYLESHEET}'
         f'<script type="application/ld+json">{encoded}</script></head>{shell}'
     )
 
@@ -269,17 +317,18 @@ def apply_news_library(dist, origin):
                 html = file.read_text(encoding='utf-8')
                 html = ALTERNATE.sub('', html).replace('</head>', alternatives(paths, origin) + '</head>', 1)
                 html = news_picker(html, paths, lang)
+                html = existing_article_cover(html, guide, lang, origin)
                 if guide == COLD:
                     title = unescape(re.search(r'<h1>([^<]+)</h1>', html)[1])
                     description = unescape(re.search(r'<meta name="description" content="([^"]+)"', html)[1])
-                    new_cards[lang][guide] = card(route, title, description)
+                    new_cards[lang][guide] = card(route, title, description, cover(guide, lang, decorative=True))
             else:
                 copy = data[guide][lang]
                 if len(copy) == 5:
                     copy = list(copy[:2]) + [part for pair in zip(OLD_HEADINGS[lang], copy[2:]) for part in pair]
                 title, description = copy[:2]
                 body, date = article_body(guide, lang, copy)
-                image_url = origin + PRACTICE_IMAGES[guide][0] if guide in PRACTICE_IMAGES else ''
+                image_url = origin + cover_media(guide, lang)[0]
                 html = render_new(templates[lang], title, description, body, paths, lang, origin, date, image_url)
                 new_cards[lang][guide] = card(route, title, description, cover(guide, lang, decorative=True))
                 entries[route] = max(date, DATE)
@@ -293,6 +342,14 @@ def apply_news_library(dist, origin):
                         if guide in new_cards[lang])
         if file.exists():
             html = templates[lang]
+            existing_guides = {article_path(lang, guide): guide for guide in GUIDES}
+
+            def add_thumbnail(match):
+                existing_guide = existing_guides[CARD_LINK.search(match[2])[1]]
+                return match[1] + cover(existing_guide, lang, decorative=True) + match[2]
+
+            html = NEWS_CARD.sub(add_thumbnail, html)
+            html = html.replace('<link rel="stylesheet" href="/news.css">', NEWS_STYLESHEET, 1)
             html = replace_once(r'<div class="news-grid">', '<div class="news-grid">' + cards, html)
             html = ALTERNATE.sub('', html).replace('</head>', alternatives(hubs, origin) + '</head>', 1)
             html = news_picker(html, hubs, lang)

@@ -452,6 +452,72 @@
 }
 .section-intro-media figcaption a { color: var(--forest); text-decoration: underline; }
 
+.brand-banner--company .section-intro-media--factory img {
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-position: center;
+}
+.section-intro-media--factory figcaption { position: static; }
+
+.brand-banner--catalog.brand-banner--section { grid-template-columns: minmax(0, 1fr); }
+.brand-banner--catalog.brand-banner--section .section-intro {
+  display: flex;
+  align-items: center;
+  min-block-size: clamp(240px, 25vw, 390px);
+}
+.brand-banner--catalog .section-intro-copy {
+  position: relative;
+  z-index: 1;
+  max-inline-size: min(65%, 44rem);
+}
+.catalog-banner-backdrop {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.catalog-banner-backdrop img {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: 72% center;
+  opacity: .6;
+}
+[dir="rtl"] .catalog-banner-backdrop img { transform: scaleX(-1); }
+.catalog-banner-backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--shade-direction), #123c64 4%, #123c64ee 35%, #123c64b0 57%, transparent 85%);
+}
+.catalog-banner-backdrop figcaption {
+  position: absolute;
+  inset: auto;
+  inset-block-end: 10px;
+  inset-inline-end: max(58px, calc((100% - 1180px) / 2));
+  z-index: 1;
+  border-radius: 4px;
+  background: #102b48e0;
+  color: var(--cream);
+}
+@media (max-width: 660px) {
+  .brand-banner--catalog.brand-banner--section .section-intro { padding-block-end: clamp(96px, 26vw, 156px); }
+  .brand-banner--catalog .section-intro-copy { max-inline-size: 100%; }
+  .catalog-banner-backdrop img {
+    position: absolute;
+    inset-block-end: 0;
+    block-size: clamp(145px, 38vw, 250px);
+    object-position: 88% center;
+  }
+  .catalog-banner-backdrop::after {
+    background: linear-gradient(to bottom, var(--forest) 24%, #205891ee 54%, #20589166 78%, transparent);
+  }
+  .catalog-banner-backdrop figcaption { inset-inline-end: 12px; }
+}
+@media print { .catalog-banner-backdrop { display: none; } }
+
 .brand-banner--technical,
 .brand-banner--technical .section-intro {
   grid-template-columns: minmax(0, 1fr);

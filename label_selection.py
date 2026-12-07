@@ -126,7 +126,7 @@ def chooser(lang, text, details, homepage):
     )
 
 
-def update_hero(found, text, lang, homepage, include_chooser):
+def update_hero(found, text, lang, homepage):
     body = found[2]
     if homepage:
         headline = '<br>'.join(escape(line) for line in text['headline'])
@@ -139,9 +139,10 @@ def update_hero(found, text, lang, homepage, include_chooser):
         body = re.sub(r'(<div class="hero-actions">).*?</div>', lambda match: match[1] + buttons + '</div>',
                       body, count=1, flags=re.S)
         return found[1].replace('">', ' selection-home-hero">') + body
-    buttons = action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
-    if include_chooser:
-        buttons = action('#select-by-use', text['find'], 'selection-primary', '↓') + buttons
+    buttons = (
+        action('#select-by-use', text['find'], 'selection-primary', '↓')
+        + action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
+    )
     return found[1] + body.replace('</div><figure', f'<div class="selection-catalog-actions">{buttons}</div></div><figure', 1)
 
 
@@ -157,15 +158,14 @@ def add_label_selection(dist):
         if lang in ROUTES:
             details.update({key: ROUTES[lang][key] for key in ('thermal', 'coated')})
         for path, homepage in [(catalog, False)] + ([(file_for(dist, HOMES[lang]), True)] if lang in HOMES else []):
-            include_chooser = homepage or lang not in HOMES
             html = path.read_text(encoding='utf-8')
             if homepage:
                 html, removed = HOME_BLOCKS.subn('', html, count=2)
                 if removed != 2:
                     raise ValueError(f'Missing homepage material sections: {path}')
-            panel = chooser(lang, text, details, homepage) if include_chooser else ''
+            panel = chooser(lang, text, details, homepage)
             html, changed = HERO.subn(
-                lambda found: update_hero(found, text, lang, homepage, include_chooser) + panel, html, count=1,
+                lambda found: update_hero(found, text, lang, homepage) + panel, html, count=1,
             )
             if changed != 1:
                 raise ValueError(f'Missing homepage or catalogue banner: {path}')

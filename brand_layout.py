@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261205-coater-watermark">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261207-hero-media">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -28,8 +28,8 @@ TECHNICAL_PAGES = {
     '/pt/guia-tecnico-materiais.htm',
 }
 SECTION_PHOTOS = {
-    'company': ('roll', 'companyAlt'),
-    'catalog': ('jumbo-coated', 'catalogAlt'),
+    'company': ('factory', 'companyAlt'),
+    'catalog': ('catalog-rolls', None),
     'applications': ('rigid', 'appsAlt'),
     'technical': ('coater', 'techAlt'),
     'request': ('parcel', 'samplesAlt'),
@@ -90,10 +90,14 @@ def section_intro(kind, content, copy, photos):
     photo = photos[key]
     width, height = photo['size']
     media_class = 'section-intro-media'
-    if key in ('jumbo-coated', 'news-barcode'):
+    if key == 'news-barcode':
         media_class += ' section-intro-media--contain'
     elif key == 'coater':
         media_class = 'section-intro-watermark'
+    elif key == 'factory':
+        media_class += ' section-intro-media--factory'
+    elif key == 'catalog-rolls':
+        media_class = 'catalog-banner-backdrop'
     credit = ''
     if key == 'parcel':
         credit = (
@@ -103,11 +107,16 @@ def section_intro(kind, content, copy, photos):
         )
     elif key == 'coater':
         credit = f'<figcaption>{escape(copy["techCaption"])}</figcaption>'
+    elif key == 'factory':
+        credit = f'<figcaption>{escape(copy["factoryCaption"])}</figcaption>'
+    elif key == 'catalog-rolls':
+        credit = f'<figcaption>{escape(copy["catalogCaption"])}</figcaption>'
+    alternative = escape(copy[alt], quote=True) if alt else ''
     return (
         '<div class="section-intro wrap">'
         f'<div class="section-intro-copy">{content}</div><figure class="{media_class}">'
         f'<img src="/photos/{escape(photo["file"], quote=True)}" width="{width}" height="{height}" '
-        f'alt="{escape(copy[alt], quote=True)}" decoding="async">{credit}</figure></div>'
+        f'alt="{alternative}" decoding="async">{credit}</figure></div>'
     )
 
 
@@ -163,9 +172,13 @@ def apply_brand_layout(dist):
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
     section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
     section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
-    coater = 'roll-to-roll-coater-watermark.webp'
-    section_photos['coater'] = {'file': coater, 'size': (1200, 472)}
-    (dist / 'photos' / coater).write_bytes((source / coater).read_bytes())
+    for key, file, size in (
+        ('coater', 'roll-to-roll-coater-watermark.webp', (1200, 472)),
+        ('factory', 'factory-entrance.webp', (1200, 800)),
+        ('catalog-rolls', 'catalog-jumbo-rolls.webp', (1920, 640)),
+    ):
+        section_photos[key] = {'file': file, 'size': size}
+        (dist / 'photos' / file).write_bytes((source / file).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())
     pages = {}
