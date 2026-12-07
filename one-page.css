@@ -1,0 +1,118 @@
+.unified-site .one-page-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 60;
+}
+.one-page :is(#company, #materials, #select-by-use, #product-finder, #compare, #solutions, #technology, #news, #one-request) {
+  scroll-margin-block-start: 108px;
+}
+.one-page > :is(.one-page-panel, .one-request, .label-selection) { margin-block: 0; }
+.one-page > .label-selection { margin-inline: auto; padding-block-end: 28px; }
+.one-page-products { padding-block: 0 clamp(28px, 4.5vw, 64px); }
+.one-page-products #product-finder { margin-block: 0; }
+.one-page-products .finder-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.one-page-products .finder-card { min-inline-size: 0; }
+.one-page-products .finder-card > img {
+  inline-size: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #eef0f2;
+}
+.one-page-products .finder-card figure figcaption {
+  position: static;
+  padding: 5px 10px;
+  background: var(--sand);
+  color: var(--ink);
+}
+.one-page-products #compare {
+  margin-block: clamp(34px, 5vw, 68px) 0;
+  min-width: 0;
+}
+.one-page-panel, .one-request { padding-block: clamp(30px, 5vw, 70px); }
+.one-page-company, .one-page-news { background: var(--sand); }
+.one-page :is(.one-page-panel, .one-request) h2 {
+  margin: 0 0 .48em;
+  font-size: clamp(1.65rem, 3.5vw, 2.55rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.one-page-company-grid, .one-page-technology-grid, .one-request-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: clamp(18px, 4vw, 56px);
+  align-items: start;
+}
+.one-page-company-grid .section-intro-media--factory img {
+  display: block;
+  block-size: auto;
+  aspect-ratio: 3 / 2;
+  object-position: center;
+}
+.one-page-company .company-featured {
+  margin: 26px 0 0;
+  padding: 0;
+  width: 100%;
+}
+.one-page-company .company-featured h2 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+.one-page-technology {
+  background: var(--forest);
+  color: var(--cream);
+}
+.unified-site .one-page-technology :is(h2, p, a) { color: var(--cream); }
+.one-page-technology-grid .section-intro-watermark {
+  width: 100%;
+  margin: 0;
+  align-self: center;
+}
+.one-page-technology-grid .section-intro-watermark img { opacity: .4; }
+.one-page-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-block: 18px 0;
+}
+.one-page-card-grid > * { min-inline-size: 0; }
+.one-page-technical-layers > * {
+  padding: 16px;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 7px;
+}
+.unified-site .one-page-technical-layers :is(h3, p) { color: var(--ink); }
+.one-page-technical-layers :is(h3, p) { margin: 0; }
+.one-page-technical-layers h3 { margin-block-end: 6px; }
+.one-page-news-cards .news-card { background: var(--cream); }
+.one-page-news-cards h3 a { color: var(--forest); }
+.one-page-more {
+  display: inline-flex;
+  align-items: center;
+  gap: .4em;
+  min-block-size: 44px;
+  margin-block-start: 12px;
+  color: var(--forest);
+  font-weight: 720;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.one-request-grid { grid-template-columns: minmax(0, 2fr) minmax(225px, 1fr); margin-block-start: 18px; }
+.one-request-grid > :is(.one-request-fields, .contact-panel) { min-width: 0; }
+.one-request-grid .contact-panel {
+  margin: 0;
+  padding: clamp(16px, 3vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--sand);
+}
+@media (max-width: 1050px) {
+  .one-page-products .finder-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .one-page :is(#company, #materials, #select-by-use, #product-finder, #compare, #solutions, #technology, #news, #one-request) {
+    scroll-margin-block-start: 86px;
+  }
+  .one-page-products .finder-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .one-page-company-grid, .one-page-technology-grid, .one-page-card-grid, .one-request-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .one-page-technology-grid .section-intro-watermark { max-inline-size: 420px; justify-self: center; }
+}

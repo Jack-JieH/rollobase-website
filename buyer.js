@@ -18,7 +18,7 @@ if (form) {
   const switcher = form.querySelector('.request-switch')
   const modes = [...form.querySelectorAll('[data-request-mode]')]
   const modeControl = form.elements.mode
-  const dock = document.querySelector('.contact-whatsapp')
+  const dock = form.closest('.one-page') ? null : document.querySelector('.contact-whatsapp')
   if (switcher) {
     switcher.hidden = false
     modeControl.labels[0].hidden = true
@@ -31,7 +31,8 @@ if (form) {
   }
 
   function requestLines() {
-    const lines = ['RolloBase', document.querySelector('main h1').textContent, '']
+    const title = document.getElementById('one-request-title') || document.querySelector('main h1')
+    const lines = ['RolloBase', title.textContent, '']
     for (const field of form.querySelectorAll('input,select')) {
       if (field.disabled || !field.value.trim()) continue
       const value = field.selectedOptions ? field.selectedOptions[0].textContent : field.value
