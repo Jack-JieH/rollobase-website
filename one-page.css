@@ -44,20 +44,9 @@
 }
 .one-page-company { padding-block: 0; }
 .unified-site .one-page-company .section-intro-copy :is(p, .one-page-more) { color: var(--cream); }
-.one-page-company-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-  align-items: center;
-  gap: clamp(18px, 4vw, 42px);
-  padding-block: clamp(24px, 4vw, 48px);
-}
-.one-page-company-grid > .section-intro-media--factory:only-child {
-  grid-column: 1 / -1;
-  max-inline-size: 420px;
-}
 .one-page-company .company-featured {
   margin: 0;
-  padding: 0;
+  padding-block: clamp(24px, 4vw, 48px);
   width: 100%;
 }
 .one-page-company .company-featured h3 { font-size: clamp(.9rem, 1.35vw, 1.05rem); }
@@ -118,7 +107,7 @@
     scroll-margin-block-start: 86px;
   }
   .one-page-products .finder-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .one-page-company-grid, .one-page-technology-grid, .one-page-card-grid, .one-request-grid {
+  .one-page-technology-grid, .one-page-card-grid, .one-request-grid {
     grid-template-columns: minmax(0, 1fr);
   }
   .one-page-technology-grid .section-intro-watermark { max-inline-size: 420px; justify-self: center; }

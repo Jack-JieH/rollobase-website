@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-company-banner">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-factory-banner">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -85,29 +85,22 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
-def roll_banner_intro(content, lazy=False):
-    file, width, height = ROLLS_PHOTO
+def backdrop_intro(content, photo, *, lazy=False):
+    file, width, height = photo
     loading = ' loading="lazy"' if lazy else ''
     return (
         '<div class="section-intro wrap">'
-        f'<div class="section-intro-copy">{content}</div><figure class="catalog-banner-backdrop">'
+        f'<div class="section-intro-copy">{content}</div><figure class="section-banner-backdrop">'
         f'<img src="/photos/{file}" width="{width}" height="{height}" alt=""{loading} decoding="async">'
         '</figure></div>'
     )
 
 
-def factory_photo(alt):
-    file, width, height = FACTORY_PHOTO
-    return (
-        '<figure class="section-intro-media section-intro-media--factory">'
-        f'<img src="/photos/{file}" width="{width}" height="{height}" '
-        f'alt="{escape(alt, quote=True)}" loading="lazy" decoding="async"></figure>'
-    )
-
 
 def section_intro(kind, content, copy, photos):
     if kind in ('catalog', 'company'):
-        return roll_banner_intro(content)
+        photo = FACTORY_PHOTO if kind == 'company' else ROLLS_PHOTO
+        return backdrop_intro(content, photo)
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
@@ -149,12 +142,6 @@ def add_section_banners(html, copy, photos):
         html,
         count=1,
     )
-    if 'brand-banner--company brand-banner--section' in html:
-        html = re.sub(
-            r'(<section class="company-story">.*?)(</section>)',
-            lambda found: found[1] + factory_photo(copy['companyAlt']) + found[2],
-            html, count=1, flags=re.S,
-        )
     html = APPLICATIONS.sub(
         lambda found: found[1] + section_intro(
             'applications', found[2] + f'<p>{escape(copy["applications"])}</p>', copy, photos

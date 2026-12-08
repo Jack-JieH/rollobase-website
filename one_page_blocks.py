@@ -4,7 +4,7 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
-from brand_layout import factory_photo, roll_banner_intro
+from brand_layout import FACTORY_PHOTO, backdrop_intro
 
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
@@ -94,7 +94,7 @@ def subsection_cards(markup):
     return re.sub(r'(<\/?h)2(?=[> ])', r'\g<1>3', markup)
 
 
-def company_section(catalog_html, about_html_or_none, label, factory_alt):
+def company_section(catalog_html, about_html_or_none, label):
     lang = LANG.search(catalog_html)[1]
     if about_html_or_none:
         heading, lead = ABOUT.search(about_html_or_none).groups()
@@ -106,11 +106,12 @@ def company_section(catalog_html, about_html_or_none, label, factory_alt):
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
         featured = more = ''
-    intro = roll_banner_intro(title('company', heading) + lead + more, lazy=True)
+    intro = backdrop_intro(title('company', heading) + lead + more, FACTORY_PHOTO, lazy=True)
+    materials = f'<div class="wrap">{featured}</div>' if featured else ''
     return (
         '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'
         f'<div class="brand-banner brand-banner--company brand-banner--section">{intro}</div>'
-        f'<div class="wrap one-page-company-grid">{featured}{factory_photo(factory_alt)}</div></section>'
+        f'{materials}</section>'
     )
 
 

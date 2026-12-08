@@ -451,16 +451,6 @@
 }
 .section-intro-media figcaption a { color: var(--forest); text-decoration: underline; }
 
-.section-intro-media--factory img {
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-position: center;
-}
-.company-story > .section-intro-media--factory {
-  max-inline-size: 420px;
-  margin-block-start: 20px;
-}
-
 .brand-banner--section:is(.brand-banner--catalog, .brand-banner--company) { grid-template-columns: minmax(0, 1fr); }
 .brand-banner--section:is(.brand-banner--catalog, .brand-banner--company) .section-intro {
   display: flex;
@@ -472,14 +462,14 @@
   z-index: 1;
   max-inline-size: min(65%, 44rem);
 }
-.catalog-banner-backdrop {
+.section-banner-backdrop {
   position: absolute;
   inset: 0;
   margin: 0;
   overflow: hidden;
   pointer-events: none;
 }
-.catalog-banner-backdrop img {
+.section-banner-backdrop img {
   display: block;
   inline-size: 100%;
   block-size: 100%;
@@ -487,8 +477,8 @@
   object-position: 72% center;
   opacity: .6;
 }
-[dir="rtl"] .catalog-banner-backdrop img { transform: scaleX(-1); }
-.catalog-banner-backdrop::after {
+[dir="rtl"] .brand-banner--catalog .section-banner-backdrop img { transform: scaleX(-1); }
+.section-banner-backdrop::after {
   content: '';
   position: absolute;
   inset: 0;
@@ -497,17 +487,19 @@
 @media (max-width: 660px) {
   .brand-banner--section:is(.brand-banner--catalog, .brand-banner--company) .section-intro { padding-block-end: clamp(96px, 26vw, 156px); }
   :is(.brand-banner--catalog, .brand-banner--company) .section-intro-copy { max-inline-size: 100%; }
-  .catalog-banner-backdrop img {
+  .section-banner-backdrop img {
     position: absolute;
     inset-block-end: 0;
     block-size: clamp(145px, 38vw, 250px);
     object-position: 88% center;
   }
-  .catalog-banner-backdrop::after {
+  .section-banner-backdrop::after {
     background: linear-gradient(to bottom, var(--forest) 24%, #205891ee 54%, #20589166 78%, transparent);
   }
 }
-@media print { .catalog-banner-backdrop { display: none; } }
+/* Keep the gate in the crop of this wide banner. */
+.brand-banner--company .section-banner-backdrop img { object-position: center 62%; }
+@media print { .section-banner-backdrop { display: none; } }
 
 .brand-banner--technical,
 .brand-banner--technical .section-intro {

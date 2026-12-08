@@ -1,6 +1,5 @@
 """Put the buyer journey on each localized landing page with deep links intact."""
 from html import escape, unescape
-import json
 from pathlib import Path
 import re
 from shutil import copyfile
@@ -36,7 +35,7 @@ FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
 FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
 ASSETS = (
     '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
-    '<link rel="stylesheet" href="/one-page.css?v=20261208">'
+    '<link rel="stylesheet" href="/one-page.css?v=20261208-factory-banner">'
     '<script defer src="/one-page.js?v=20261207"></script>'
 )
 
@@ -78,7 +77,6 @@ def prepare_assets(html):
 def add_one_page(dist):
     for asset in ('one-page.css', 'one-page.js'):
         copyfile(SOURCE / asset, dist / asset)
-    image_copy = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
 
     def page(route):
         return file_for(dist, route).read_text(encoding='utf-8')
@@ -111,8 +109,7 @@ def add_one_page(dist):
         selector = section_html(entry, chooser.start())
         selector = selector.replace(f'href="{catalog_route}#product-finder"', 'href="#product-finder"')
         selector = selector.replace(f'href="{WOODFREE[lang]}#compare"', 'href="#compare"')
-        image = image_copy[lang]
-        company = company_section(catalog, about, company_label, image['companyAlt'])
+        company = company_section(catalog, about, company_label)
         full_products = (
             '<div class="wrap one-page-products">'
             + materials_section(catalog) + comparison_section(woodfree) + '</div>'
