@@ -36,7 +36,7 @@ FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
 FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
 ASSETS = (
     '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
-    '<link rel="stylesheet" href="/one-page.css?v=20261207">'
+    '<link rel="stylesheet" href="/one-page.css?v=20261208">'
     '<script defer src="/one-page.js?v=20261207"></script>'
 )
 
@@ -112,7 +112,7 @@ def add_one_page(dist):
         selector = selector.replace(f'href="{catalog_route}#product-finder"', 'href="#product-finder"')
         selector = selector.replace(f'href="{WOODFREE[lang]}#compare"', 'href="#compare"')
         image = image_copy[lang]
-        company = company_section(catalog, about, company_label, image['companyAlt'], image['factoryCaption'])
+        company = company_section(catalog, about, company_label, image['companyAlt'])
         full_products = (
             '<div class="wrap one-page-products">'
             + materials_section(catalog) + comparison_section(woodfree) + '</div>'

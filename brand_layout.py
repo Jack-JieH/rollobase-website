@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261207-hero-media">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-company-banner">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -27,9 +27,9 @@ TECHNICAL_PAGES = {
     '/productos', '/products', '/products-zh', '/guide-zh-cn', '/products-ru', '/products-ja',
     '/pt/guia-tecnico-materiais.htm',
 }
+ROLLS_PHOTO = ('catalog-jumbo-rolls.webp', 1920, 640)
+FACTORY_PHOTO = ('factory-entrance.webp', 1200, 800)
 SECTION_PHOTOS = {
-    'company': ('factory', 'companyAlt'),
-    'catalog': ('catalog-rolls', None),
     'applications': ('rigid', 'appsAlt'),
     'technical': ('coater', 'techAlt'),
     'request': ('parcel', 'samplesAlt'),
@@ -85,7 +85,29 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
+def roll_banner_intro(content, lazy=False):
+    file, width, height = ROLLS_PHOTO
+    loading = ' loading="lazy"' if lazy else ''
+    return (
+        '<div class="section-intro wrap">'
+        f'<div class="section-intro-copy">{content}</div><figure class="catalog-banner-backdrop">'
+        f'<img src="/photos/{file}" width="{width}" height="{height}" alt=""{loading} decoding="async">'
+        '</figure></div>'
+    )
+
+
+def factory_photo(alt):
+    file, width, height = FACTORY_PHOTO
+    return (
+        '<figure class="section-intro-media section-intro-media--factory">'
+        f'<img src="/photos/{file}" width="{width}" height="{height}" '
+        f'alt="{escape(alt, quote=True)}" loading="lazy" decoding="async"></figure>'
+    )
+
+
 def section_intro(kind, content, copy, photos):
+    if kind in ('catalog', 'company'):
+        return roll_banner_intro(content)
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
@@ -94,10 +116,6 @@ def section_intro(kind, content, copy, photos):
         media_class += ' section-intro-media--contain'
     elif key == 'coater':
         media_class = 'section-intro-watermark'
-    elif key == 'factory':
-        media_class += ' section-intro-media--factory'
-    elif key == 'catalog-rolls':
-        media_class = 'catalog-banner-backdrop'
     credit = ''
     if key == 'parcel':
         credit = (
@@ -107,11 +125,7 @@ def section_intro(kind, content, copy, photos):
         )
     elif key == 'coater':
         credit = f'<figcaption>{escape(copy["techCaption"])}</figcaption>'
-    elif key == 'factory':
-        credit = f'<figcaption>{escape(copy["factoryCaption"])}</figcaption>'
-    elif key == 'catalog-rolls':
-        credit = f'<figcaption>{escape(copy["catalogCaption"])}</figcaption>'
-    alternative = escape(copy[alt], quote=True) if alt else ''
+    alternative = escape(copy[alt], quote=True)
     return (
         '<div class="section-intro wrap">'
         f'<div class="section-intro-copy">{content}</div><figure class="{media_class}">'
@@ -135,6 +149,12 @@ def add_section_banners(html, copy, photos):
         html,
         count=1,
     )
+    if 'brand-banner--company brand-banner--section' in html:
+        html = re.sub(
+            r'(<section class="company-story">.*?)(</section>)',
+            lambda found: found[1] + factory_photo(copy['companyAlt']) + found[2],
+            html, count=1, flags=re.S,
+        )
     html = APPLICATIONS.sub(
         lambda found: found[1] + section_intro(
             'applications', found[2] + f'<p>{escape(copy["applications"])}</p>', copy, photos
@@ -172,12 +192,9 @@ def apply_brand_layout(dist):
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
     section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
     section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
-    for key, file, size in (
-        ('coater', 'roll-to-roll-coater-watermark.webp', (1200, 472)),
-        ('factory', 'factory-entrance.webp', (1200, 800)),
-        ('catalog-rolls', 'catalog-jumbo-rolls.webp', (1920, 640)),
-    ):
-        section_photos[key] = {'file': file, 'size': size}
+    coater = ('roll-to-roll-coater-watermark.webp', 1200, 472)
+    section_photos['coater'] = {'file': coater[0], 'size': coater[1:]}
+    for file, _, _ in (coater, FACTORY_PHOTO, ROLLS_PHOTO):
         (dist / 'photos' / file).write_bytes((source / file).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())

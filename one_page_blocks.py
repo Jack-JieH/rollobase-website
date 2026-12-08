@@ -4,12 +4,14 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
+from brand_layout import factory_photo, roll_banner_intro
+
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)">')
 ABOUT = re.compile(
     r'<section class="brand-banner brand-banner--company brand-banner--section"[^>]*>.*?'
-    r'<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>).*?(<figure\b.*?</figure>)',
+    r'<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>)',
     re.S,
 )
 FEATURED = re.compile(r'<section class="home-materials company-featured"[^>]*>.*?</section>', re.S)
@@ -92,10 +94,10 @@ def subsection_cards(markup):
     return re.sub(r'(<\/?h)2(?=[> ])', r'\g<1>3', markup)
 
 
-def company_section(catalog_html, about_html_or_none, label, factory_alt, factory_caption):
+def company_section(catalog_html, about_html_or_none, label, factory_alt):
     lang = LANG.search(catalog_html)[1]
     if about_html_or_none:
-        heading, lead, photo = ABOUT.search(about_html_or_none).groups()
+        heading, lead = ABOUT.search(about_html_or_none).groups()
         about_url = urlsplit(CANONICAL.search(about_html_or_none)[1]).path
         featured_match = FEATURED.search(about_html_or_none)
         featured = subsection_cards(featured_match[0]) if featured_match else ''
@@ -103,18 +105,12 @@ def company_section(catalog_html, about_html_or_none, label, factory_alt, factor
     else:
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
-        photo = (
-            '<figure class="section-intro-media section-intro-media--factory">'
-            '<img src="/photos/factory-entrance.webp" width="1200" height="800" '
-            f'alt="{escape(factory_alt, quote=True)}" loading="lazy" decoding="async">'
-            f'<figcaption>{escape(factory_caption)}</figcaption></figure>'
-        )
         featured = more = ''
-    photo = photo.replace('decoding="async"', 'loading="lazy" decoding="async"') if about_html_or_none else photo
-    return fragment(
-        'company',
-        '<div class="one-page-company-grid">'
-        f'<div>{title("company", heading)}{lead}{more}</div>{photo}</div>{featured}',
+    intro = roll_banner_intro(title('company', heading) + lead + more, lazy=True)
+    return (
+        '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'
+        f'<div class="brand-banner brand-banner--company brand-banner--section">{intro}</div>'
+        f'<div class="wrap one-page-company-grid">{featured}{factory_photo(factory_alt)}</div></section>'
     )
 
 

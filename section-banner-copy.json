@@ -8,9 +8,7 @@
     "companyAlt": "Entrada de una planta industrial vista desde el portón abierto",
     "newsAlt": "Dos códigos de barras: uno con la zona de silencio libre y otro con la zona obstruida",
     "cropNote": "Foto recortada",
-    "techCaption": "Esquema de una recubridora para bobinas",
-    "factoryCaption": "Entrada de fábrica · Ilustración generada con IA",
-    "catalogCaption": "Bobinas jumbo · Ilustración generada con IA"
+    "techCaption": "Esquema de una recubridora para bobinas"
   },
   "en": {
     "applications": "Choose where the label will be used to find materials for logistics, rigid containers, squeezable packs or equipment identification.",
@@ -21,9 +19,7 @@
     "companyAlt": "An open steel gate leading into an industrial yard",
     "newsAlt": "Two barcodes comparing a clear and an obstructed quiet zone",
     "cropNote": "Cropped photo",
-    "techCaption": "Roll-to-roll coater illustration",
-    "factoryCaption": "Factory entrance · AI-generated illustration",
-    "catalogCaption": "Jumbo rolls · AI-generated illustration"
+    "techCaption": "Roll-to-roll coater illustration"
   },
   "zh-Hant": {
     "applications": "依標籤用途篩選材料，快速找到適合物流條碼、硬質瓶身、軟包裝或設備識別的母卷。",
@@ -34,9 +30,7 @@
     "companyAlt": "從開啟的黑色鐵門看進灰色廠房與車道",
     "newsAlt": "比較留白區完整與受遮擋的兩個條碼",
     "cropNote": "已裁切",
-    "techCaption": "卷對卷塗布機示意圖",
-    "factoryCaption": "工廠大門示意圖（AI 生成）",
-    "catalogCaption": "母卷示意圖（AI 生成）"
+    "techCaption": "卷對卷塗布機示意圖"
   },
   "zh-Hans": {
     "applications": "按标签用途筛选材料，快速找到适合物流条码、硬质瓶身、软包装或设备标识的母卷。",
@@ -47,9 +41,7 @@
     "companyAlt": "从开启的黑色铁门看向灰色厂房与车道",
     "newsAlt": "对比留白区完整和受遮挡的两个条码",
     "cropNote": "已裁切",
-    "techCaption": "卷对卷涂布机示意图",
-    "factoryCaption": "工厂大门示意图（AI 生成）",
-    "catalogCaption": "母卷示意图（AI 生成）"
+    "techCaption": "卷对卷涂布机示意图"
   },
   "ru": {
     "applications": "Выберите назначение этикетки, чтобы подобрать материал для логистики, жёсткой или гибкой упаковки либо маркировки оборудования.",
@@ -60,9 +52,7 @@
     "companyAlt": "Вид на промышленное здание и проезд через открытые стальные ворота",
     "newsAlt": "Два штрихкода со свободной и перекрытой зонами покоя",
     "cropNote": "Кадрировано",
-    "techCaption": "Схема установки рулонного нанесения покрытий",
-    "factoryCaption": "Въезд на завод · Иллюстрация, созданная ИИ",
-    "catalogCaption": "Джамбо-рулоны · Иллюстрация, созданная ИИ"
+    "techCaption": "Схема установки рулонного нанесения покрытий"
   },
   "ja": {
     "applications": "物流バーコード、硬質ボトル、軟包装、機器識別など、ラベルの用途から適した原反を絞り込めます。",
@@ -73,9 +63,7 @@
     "companyAlt": "開いた鉄門越しに見える工場棟と構内の通路",
     "newsAlt": "余白が確保されたバーコードと余白が遮られたバーコードの比較",
     "cropNote": "トリミング済み",
-    "techCaption": "ロールツーロール塗工機のイメージ",
-    "factoryCaption": "工場入口のイメージ（AI生成）",
-    "catalogCaption": "ラベル原反のイメージ（AI生成）"
+    "techCaption": "ロールツーロール塗工機のイメージ"
   },
   "pt-PT": {
     "applications": "Escolha a utilização da etiqueta para encontrar materiais para logística, embalagens rígidas ou flexíveis e identificação de equipamentos.",
@@ -86,9 +74,7 @@
     "companyAlt": "Entrada de uma unidade industrial vista através de um portão de aço aberto",
     "newsAlt": "Dois códigos de barras com zonas de silêncio livre e obstruída",
     "cropNote": "Fotografia recortada",
-    "techCaption": "Esquema de uma máquina de revestimento rolo a rolo",
-    "factoryCaption": "Entrada da fábrica · Ilustração gerada por IA",
-    "catalogCaption": "Bobines-mãe · Ilustração gerada por IA"
+    "techCaption": "Esquema de uma máquina de revestimento rolo a rolo"
   },
   "ko": {
     "applications": "라벨 용도를 선택해 물류 바코드, 단단한 용기, 유연 포장재 또는 장비 식별에 적합한 원단을 찾을 수 있습니다.",
@@ -99,9 +85,7 @@
     "companyAlt": "열린 철문 너머로 보이는 공장 건물과 진입로",
     "newsAlt": "여백이 충분한 바코드와 여백이 가려진 바코드 비교",
     "cropNote": "사진 일부 사용",
-    "techCaption": "롤투롤 코팅기 개념도",
-    "factoryCaption": "공장 출입구 · AI 생성 이미지",
-    "catalogCaption": "점보롤 · AI 생성 이미지"
+    "techCaption": "롤투롤 코팅기 개념도"
   },
   "ur-PK": {
     "applications": "لیبل کا استعمال منتخب کریں اور ترسیلی بارکوڈ، سخت یا لچک دار پیکنگ اور آلات کی شناخت کے لیے موزوں مواد تلاش کریں۔",
@@ -112,9 +96,7 @@
     "companyAlt": "کھلے فولادی گیٹ سے نظر آنے والی فیکٹری اور داخلی راستہ",
     "newsAlt": "دو بارکوڈز کا موازنہ، ایک کا خالی حاشیہ صاف ہے اور دوسرے کا رکا ہوا",
     "cropNote": "کراپ شدہ تصویر",
-    "techCaption": "رول ٹو رول کوٹنگ مشین کا خاکہ",
-    "factoryCaption": "فیکٹری کا داخلی دروازہ · مصنوعی ذہانت سے تیار کردہ تصویر",
-    "catalogCaption": "جمبو رول · مصنوعی ذہانت سے تیار کردہ تصویر"
+    "techCaption": "رول ٹو رول کوٹنگ مشین کا خاکہ"
   },
   "it": {
     "applications": "Scegli l’uso dell’etichetta per trovare materiali per logistica, contenitori rigidi, imballaggi flessibili o identificazione delle attrezzature.",
@@ -125,9 +107,7 @@
     "companyAlt": "Un cancello in acciaio aperto verso il piazzale di uno stabilimento",
     "newsAlt": "Due codici a barre a confronto, con zona di rispetto libera e ostruita",
     "cropNote": "Foto ritagliata",
-    "techCaption": "Schema di una spalmatrice roll-to-roll",
-    "factoryCaption": "Ingresso dello stabilimento · Illustrazione generata con IA",
-    "catalogCaption": "Bobine madri · Illustrazione generata con IA"
+    "techCaption": "Schema di una spalmatrice roll-to-roll"
   },
   "de": {
     "applications": "Wählen Sie den Einsatzzweck des Etiketts und finden Sie Materialien für Logistik, starre Behälter, flexible Verpackungen oder die Gerätekennzeichnung.",
@@ -138,8 +118,6 @@
     "companyAlt": "Offenes Stahltor mit Blick auf die Zufahrt und die Werkhalle",
     "newsAlt": "Vergleich zweier Strichcodes mit freier und verdeckter Ruhezone",
     "cropNote": "Bild beschnitten",
-    "techCaption": "Schematische Darstellung einer Rolle-zu-Rolle-Beschichtungsanlage",
-    "factoryCaption": "Werkseinfahrt · KI-generierte Illustration",
-    "catalogCaption": "Jumborollen · KI-generierte Illustration"
+    "techCaption": "Schematische Darstellung einer Rolle-zu-Rolle-Beschichtungsanlage"
   }
 }
