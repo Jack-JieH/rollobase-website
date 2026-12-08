@@ -1,10 +1,7 @@
 {
   "es": {
-    "headline": [
-      "Bobinas jumbo para etiquetas autoadhesivas",
-      "de papel y película"
-    ],
-    "lead": "Para códigos de barras, etiquetas de envases y de equipos. Empiece por la aplicación y pruebe la impresión y la adherencia con una muestra.",
+    "headline": "Bobinas jumbo para etiquetas autoadhesivas",
+    "lead": "Para impresores y convertidores de etiquetas. Díganos dónde se aplicará la etiqueta y cómo la imprimirá. Podemos seleccionar papel térmico directo, semibrillante, sin estucar o película para preparar una muestra.",
     "find": "Elegir por aplicación",
     "catalog": "Ver catálogo",
     "catalogSearch": "Buscar materiales",
@@ -64,14 +61,18 @@
         "Placas de identificación de equipos y etiquetas de activos.",
         "Roce, contacto con productos de limpieza y temperatura de uso."
       ]
+    ],
+    "heroSample": "Pedir una muestra",
+    "useChecks": [
+      "Pruebe la lectura del código.",
+      "Compruebe el ajuste a la curva del envase.",
+      "Apriete el envase y compruebe los bordes.",
+      "Pruebe el roce y el contacto con limpiadores."
     ]
   },
   "en": {
-    "headline": [
-      "Paper and film",
-      "self-adhesive jumbo rolls"
-    ],
-    "lead": "From shipping barcodes to bottle and equipment labels, start with the application. Then test print quality and adhesion with a sample.",
+    "headline": "Self-adhesive labelstock jumbo rolls",
+    "lead": "For label printers and converters. Tell us where the label will go and how you will print it. We can help you select direct thermal, semi-gloss or uncoated woodfree paper, or a film to sample.",
     "find": "Choose by application",
     "catalog": "Browse the catalog",
     "catalogSearch": "Search materials",
@@ -131,14 +132,18 @@
         "Equipment nameplates and asset labels.",
         "Abrasion, exposure to cleaning agents and actual service temperature."
       ]
+    ],
+    "heroSample": "Request a sample",
+    "useChecks": [
+      "Try scanning the barcode.",
+      "Check adhesion on the curved surface.",
+      "Squeeze the pack and check for edge lift.",
+      "Test abrasion and exposure to cleaning agents."
     ]
   },
   "zh-Hant": {
-    "headline": [
-      "紙類與薄膜",
-      "不乾膠母卷"
-    ],
-    "lead": "從物流條碼、瓶身到設備標籤。先找到合適的材料，再用樣品確認印刷與貼標效果。",
+    "headline": "不乾膠標籤母卷",
+    "lead": "供標籤印刷廠與加工廠選用。告訴我們標籤貼在哪裡、用哪種印刷方式，就能從直熱感紙、半光銅版紙、模造紙和薄膜材料中選款打樣。",
     "find": "依用途選材",
     "catalog": "查看產品目錄",
     "catalogSearch": "搜尋材料",
@@ -198,14 +203,18 @@
         "設備銘牌、資產標籤。",
         "摩擦、清潔劑接觸及實際使用溫度。"
       ]
+    ],
+    "heroSample": "索取樣品",
+    "useChecks": [
+      "試掃條碼，確認讀取得到。",
+      "試貼瓶身弧面，看是否服貼。",
+      "反覆擠壓，查看是否翹邊。",
+      "測試摩擦和清潔劑接觸。"
     ]
   },
   "zh-Hans": {
-    "headline": [
-      "纸类与薄膜",
-      "不干胶母卷"
-    ],
-    "lead": "从物流条码、瓶身到设备标签。先按用途选材，再用样品确认印刷和贴标效果。",
+    "headline": "不干胶标签母卷",
+    "lead": "供标签印刷厂和加工厂选用。告诉我们标签贴在哪里、采用哪种印刷方式，就能从直接热敏纸、半光铜版纸、模造纸和薄膜材料中选样打样。",
     "find": "按用途选材",
     "catalog": "查看产品目录",
     "catalogSearch": "搜索材料",
@@ -265,14 +274,18 @@
         "设备铭牌、资产标签。",
         "摩擦、接触清洁剂及实际使用温度。"
       ]
+    ],
+    "heroSample": "索取样品",
+    "useChecks": [
+      "试扫条码，确认可读。",
+      "试贴瓶身曲面，检查是否贴合。",
+      "反复挤压，检查是否翘边。",
+      "测试耐摩擦性和清洁剂接触。"
     ]
   },
   "ru": {
-    "headline": [
-      "Бумага и плёнка",
-      "Самоклеящиеся материалы в рулонах"
-    ],
-    "lead": "Для штрихкодов, этикеток на тару и маркировки оборудования. Выберите материал по назначению и проверьте печать и приклеивание на образце.",
+    "headline": "Самоклеящиеся рулонные материалы для этикеток",
+    "lead": "Для типографий и переработчиков. Сообщите, куда наклеят этикетку и как её напечатают. Подберём для пробы термобумагу, полуглянцевую или немелованную бумагу либо плёнку.",
     "find": "Выбрать по назначению",
     "catalog": "Открыть каталог",
     "catalogSearch": "Поиск материалов",
@@ -332,14 +345,18 @@
         "Шильдики оборудования и инвентарные этикетки.",
         "Истирание, воздействие чистящих средств и фактическая рабочая температура."
       ]
+    ],
+    "heroSample": "Запросить образец",
+    "useChecks": [
+      "Проверьте считывание штрихкода.",
+      "Проверьте прилегание на изгибе тары.",
+      "Сожмите тару и проверьте края.",
+      "Проверьте стойкость к трению и чистящим средствам."
     ]
   },
   "ja": {
-    "headline": [
-      "紙・フィルムの",
-      "粘着ラベル原反"
-    ],
-    "lead": "物流バーコード、ボトル、設備表示のラベルに。用途に合う原反を選び、サンプルで印字と貼り付き具合を確認できます。",
+    "headline": "粘着ラベル原反",
+    "lead": "ラベル印刷・加工会社向け。ラベルを貼る場所と印刷方法をお知らせください。感熱紙、半光沢コート紙、上質紙、フィルムから試作に合う材料を選べます。",
     "find": "用途から選ぶ",
     "catalog": "製品カタログを見る",
     "catalogSearch": "材料を検索",
@@ -399,14 +416,18 @@
         "設備銘板や資産管理ラベル。",
         "摩耗、洗浄剤への接触、実際の使用温度。"
       ]
+    ],
+    "heroSample": "サンプルを依頼",
+    "useChecks": [
+      "バーコードを試し読みする。",
+      "容器の曲面に試し貼りする。",
+      "繰り返し押し、端の浮きを確認。",
+      "摩擦と洗浄剤への耐性を確認。"
     ]
   },
   "pt-PT": {
-    "headline": [
-      "Papel e película",
-      "em bobines-mãe autoadesivas"
-    ],
-    "lead": "Para códigos de barras, rótulos de embalagens e etiquetas de equipamentos. Escolha pela aplicação e teste a impressão e a aderência com uma amostra.",
+    "headline": "Bobines-mãe autoadesivas para etiquetas",
+    "lead": "Para gráficas e transformadores de etiquetas. Indique onde a etiqueta será aplicada e como será impressa. Podemos selecionar papel térmico direto, semibrilhante, não revestido ou película para amostra.",
     "find": "Escolher por aplicação",
     "catalog": "Ver catálogo",
     "catalogSearch": "Pesquisar materiais",
@@ -466,14 +487,18 @@
         "Placas de identificação de equipamentos e etiquetas patrimoniais.",
         "Abrasão, contacto com produtos de limpeza e temperatura efetiva de utilização."
       ]
+    ],
+    "heroSample": "Pedir uma amostra",
+    "useChecks": [
+      "Teste a leitura do código de barras.",
+      "Verifique a aderência na curva do recipiente.",
+      "Aperte a embalagem e verifique os bordos.",
+      "Teste a abrasão e o contacto com produtos de limpeza."
     ]
   },
   "ko": {
-    "headline": [
-      "종이·필름",
-      "점착 라벨 원단"
-    ],
-    "lead": "물류 바코드부터 용기와 장비용 라벨까지, 용도에 맞는 원단을 고르고 샘플로 인쇄 품질과 부착 상태를 확인하세요.",
+    "headline": "점착 라벨 원단",
+    "lead": "라벨 인쇄·가공 업체용입니다. 라벨을 붙일 곳과 인쇄 방식을 알려 주시면 감열지, 반광 코팅지, 비도공지, 필름 중에서 시험에 맞는 원단을 골라 드립니다.",
     "find": "용도별로 원단 찾기",
     "catalog": "제품 목록 보기",
     "catalogSearch": "원단 검색",
@@ -533,14 +558,18 @@
         "장비 명판, 자산 식별 라벨.",
         "마찰, 세정제 접촉, 실제 사용 온도."
       ]
+    ],
+    "heroSample": "샘플 요청",
+    "useChecks": [
+      "바코드를 스캔해 판독성을 확인하세요.",
+      "곡면에 붙여 밀착 상태를 확인하세요.",
+      "반복해 눌러 가장자리 들뜸을 확인하세요.",
+      "마찰과 세정제 접촉을 시험하세요."
     ]
   },
   "ur-PK": {
-    "headline": [
-      "کاغذ اور فلم",
-      "خود چپکنے والے جمبو رول"
-    ],
-    "lead": "لاجسٹکس کے بارکوڈ، بوتلوں اور آلات کے لیبل کے لیے استعمال کے مطابق مواد منتخب کریں۔ پھر نمونے پر چھپائی اور چپکاؤ جانچیں۔",
+    "headline": "خود چپکنے والے لیبل کے جمبو رول",
+    "lead": "لیبل پرنٹرز اور کنورٹرز کے لیے۔ بتائیں لیبل کہاں لگے گا اور کس طریقے سے چھپے گا۔ ہم نمونے کے لیے براہِ راست تھرمل، نیم چمک دار یا بغیر کوٹنگ والا کاغذ، یا فلم منتخب کرنے میں مدد کریں گے۔",
     "find": "استعمال کے مطابق منتخب کریں",
     "catalog": "مصنوعات کی فہرست دیکھیں",
     "catalogSearch": "مواد تلاش کریں",
@@ -600,14 +629,18 @@
         "آلات کی نام پلیٹیں اور اثاثوں کے شناختی لیبل۔",
         "رگڑ، صفائی کے محلول سے رابطہ اور استعمال کا اصل درجۂ حرارت۔"
       ]
+    ],
+    "heroSample": "نمونہ طلب کریں",
+    "useChecks": [
+      "بارکوڈ اسکین کر کے دیکھیں۔",
+      "خم دار سطح پر چپکاؤ جانچیں۔",
+      "پیکنگ دبا کر دیکھیں کہ کنارے تو نہیں اٹھتے۔",
+      "رگڑ اور صفائی کے محلول کی جانچ کریں۔"
     ]
   },
   "it": {
-    "headline": [
-      "Carta e film",
-      "in bobine madri autoadesive"
-    ],
-    "lead": "Dai codici a barre alle etichette per flaconi e attrezzature. Scegli il materiale in base all’applicazione e verifica stampa e adesione con un campione.",
+    "headline": "Bobine madri autoadesive per etichette",
+    "lead": "Per stampatori e trasformatori di etichette. Indicate dove verrà applicata l’etichetta e come verrà stampata. Possiamo scegliere un campione di carta termica diretta, semilucida, non patinata o film.",
     "find": "Scegli per applicazione",
     "catalog": "Consulta il catalogo",
     "catalogSearch": "Cerca materiali",
@@ -667,14 +700,18 @@
         "Targhette per attrezzature ed etichette inventariali.",
         "Abrasione, contatto con detergenti e temperatura effettiva d’uso."
       ]
+    ],
+    "heroSample": "Richiedi un campione",
+    "useChecks": [
+      "Verifica la lettura del codice a barre.",
+      "Controlla l’adesione sulla superficie curva.",
+      "Comprimi la confezione e controlla i bordi.",
+      "Verifica l’abrasione e il contatto con detergenti."
     ]
   },
   "de": {
-    "headline": [
-      "Haftpapier und Haftfolie",
-      "in Jumborollen"
-    ],
-    "lead": "Für Versandbarcodes, Flaschenetiketten und Gerätekennzeichnung. Wählen Sie das Material nach Anwendung und prüfen Sie Druckbild und Haftung mit einem Muster.",
+    "headline": "Haftmaterial für Etiketten in Jumborollen",
+    "lead": "Für Etikettendruckereien und Weiterverarbeiter. Sagen Sie uns, wo das Etikett klebt und wie es bedruckt wird. Wir wählen mit Ihnen Thermodirektpapier, halbglänzend gestrichenes oder ungestrichenes Papier oder Folie für ein Muster aus.",
     "find": "Nach Anwendung auswählen",
     "catalog": "Zum Produktkatalog",
     "catalogSearch": "Materialien suchen",
@@ -734,6 +771,13 @@
         "Gerätetypenschilder und Inventaretiketten.",
         "Abrieb, Kontakt mit Reinigungsmitteln und tatsächliche Einsatztemperatur."
       ]
+    ],
+    "heroSample": "Muster anfragen",
+    "useChecks": [
+      "Barcode testweise scannen.",
+      "Haftung auf der Rundung prüfen.",
+      "Behälter zusammendrücken und Kanten prüfen.",
+      "Abrieb und Kontakt mit Reinigungsmitteln prüfen."
     ]
   }
 }

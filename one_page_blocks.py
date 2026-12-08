@@ -4,7 +4,7 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
-from brand_layout import COATER_PHOTO, FACTORY_PHOTO, backdrop_intro
+from brand_layout import COATER_PHOTO, banner_intro
 
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
@@ -102,7 +102,7 @@ def company_section(catalog_html, about_html_or_none, label):
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
         featured = more = ''
-    intro = backdrop_intro(title('company', heading) + lead + more, FACTORY_PHOTO, lazy=True)
+    intro = banner_intro(title('company', heading) + lead + more)
     materials = f'<div class="wrap">{featured}</div>' if featured else ''
     return (
         '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'
@@ -135,7 +135,7 @@ def technology_section(technical_html_or_none, solution_html, tech_label, tech_h
         layers = ''
         target = tech_href_or_none or re.search(r'href="([^"]+/pressure-sensitive-labelstock\.htm)"', solution_html)[1]
         more = action(target, MORE[lang][2])
-    intro = backdrop_intro(title('technology', heading) + lead + more, COATER_PHOTO, lazy=True)
+    intro = banner_intro(title('technology', heading) + lead + more, COATER_PHOTO, lazy=True)
     details = f'<div class="wrap">{layers}</div>' if layers else ''
     return (
         '<section id="technology" class="one-page-panel one-page-technology" aria-labelledby="technology-title">'
@@ -149,9 +149,13 @@ def news_section(news_html, label, hub_href):
     cards = NEWS_CARDS.findall(news_html)[:3]
     if len(cards) != 3:
         raise ValueError(f'{hub_href}: expected three news cards for the home page')
+    feature = subsection_cards(cards[0])
+    briefs = ''.join(re.sub(r'<p>[^<]*</p>(?=</article>)', '', card) for card in cards[1:])
     lead = NEWS_LEAD.search(news_html)
     return fragment(
         'news', f'{title("news", escape(label))}{lead[1] if lead else ""}'
-        f'<div class="one-page-card-grid one-page-news-cards">{subsection_cards("".join(cards))}</div>'
+        '<div class="one-page-news-cards">'
+        f'<div class="one-page-news-feature">{feature}</div>'
+        f'<div class="one-page-news-briefs">{subsection_cards(briefs)}</div></div>'
         f'{action(hub_href, MORE[lang][3])}',
     )

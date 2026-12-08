@@ -1,20 +1,36 @@
 .unified-site .brand-banner.selection-home-hero {
   background: linear-gradient(107deg, var(--forest-hover), var(--forest));
-  padding-block: clamp(28px, 5vw, 62px);
+  padding-block: clamp(24px, 4vw, 50px);
 }
 [dir="rtl"] .unified-site .brand-banner.selection-home-hero {
   background: linear-gradient(253deg, var(--forest-hover), var(--forest));
 }
 .unified-site .selection-home-hero h1 {
   max-inline-size: none;
-  font-size: clamp(1.9rem, 4.6vw, 3.5rem);
+  font-size: clamp(1.9rem, 4.35vw, 3.55rem);
   line-height: 1.13;
   overflow-wrap: anywhere;
 }
-.selection-home-hero .brand-banner-content > p { max-inline-size: 31em; }
+.selection-home-hero .eyebrow { display: none; }
+.selection-home-hero .brand-banner-content > p { max-inline-size: 35em; }
 .selection-home-hero .hero-actions { max-inline-size: none; }
-.selection-home-hero > .site-photo img { block-size: clamp(185px, 25vw, 300px); }
+.unified-site .selection-home-hero > .site-photo {
+  inline-size: min(100%, 31rem);
+  justify-self: center;
+}
+.selection-home-hero > .site-photo img {
+  block-size: clamp(198px, 26vw, 330px);
+  scale: 1.10;
+  transform-origin: 48% 53%;
+}
 .selection-catalog-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-block-start: 16px; }
+.selection-home-hero .hero-actions .button,
+.selection-entry-catalog .selection-catalog-actions a {
+  min-block-size: 44px;
+  min-inline-size: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 .selection-catalog-actions .selection-secondary {
   color: var(--cream);
   background: transparent;
@@ -78,17 +94,23 @@
 }
 .selection-use--logistics img, .selection-use--equipment img { object-fit: contain; }
 .selection-use--rigid img { object-position: center 56%; }
-.selection-use > span {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 6px;
+.selection-use-copy {
+  display: grid;
+  gap: 4px;
+  align-content: start;
   min-block-size: 44px;
-  padding: 8px 11px;
-  font-weight: 720;
+  padding: 9px 11px;
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
+.selection-use-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px;
+  font-weight: 720;
+}
+.selection-use-check { font-size: .82rem; color: var(--muted); }
 .selection-use b { flex: none; color: var(--forest); }
 .selection-group { padding-block-start: 22px; scroll-margin-block-start: 15px; }
 .selection-results-head { align-items: center; margin-block-end: 11px; }
@@ -177,8 +199,24 @@
 }
 @media (max-width: 660px) {
   .unified-site .brand-banner.selection-home-hero { padding-block: 21px 17px; }
-  .selection-home-hero > .site-photo img { block-size: 135px; }
-  .selection-home-hero .hero-actions { margin-block-start: 13px; gap: 8px; }
+  .unified-site .selection-home-hero > .site-photo { inline-size: min(100%, 18rem); }
+  .selection-home-hero > .site-photo img { block-size: clamp(153px, 45vw, 215px); }
+  .selection-home-hero .hero-actions,
+  .selection-entry-catalog .selection-catalog-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-block-start: 13px;
+    gap: 8px;
+  }
+  .selection-home-hero .hero-actions .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 9px;
+    text-align: center;
+  }
   .selection-use img { block-size: 60px; }
+  .selection-use-copy { padding: 8px; }
   .selection-material { min-block-size: 106px; }
 }

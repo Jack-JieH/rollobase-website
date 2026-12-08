@@ -66,7 +66,6 @@
 
 .brand-banner--catalog { --banner-image: url('/photos/jumbo-coated.webp'); --photo-position: 55% 53%; }
 .brand-banner--news { --banner-image: url('/photos/color-bottles.jpg'); --photo-position: 62% 63%; }
-.brand-banner--company { --photo-position: 80% 45%; }
 
 .brand-banner::before,
 .brand-banner::after { content: ''; position: absolute; inset: 0; pointer-events: none; }
@@ -452,12 +451,12 @@
 .section-intro-media figcaption a { color: var(--forest); text-decoration: underline; }
 
 .brand-banner--section:is(.brand-banner--catalog, .brand-banner--company, .brand-banner--technical) { grid-template-columns: minmax(0, 1fr); }
-.brand-banner--section:is(.brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro {
+.brand-banner--section:is(.brand-banner--catalog, .brand-banner--technical) .section-intro {
   display: flex;
   align-items: center;
   min-block-size: clamp(240px, 25vw, 390px);
 }
-:is(.brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro-copy {
+:is(.brand-banner--catalog, .brand-banner--technical) .section-intro-copy {
   position: relative;
   z-index: 1;
   max-inline-size: min(65%, 44rem);
@@ -485,8 +484,8 @@
   background: linear-gradient(var(--shade-direction), #123c64 4%, #123c64ee 35%, #123c64b0 57%, transparent 85%);
 }
 @media (max-width: 660px) {
-  .brand-banner--section:is(.brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro { padding-block-end: clamp(96px, 26vw, 156px); }
-  :is(.brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro-copy { max-inline-size: 100%; }
+  .brand-banner--section:is(.brand-banner--catalog, .brand-banner--technical) .section-intro { padding-block-end: clamp(96px, 26vw, 156px); }
+  :is(.brand-banner--catalog, .brand-banner--technical) .section-intro-copy { max-inline-size: 100%; }
   .section-banner-backdrop img {
     position: absolute;
     inset-block-end: 0;
@@ -497,8 +496,8 @@
     background: linear-gradient(to bottom, var(--forest) 24%, #205891ee 54%, #20589166 78%, transparent);
   }
 }
-/* Keep the gate in the crop of this wide banner. */
-.brand-banner--company .section-banner-backdrop img { object-position: center 62%; }
+.brand-banner--company .section-intro { grid-template-columns: minmax(0, 1fr); }
+.brand-banner--company .section-intro-copy { max-inline-size: 47rem; }
 @media print { .section-banner-backdrop { display: none; } }
 
 .brand-banner--technical .section-banner-backdrop img { object-position: center 54%; }

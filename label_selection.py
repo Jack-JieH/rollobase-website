@@ -36,7 +36,7 @@ USES = {
     'equipment': (PRODUCTS['pet'], ('pet',)),
 }
 ASSETS = (
-    '<link rel="stylesheet" href="/label-selection.css?v=20261207">'
+    '<link rel="stylesheet" href="/label-selection.css?v=20261208">'
     '<script defer src="/label-selection.js?v=20261207"></script>'
 )
 HERO = re.compile(r'(<section class="brand-banner brand-banner--(?:home|catalog)[^"]*">)(.*?</section>)', re.S)
@@ -82,11 +82,13 @@ def chooser(lang, text, details, homepage):
     materials = dict(zip(PRODUCTS, text['products']))
     choices = []
     groups = []
-    for label, (key, (image, matches)) in zip(text['uses'], USES.items()):
+    for label, check, (key, (image, matches)) in zip(text['uses'], text['useChecks'], USES.items()):
         group = f'label-selection-results-{key}'
         choices.append(
             f'<a class="selection-use selection-use--{key}" href="#{group}" data-use-choice="{key}">'
-            f'{photo(image)}<span>{escape(label)}<b aria-hidden="true">↗</b></span></a>'
+            f'{photo(image)}<span class="selection-use-copy"><span class="selection-use-title">'
+            f'{escape(label)}<b aria-hidden="true">↗</b></span>'
+            f'<span class="selection-use-check">{escape(check)}</span></span></a>'
         )
         title = text['results'].format(use=label, count=len(matches))
         cards = ''.join(product_card(lang, m, materials[m], details, text, label) for m in matches)
@@ -127,23 +129,28 @@ def chooser(lang, text, details, homepage):
 
 
 def update_hero(found, text, lang, homepage):
-    body = found[2]
+    opening, body = found[1], found[2]
+    entry_catalog = lang not in HOMES
+    if homepage or entry_catalog:
+        introduction = f'<h1>{escape(text["headline"])}</h1><p>{escape(text["lead"])}</p>'
+        body, changed = re.subn(r'<h1>.*?</h1>\s*<p>.*?</p>', lambda _: introduction, body, count=1, flags=re.S)
+        if changed != 1:
+            raise ValueError(f'Missing entry hero copy: {lang}')
     if homepage:
-        headline = '<br>'.join(escape(line) for line in text['headline'])
-        body = re.sub(r'<h1>.*?</h1><p>.*?</p>', f'<h1>{headline}</h1><p>{escape(text["lead"])}</p>',
-                      body, count=1, flags=re.S)
         buttons = (
             action('#select-by-use', text['find'], 'button purchase-quote', '↓')
-            + action(CATALOG[lang] + '#product-finder', text['catalog'], 'button purchase-secondary', '↗')
+            + action(sample_path(lang), text['heroSample'], 'button purchase-secondary selection-hero-sample', '↗')
         )
         body = re.sub(r'(<div class="hero-actions">).*?</div>', lambda match: match[1] + buttons + '</div>',
                       body, count=1, flags=re.S)
-        return found[1].replace('">', ' selection-home-hero">') + body
-    buttons = (
-        action('#select-by-use', text['find'], 'selection-primary', '↓')
-        + action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
-    )
-    return found[1] + body.replace('</div><figure', f'<div class="selection-catalog-actions">{buttons}</div></div><figure', 1)
+        return opening.replace('">', ' selection-home-hero">') + body
+    if entry_catalog:
+        opening = opening.replace('">', ' selection-entry-catalog">')
+        secondary = action(sample_path(lang), text['heroSample'], 'selection-secondary selection-hero-sample', '↗')
+    else:
+        secondary = action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
+    buttons = action('#select-by-use', text['find'], 'selection-primary', '↓') + secondary
+    return opening + body.replace('</div><figure', f'<div class="selection-catalog-actions">{buttons}</div></div><figure', 1)
 
 
 def add_label_selection(dist):

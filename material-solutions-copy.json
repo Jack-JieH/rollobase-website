@@ -4,9 +4,9 @@
     "title": "Soluciones de materiales para etiquetas",
     "intro": "El material depende del equipo de impresión, la superficie de aplicación y las condiciones de uso. Compare estas tres opciones y pruebe la combinación elegida antes de producir.",
     "solutions": [
-      ["Papeles térmicos directos", "Para guías de envío, etiquetas de pesaje y códigos de barras de corta duración, pruebe papel térmico directo en la impresora que usará en producción.", "Verifique la sensibilidad térmica y la lectura del código al imprimir y después del almacenamiento previsto. Si la etiqueta estará expuesta a humedad, grasa o roce, confirme qué protección requiere.", "Ver papel térmico directo"],
-      ["Papel siliconado glassine", "El papel glassine sirve de soporte durante el troquelado y el retiro de la matriz. En la etiquetadora, debe permitir que la etiqueta se desprenda de forma regular.", "Compare el tipo de soporte, su gramaje y la fuerza de despegue con el mismo método y la misma velocidad de ensayo. Pruebe el rollo en su línea.", "Ver papeles siliconados"],
-      ["Materiales autoadhesivos en bobina", "Pruebe papel semibrillante en cajas secas, BOPP en envases rígidos, PE en envases flexibles y PET para identificación de equipos, según las condiciones del proyecto.", "Elija el material frontal, el adhesivo y el soporte en conjunto. Imprima y aplique una muestra sobre la superficie real, y revise la adhesión, los bordes y la impresión después del uso previsto.", "Ver materiales autoadhesivos"]
+      ["Papeles térmicos directos", "Para guías de envío, etiquetas de pesaje y códigos de barras de corta duración, pruebe papel térmico directo en la impresora que usará en producción.", "Verifique la sensibilidad térmica y la lectura del código al imprimir y después del almacenamiento previsto. Si la etiqueta estará expuesta a humedad, grasa o roce, confirme qué protección requiere.", "Ver papel térmico directo", "Escanee el código de barras de una guía de envío al terminar de imprimir y nuevamente después del almacenamiento previsto."],
+      ["Papel siliconado glassine", "El papel glassine sirve de soporte durante el troquelado y el retiro de la matriz. En la etiquetadora, debe permitir que la etiqueta se desprenda de forma regular.", "Compare el tipo de soporte, su gramaje y la fuerza de despegue con el mismo método y la misma velocidad de ensayo. Pruebe el rollo en su línea.", "Ver papeles siliconados", "Compare la fuerza de despegue con el mismo método y la misma velocidad. Luego pruebe el retiro de la matriz y la dispensación en su línea."],
+      ["Materiales autoadhesivos en bobina", "Pruebe papel semibrillante en cajas secas, BOPP en envases rígidos, PE en envases flexibles y PET para identificación de equipos, según las condiciones del proyecto.", "Elija el material frontal, el adhesivo y el soporte en conjunto. Imprima y aplique una muestra sobre la superficie real, y revise la adhesión, los bordes y la impresión después del uso previsto.", "Ver materiales autoadhesivos", "Pegue la muestra al envase que usará. Revise la adhesión y los bordes después de refrigerar las botellas rígidas o apretar varias veces las flexibles."]
     ]
   },
   "en": {
@@ -14,9 +14,9 @@
     "title": "Label material solutions",
     "intro": "Start with the printer, the surface you will label and the conditions the label will face. Compare these three material choices and trial the construction before production.",
     "solutions": [
-      ["Direct thermal facestocks", "For shipping, retail weighing and short-life barcode labels, try direct thermal paper on the printer you plan to use in production.", "Check thermal sensitivity and barcode readability after printing and after the expected storage period. If moisture, grease or rubbing is likely, confirm what protection the paper needs.", "View direct thermal paper"],
-      ["Glassine release liners", "A glassine liner supports the label construction during die-cutting and matrix stripping. It should also let labels dispense consistently on the applicator.", "Compare liner type, basis weight and release force using the same test method and speed. Run the roll on your line to check cutting, stripping and dispensing.", "View release liners"],
-      ["Pressure-sensitive labelstock", "Consider semi-gloss paper for dry cartons, BOPP for rigid containers, PE for flexible packs and PET for equipment identification, depending on the job.", "Select the facestock, adhesive and liner together. Print and apply a sample to the actual surface, then check print legibility, adhesion and edge lift under the expected conditions.", "View pressure-sensitive labelstock"]
+      ["Direct thermal facestocks", "For shipping, retail weighing and short-life barcode labels, try direct thermal paper on the printer you plan to use in production.", "Check thermal sensitivity and barcode readability after printing and after the expected storage period. If moisture, grease or rubbing is likely, confirm what protection the paper needs.", "View direct thermal paper", "Scan the barcode on a shipping label just after printing and again after the intended storage period."],
+      ["Glassine release liners", "A glassine liner supports the label construction during die-cutting and matrix stripping. It should also let labels dispense consistently on the applicator.", "Compare liner type, basis weight and release force using the same test method and speed. Run the roll on your line to check cutting, stripping and dispensing.", "View release liners", "Compare release force at the same test speed and with the same test method. Then check matrix stripping and dispensing on your line."],
+      ["Pressure-sensitive labelstock", "Consider semi-gloss paper for dry cartons, BOPP for rigid containers, PE for flexible packs and PET for equipment identification, depending on the job.", "Select the facestock, adhesive and liner together. Print and apply a sample to the actual surface, then check print legibility, adhesion and edge lift under the expected conditions.", "View pressure-sensitive labelstock", "Apply a sample to the actual packaging. Check adhesion and edge lift after chilling rigid bottles or repeatedly squeezing flexible ones."]
     ]
   },
   "zh-Hant": {
@@ -24,9 +24,9 @@
     "title": "標籤材料解決方案",
     "intro": "選母卷前，先確認印刷設備、標籤要貼的表面，以及貼好後會遇到的環境。以下三類材料可作為選材起點，再用樣品上機驗證。",
     "solutions": [
-      ["直熱感紙面材", "物流面單、零售秤重貼和短期條碼標籤，可以先用量產時會用的設備試印直熱感紙。", "比對紙張的熱感靈敏度，掃讀剛印好與存放後的條碼。標籤若會遇到水氣、油污或摩擦，再確認需要哪種表面保護。", "查看直熱感紙"],
-      ["格拉辛離型底紙", "格拉辛底紙在模切和排廢時支撐標籤，到了貼標機上，成品標籤還要能順利從底紙剝離。", "比較底紙種類、克重和離型力。看離型力數據時，用同一測試方法及速度比對，再用實際機台試模切、排廢和出標。", "查看離型底材"],
-      ["不乾膠標籤母卷", "乾燥紙盒可以先試半光銅版紙，硬質瓶罐可評估 BOPP，軟包裝可試 PE，設備識別則可評估 PET。", "一起選面材、膠黏劑和離型底材。把印好的樣品貼在實際表面，按使用環境檢查印字、黏著和翹邊。", "查看不乾膠母卷"]
+      ["直熱感紙面材", "物流面單、零售秤重貼和短期條碼標籤，可以先用量產時會用的設備試印直熱感紙。", "比對紙張的熱感靈敏度，掃讀剛印好與存放後的條碼。標籤若會遇到水氣、油污或摩擦，再確認需要哪種表面保護。", "查看直熱感紙", "物流面單印好和存放後各掃一次條碼，確認都讀得出來。"],
+      ["格拉辛離型底紙", "格拉辛底紙在模切和排廢時支撐標籤，到了貼標機上，成品標籤還要能順利從底紙剝離。", "比較底紙種類、克重和離型力。看離型力數據時，用同一測試方法及速度比對，再用實際機台試模切、排廢和出標。", "查看離型底材", "用同一測試方法和速度比較離型力，再上機確認排廢與出標。"],
+      ["不乾膠標籤母卷", "乾燥紙盒可以先試半光銅版紙，硬質瓶罐可評估 BOPP，軟包裝可試 PE，設備識別則可評估 PET。", "一起選面材、膠黏劑和離型底材。把印好的樣品貼在實際表面，按使用環境檢查印字、黏著和翹邊。", "查看不乾膠母卷", "把樣品貼在實際瓶身。硬瓶冷藏到結露，軟瓶反覆擠壓，再檢查黏著和翹邊。"]
     ]
   },
   "zh-Hans": {
@@ -34,9 +34,9 @@
     "title": "标签材料解决方案",
     "intro": "选母卷前，先确认印刷设备、标签要贴的表面，以及贴好后会遇到的环境。以下三类材料可作为选材起点，再用样品上机验证。",
     "solutions": [
-      ["直热敏纸面材", "物流面单、零售称重贴和短期条码标签，可以先用量产时会用的设备试印直热敏纸。", "比较纸张的热敏灵敏度，检查刚印好与存放后的条码读码效果。标签如果会接触水汽、油污或摩擦，再确认需要哪种表面防护。", "查看直热敏纸"],
-      ["格拉辛离型底纸", "格拉辛底纸在模切和排废时支撑标签，到了贴标机上，成品标签还要能顺利从底纸剥离。", "比较底纸种类、克重和离型力。看离型力数据时，用同一测试方法及速度比较，再在实际设备上测试模切、排废和出标。", "查看离型底材"],
-      ["不干胶标签母卷", "干燥纸盒可以先试半光铜版纸，硬质瓶罐可评估 BOPP，软包装可试 PE，设备标识则可评估 PET。", "一起选择面材、胶黏剂和离型底材。在实际表面试贴印好的样品，按照使用环境检查印字、黏着和翘边。", "查看不干胶母卷"]
+      ["直热敏纸面材", "物流面单、零售称重贴和短期条码标签，可以先用量产时会用的设备试印直热敏纸。", "比较纸张的热敏灵敏度，检查刚印好与存放后的条码读码效果。标签如果会接触水汽、油污或摩擦，再确认需要哪种表面防护。", "查看直热敏纸", "物流面单打印后和存放后各扫一次条码，确认都能读码。"],
+      ["格拉辛离型底纸", "格拉辛底纸在模切和排废时支撑标签，到了贴标机上，成品标签还要能顺利从底纸剥离。", "比较底纸种类、克重和离型力。看离型力数据时，用同一测试方法及速度比较，再在实际设备上测试模切、排废和出标。", "查看离型底材", "用相同的测试方法和速度比较离型力，再上机检查排废和出标。"],
+      ["不干胶标签母卷", "干燥纸盒可以先试半光铜版纸，硬质瓶罐可评估 BOPP，软包装可试 PE，设备标识则可评估 PET。", "一起选择面材、胶黏剂和离型底材。在实际表面试贴印好的样品，按照使用环境检查印字、黏着和翘边。", "查看不干胶母卷", "把样品贴到实际瓶身上。硬瓶冷藏至结露，软瓶反复挤压，再检查粘贴效果和翘边。"]
     ]
   },
   "ru": {
@@ -44,9 +44,9 @@
     "title": "Материалы для этикеток по задачам",
     "intro": "При выборе материала учитывайте принтер, поверхность и условия эксплуатации этикетки. Сравните варианты и испытайте выбранный материал перед запуском тиража.",
     "solutions": [
-      ["Бумага для прямой термопечати", "Для транспортных этикеток, этикеток весов и штрихкодов с коротким сроком использования испытайте термобумагу на принтере, который будет работать в тираже.", "Проверьте термочувствительность и считывание штрихкода сразу после печати и после хранения. Если ожидаются влага, жир или трение, уточните требования к защитному слою.", "Посмотреть термобумагу"],
-      ["Силиконизированная подложка из глассина", "Глассин удерживает этикетки при высечке и удалении облоя. На аппликаторе этикетки должны отделяться от подложки равномерно.", "Сравните тип и массу подложки на единицу площади, а усилие отделения — при одинаковом методе и скорости испытания. Проверьте высечку, удаление облоя и подачу этикеток на своей линии.", "Посмотреть подложки"],
-      ["Самоклеящиеся материалы в рулонах", "Для сухих картонных коробок попробуйте полуглянцевую бумагу, для жёсткой тары рассмотрите БОПП, для гибкой упаковки — ПЭ, а для маркировки оборудования — ПЭТ.", "Подбирайте лицевой материал, клей и подложку вместе. Напечатайте пробную этикетку, нанесите её на фактическую поверхность и оцените читаемость, адгезию и отрыв краёв в рабочих условиях.", "Посмотреть самоклеящиеся материалы"]
+      ["Бумага для прямой термопечати", "Для транспортных этикеток, этикеток весов и штрихкодов с коротким сроком использования испытайте термобумагу на принтере, который будет работать в тираже.", "Проверьте термочувствительность и считывание штрихкода сразу после печати и после хранения. Если ожидаются влага, жир или трение, уточните требования к защитному слою.", "Посмотреть термобумагу", "Считайте штрихкод транспортной этикетки сразу после печати и повторно после запланированного срока хранения."],
+      ["Силиконизированная подложка из глассина", "Глассин удерживает этикетки при высечке и удалении облоя. На аппликаторе этикетки должны отделяться от подложки равномерно.", "Сравните тип и массу подложки на единицу площади, а усилие отделения — при одинаковом методе и скорости испытания. Проверьте высечку, удаление облоя и подачу этикеток на своей линии.", "Посмотреть подложки", "Сравните усилие отделения при одинаковых методе и скорости испытания. Затем проверьте удаление облоя и выдачу этикеток на линии."],
+      ["Самоклеящиеся материалы в рулонах", "Для сухих картонных коробок попробуйте полуглянцевую бумагу, для жёсткой тары рассмотрите БОПП, для гибкой упаковки — ПЭ, а для маркировки оборудования — ПЭТ.", "Подбирайте лицевой материал, клей и подложку вместе. Напечатайте пробную этикетку, нанесите её на фактическую поверхность и оцените читаемость, адгезию и отрыв краёв в рабочих условиях.", "Посмотреть самоклеящиеся материалы", "Наклейте образец на упаковку, которую будете использовать. Проверьте прочность приклеивания и отслоение краёв после охлаждения жёсткой тары или многократного сжатия мягкого флакона."]
     ]
   },
   "ja": {
@@ -54,9 +54,9 @@
     "title": "用途に合わせたラベル材料",
     "intro": "印刷機、ラベルを貼る面、貼付後の使用環境を確認します。次の3つを手掛かりに材料を選び、量産前にサンプルで確かめてください。",
     "solutions": [
-      ["直接感熱紙", "配送ラベル、計量ラベル、短期間使うバーコードには、量産で使うプリンターで直接感熱紙を試してください。", "発色感度を確認し、印刷直後と予定の保管期間を経た後にバーコードを読み取ります。水分、油、摩擦が想定される場合は、必要な表面保護を確認します。", "直接感熱紙を見る"],
-      ["グラシン剥離紙", "グラシン剥離紙は、抜き加工とカス上げの間にラベルを支えます。貼付機ではラベルが安定して剥離することも重要です。", "剥離紙の種類と坪量を比較し、剥離力は同じ試験方法と速度で確認します。実機で抜き加工、カス上げ、ラベルの繰り出しを試してください。", "剥離材を見る"],
-      ["粘着ラベル原反", "乾いた紙箱には半光沢コート紙、硬い容器にはBOPP、柔らかい包装にはPE、機器の識別にはPETが候補です。", "表面基材、粘着剤、剥離材を組み合わせて選びます。実際の被着体に印刷済みのサンプルを貼り、使用条件に合わせて印字、粘着、端の浮きを確認します。", "粘着ラベル原反を見る"]
+      ["直接感熱紙", "配送ラベル、計量ラベル、短期間使うバーコードには、量産で使うプリンターで直接感熱紙を試してください。", "発色感度を確認し、印刷直後と予定の保管期間を経た後にバーコードを読み取ります。水分、油、摩擦が想定される場合は、必要な表面保護を確認します。", "直接感熱紙を見る", "配送ラベルのバーコードが印刷直後と想定する保管期間を経た後の両方で読み取れるか確認します。"],
+      ["グラシン剥離紙", "グラシン剥離紙は、抜き加工とカス上げの間にラベルを支えます。貼付機ではラベルが安定して剥離することも重要です。", "剥離紙の種類と坪量を比較し、剥離力は同じ試験方法と速度で確認します。実機で抜き加工、カス上げ、ラベルの繰り出しを試してください。", "剥離材を見る", "同じ試験方法と速度で剥離力を比較し、実機でカス上げとラベルの繰り出しを確認します。"],
+      ["粘着ラベル原反", "乾いた紙箱には半光沢コート紙、硬い容器にはBOPP、柔らかい包装にはPE、機器の識別にはPETが候補です。", "表面基材、粘着剤、剥離材を組み合わせて選びます。実際の被着体に印刷済みのサンプルを貼り、使用条件に合わせて印字、粘着、端の浮きを確認します。", "粘着ラベル原反を見る", "実際の容器にサンプルを貼ります。硬い容器は冷やして結露させ、柔らかい容器は繰り返し押して、粘着状態と端の浮きを確認します。"]
     ]
   },
   "pt-PT": {
@@ -64,9 +64,9 @@
     "title": "Soluções de materiais para etiquetas",
     "intro": "A escolha depende da impressora, da superfície de aplicação e das condições de uso. Compare estas opções e ensaie a combinação antes de avançar para a produção.",
     "solutions": [
-      ["Papéis térmicos diretos", "Para etiquetas de expedição, de pesagem e de códigos de barras de curta duração, ensaie papel térmico direto na impressora que irá utilizar em produção.", "Verifique a sensibilidade térmica e a leitura do código logo após a impressão e depois do período de armazenamento previsto. Se houver humidade, gordura ou atrito, confirme qual a proteção necessária.", "Ver papel térmico direto"],
-      ["Suportes siliconados em papel glassine", "O glassine suporta a etiqueta durante o corte e a remoção da matriz. Na etiquetadora, a etiqueta deve separar-se do suporte de forma regular.", "Compare o tipo e a gramagem do suporte e meça a força de descolagem com o mesmo método e a mesma velocidade. Ensaie o corte, a remoção da matriz e a dispensa de etiquetas na sua linha.", "Ver suportes antiaderentes"],
-      ["Materiais autoadesivos em bobina", "Considere papel semibrilhante para caixas secas, BOPP para recipientes rígidos, PE para embalagens flexíveis e PET para identificação de equipamentos.", "Escolha em conjunto o material frontal, o adesivo e o suporte. Aplique uma amostra impressa na superfície real e verifique a leitura, a adesão e o levantamento dos bordos nas condições previstas.", "Ver materiais autoadesivos"]
+      ["Papéis térmicos diretos", "Para etiquetas de expedição, de pesagem e de códigos de barras de curta duração, ensaie papel térmico direto na impressora que irá utilizar em produção.", "Verifique a sensibilidade térmica e a leitura do código logo após a impressão e depois do período de armazenamento previsto. Se houver humidade, gordura ou atrito, confirme qual a proteção necessária.", "Ver papel térmico direto", "Leia o código de barras de uma etiqueta de expedição logo após a impressão e novamente no fim do período de armazenamento previsto."],
+      ["Suportes siliconados em papel glassine", "O glassine suporta a etiqueta durante o corte e a remoção da matriz. Na etiquetadora, a etiqueta deve separar-se do suporte de forma regular.", "Compare o tipo e a gramagem do suporte e meça a força de descolagem com o mesmo método e a mesma velocidade. Ensaie o corte, a remoção da matriz e a dispensa de etiquetas na sua linha.", "Ver suportes antiaderentes", "Compare a força de descolagem com o mesmo método e à mesma velocidade. Confirme depois a remoção da matriz e a dispensa de etiquetas na sua linha."],
+      ["Materiais autoadesivos em bobina", "Considere papel semibrilhante para caixas secas, BOPP para recipientes rígidos, PE para embalagens flexíveis e PET para identificação de equipamentos.", "Escolha em conjunto o material frontal, o adesivo e o suporte. Aplique uma amostra impressa na superfície real e verifique a leitura, a adesão e o levantamento dos bordos nas condições previstas.", "Ver materiais autoadesivos", "Aplique a amostra na embalagem que vai usar. Verifique a adesão e o levantamento dos bordos depois de refrigerar os frascos rígidos ou apertar várias vezes os flexíveis."]
     ]
   },
   "ko": {
@@ -74,9 +74,9 @@
     "title": "용도별 라벨 소재 솔루션",
     "intro": "인쇄 장비, 라벨을 붙일 표면, 부착 후 사용 환경을 먼저 확인하세요. 아래 세 가지를 기준으로 소재를 검토하고 양산 전에 샘플을 시험해 보세요.",
     "solutions": [
-      ["직접 감열지 표면재", "배송장, 매장 계량 라벨, 단기간 사용하는 바코드 라벨에는 양산에 쓸 프린터로 직접 감열지를 시험해 보세요.", "감열 감도를 확인하고 인쇄 직후와 예상 보관 기간이 지난 뒤 바코드를 읽어 보세요. 습기, 기름, 마찰에 노출된다면 필요한 표면 보호 수준을 확인하세요.", "직접 감열지 보기"],
-      ["글라신 이형지", "글라신 이형지는 다이커팅과 폐지 제거 중 라벨을 지지합니다. 자동 부착기에서 라벨이 일정하게 떨어지는지도 확인해야 합니다.", "이형지 종류와 평량을 비교하고 같은 시험 방법과 속도에서 박리력을 확인하세요. 실제 라인으로 절단, 폐지 제거, 라벨 공급을 시험하세요.", "이형재 보기"],
-      ["점착 라벨 점보롤", "건조한 종이 상자에는 반광 코팅지, 단단한 용기에는 BOPP, 유연한 포장에는 PE, 장비 식별에는 PET를 검토할 수 있습니다.", "표면재, 점착제, 이형재를 함께 선택하세요. 인쇄한 샘플을 실제 표면에 붙인 뒤 사용 조건에 맞춰 인쇄 상태, 접착, 가장자리 들뜸을 확인하세요.", "점착 라벨 원단 보기"]
+      ["직접 감열지 표면재", "배송장, 매장 계량 라벨, 단기간 사용하는 바코드 라벨에는 양산에 쓸 프린터로 직접 감열지를 시험해 보세요.", "감열 감도를 확인하고 인쇄 직후와 예상 보관 기간이 지난 뒤 바코드를 읽어 보세요. 습기, 기름, 마찰에 노출된다면 필요한 표면 보호 수준을 확인하세요.", "직접 감열지 보기", "배송 라벨을 인쇄한 직후와 예정된 보관 기간이 지난 뒤에 바코드가 읽히는지 확인하세요."],
+      ["글라신 이형지", "글라신 이형지는 다이커팅과 폐지 제거 중 라벨을 지지합니다. 자동 부착기에서 라벨이 일정하게 떨어지는지도 확인해야 합니다.", "이형지 종류와 평량을 비교하고 같은 시험 방법과 속도에서 박리력을 확인하세요. 실제 라인으로 절단, 폐지 제거, 라벨 공급을 시험하세요.", "이형재 보기", "같은 시험 방법과 속도로 박리력을 비교한 뒤 실제 라인에서 잔여 소재 제거와 라벨 공급을 확인하세요."],
+      ["점착 라벨 점보롤", "건조한 종이 상자에는 반광 코팅지, 단단한 용기에는 BOPP, 유연한 포장에는 PE, 장비 식별에는 PET를 검토할 수 있습니다.", "표면재, 점착제, 이형재를 함께 선택하세요. 인쇄한 샘플을 실제 표면에 붙인 뒤 사용 조건에 맞춰 인쇄 상태, 접착, 가장자리 들뜸을 확인하세요.", "점착 라벨 원단 보기", "실제 용기에 샘플을 붙이세요. 단단한 용기는 냉장해 결로를 확인하고, 유연한 용기는 여러 번 눌러 본 뒤 접착 상태와 가장자리 들뜸을 살펴보세요."]
     ]
   },
   "ur-PK": {
@@ -84,9 +84,9 @@
     "title": "لیبل مواد کے حل",
     "intro": "انتخاب سے پہلے پرنٹر، لیبل لگنے والی سطح اور استعمال کے حالات دیکھیں۔ ان تین اختیارات کا موازنہ کریں اور پیداوار سے پہلے نمونہ آزمائیں۔",
     "solutions": [
-      ["براہ راست تھرمل لیبل پیپر", "ترسیلی لیبل، دکان میں وزن کے لیبل اور مختصر مدت کے بارکوڈ کے لیے اسی پرنٹر پر براہ راست تھرمل کاغذ آزمائیں جو پیداوار میں استعمال ہوگا۔", "چھپائی کی حساسیت اور بارکوڈ کی خواندگی فوراً اور متوقع ذخیرے کے بعد جانچیں۔ نمی، چکنائی یا رگڑ کی صورت میں سطح کے لیے درکار تحفظ طے کریں۔", "براہ راست تھرمل پیپر دیکھیں"],
-      ["گلاسین ریلیز لائنر", "گلاسین لائنر ڈائی کٹنگ اور زائد جال اتارنے کے دوران لیبل کو سہارا دیتا ہے۔ یہ بھی دیکھیں کہ لیبل لگانے والی مشین پر لیبل آسانی اور یکسانی سے الگ ہو۔", "لائنر کی قسم اور فی مربع میٹر وزن کا موازنہ کریں۔ علیحدگی کی قوت ایک ہی طریقے اور رفتار سے جانچیں، پھر اپنی لائن پر کٹنگ، زائد جال ہٹانے اور لیبل نکلنے کی آزمائش کریں۔", "ریلیز لائنر دیکھیں"],
-      ["خود چپکنے والے لیبل رول", "خشک ڈبوں کے لیے نیم چمکدار کاغذ، سخت بوتلوں کے لیے BOPP، لچک دار پیکٹوں کے لیے PE اور آلات کی شناخت کے لیے PET آزمائے جا سکتے ہیں۔", "سطحی مواد، چپکنے والی تہہ اور لائنر ایک ساتھ منتخب کریں۔ چھپا ہوا نمونہ اصل سطح پر لگائیں اور استعمال کے حالات میں چھپائی، چپکاؤ اور کناروں کا اٹھنا دیکھیں۔", "خود چپکنے والے لیبل مواد دیکھیں"]
+      ["براہ راست تھرمل لیبل پیپر", "ترسیلی لیبل، دکان میں وزن کے لیبل اور مختصر مدت کے بارکوڈ کے لیے اسی پرنٹر پر براہ راست تھرمل کاغذ آزمائیں جو پیداوار میں استعمال ہوگا۔", "چھپائی کی حساسیت اور بارکوڈ کی خواندگی فوراً اور متوقع ذخیرے کے بعد جانچیں۔ نمی، چکنائی یا رگڑ کی صورت میں سطح کے لیے درکار تحفظ طے کریں۔", "براہ راست تھرمل پیپر دیکھیں", "ترسیلی لیبل کا بارکوڈ چھپائی کے فوراً بعد اور پھر مقررہ مدت تک رکھ کر اسکین کریں۔"],
+      ["گلاسین ریلیز لائنر", "گلاسین لائنر ڈائی کٹنگ اور زائد جال اتارنے کے دوران لیبل کو سہارا دیتا ہے۔ یہ بھی دیکھیں کہ لیبل لگانے والی مشین پر لیبل آسانی اور یکسانی سے الگ ہو۔", "لائنر کی قسم اور فی مربع میٹر وزن کا موازنہ کریں۔ علیحدگی کی قوت ایک ہی طریقے اور رفتار سے جانچیں، پھر اپنی لائن پر کٹنگ، زائد جال ہٹانے اور لیبل نکلنے کی آزمائش کریں۔", "ریلیز لائنر دیکھیں", "ایک ہی طریقے اور رفتار سے لائنر سے لیبل الگ کرنے کی قوت کا موازنہ کریں۔ پھر اپنی مشین پر زائد جال ہٹا کر لیبل کی فراہمی جانچیں۔"],
+      ["خود چپکنے والے لیبل رول", "خشک ڈبوں کے لیے نیم چمکدار کاغذ، سخت بوتلوں کے لیے BOPP، لچک دار پیکٹوں کے لیے PE اور آلات کی شناخت کے لیے PET آزمائے جا سکتے ہیں۔", "سطحی مواد، چپکنے والی تہہ اور لائنر ایک ساتھ منتخب کریں۔ چھپا ہوا نمونہ اصل سطح پر لگائیں اور استعمال کے حالات میں چھپائی، چپکاؤ اور کناروں کا اٹھنا دیکھیں۔", "خود چپکنے والے لیبل مواد دیکھیں", "نمونہ اصل پیکنگ پر لگائیں۔ سخت بوتل کو ٹھنڈا کرنے یا نرم بوتل کو بار بار دبانے کے بعد چپکاؤ اور کناروں کا اٹھنا دیکھیں۔"]
     ]
   },
   "it": {
@@ -94,9 +94,9 @@
     "title": "Soluzioni con materiali per etichette",
     "intro": "Partite dalla stampante, dalla superficie da etichettare e dalle condizioni d’uso. Confrontate le opzioni e provate il materiale sulla linea prima di avviare la produzione.",
     "solutions": [
-      ["Carte per stampa termica diretta", "Per etichette di spedizione, etichette per bilance e codici a barre di breve durata, provate la carta termica diretta con la stampante che userete in produzione.", "Controllate la sensibilità termica e la lettura del codice subito dopo la stampa e dopo il periodo di conservazione previsto. In presenza di umidità, grasso o sfregamento, verificate la protezione necessaria.", "Vedi la carta termica diretta"],
-      ["Supporti siliconati in glassine", "La glassine sostiene le etichette durante la fustellatura e la rimozione dello sfrido. Sull’etichettatrice, le etichette devono staccarsi dal supporto con regolarità.", "Confrontate il tipo e la grammatura del supporto e misurate la forza di distacco con lo stesso metodo e alla stessa velocità. Provate fustellatura, sfridatura e dispensazione sulla vostra linea.", "Vedi i supporti antiaderenti"],
-      ["Materiali autoadesivi in bobina", "Valutate carta semilucida per scatole asciutte, BOPP per contenitori rigidi, PE per imballaggi flessibili e PET per identificare le attrezzature.", "Scegliete insieme frontale, adesivo e supporto. Applicate un campione stampato sulla superficie effettiva e controllate leggibilità, adesione e sollevamento dei bordi nelle condizioni previste.", "Vedi i materiali autoadesivi"]
+      ["Carte per stampa termica diretta", "Per etichette di spedizione, etichette per bilance e codici a barre di breve durata, provate la carta termica diretta con la stampante che userete in produzione.", "Controllate la sensibilità termica e la lettura del codice subito dopo la stampa e dopo il periodo di conservazione previsto. In presenza di umidità, grasso o sfregamento, verificate la protezione necessaria.", "Vedi la carta termica diretta", "Scansionate il codice a barre di un’etichetta di spedizione subito dopo la stampa e di nuovo al termine del periodo di conservazione previsto."],
+      ["Supporti siliconati in glassine", "La glassine sostiene le etichette durante la fustellatura e la rimozione dello sfrido. Sull’etichettatrice, le etichette devono staccarsi dal supporto con regolarità.", "Confrontate il tipo e la grammatura del supporto e misurate la forza di distacco con lo stesso metodo e alla stessa velocità. Provate fustellatura, sfridatura e dispensazione sulla vostra linea.", "Vedi i supporti antiaderenti", "Confrontate la forza di distacco con lo stesso metodo e alla stessa velocità. Provate poi la rimozione dello sfrido e la dispensazione sulla vostra linea."],
+      ["Materiali autoadesivi in bobina", "Valutate carta semilucida per scatole asciutte, BOPP per contenitori rigidi, PE per imballaggi flessibili e PET per identificare le attrezzature.", "Scegliete insieme frontale, adesivo e supporto. Applicate un campione stampato sulla superficie effettiva e controllate leggibilità, adesione e sollevamento dei bordi nelle condizioni previste.", "Vedi i materiali autoadesivi", "Applicate il campione alla confezione che userete. Controllate l’adesione e il sollevamento dei bordi dopo aver raffreddato i flaconi rigidi o premuto più volte quelli flessibili."]
     ]
   },
   "de": {
@@ -104,9 +104,9 @@
     "title": "Materiallösungen für Etiketten",
     "intro": "Die Materialwahl richtet sich nach Drucker, Untergrund und Einsatzbedingungen. Vergleichen Sie die drei Möglichkeiten und testen Sie den gewählten Aufbau vor der Produktion.",
     "solutions": [
-      ["Thermodirektpapiere", "Für Versand-, Waagen- und kurzlebige Barcodeetiketten können Sie Thermodirektpapier auf dem vorgesehenen Produktionsdrucker erproben.", "Prüfen Sie die Wärmeempfindlichkeit und die Lesbarkeit des Barcodes direkt nach dem Druck sowie nach der vorgesehenen Lagerdauer. Klären Sie den nötigen Oberflächenschutz bei Feuchtigkeit, Fett oder Reibung.", "Thermodirektpapier ansehen"],
-      ["Silikonisierte Glassine-Trennpapiere", "Glassine trägt die Etiketten beim Stanzen und Abgittern. Am Etikettierer müssen sich die Etiketten gleichmäßig vom Träger lösen.", "Vergleichen Sie Trägertyp und Flächengewicht sowie die Trennkraft bei gleicher Prüfmethode und Geschwindigkeit. Testen Sie Stanzen, Abgittern und Spenden auf Ihrer Anlage.", "Trennmaterial ansehen"],
-      ["Selbstklebende Etikettenmaterialien auf Rolle", "Prüfen Sie halbglänzendes Papier für trockene Kartons, BOPP für starre Behälter, PE für flexible Verpackungen und PET für die Gerätekennzeichnung.", "Stimmen Sie Obermaterial, Klebstoff und Träger aufeinander ab. Bringen Sie ein bedrucktes Muster auf dem tatsächlichen Untergrund an und prüfen Sie Lesbarkeit, Haftung und abstehende Kanten unter den vorgesehenen Bedingungen.", "Etikettenhaftmaterial ansehen"]
+      ["Thermodirektpapiere", "Für Versand-, Waagen- und kurzlebige Barcodeetiketten können Sie Thermodirektpapier auf dem vorgesehenen Produktionsdrucker erproben.", "Prüfen Sie die Wärmeempfindlichkeit und die Lesbarkeit des Barcodes direkt nach dem Druck sowie nach der vorgesehenen Lagerdauer. Klären Sie den nötigen Oberflächenschutz bei Feuchtigkeit, Fett oder Reibung.", "Thermodirektpapier ansehen", "Scannen Sie den Barcode eines Versandetiketts direkt nach dem Druck und erneut nach der vorgesehenen Lagerdauer."],
+      ["Silikonisierte Glassine-Trennpapiere", "Glassine trägt die Etiketten beim Stanzen und Abgittern. Am Etikettierer müssen sich die Etiketten gleichmäßig vom Träger lösen.", "Vergleichen Sie Trägertyp und Flächengewicht sowie die Trennkraft bei gleicher Prüfmethode und Geschwindigkeit. Testen Sie Stanzen, Abgittern und Spenden auf Ihrer Anlage.", "Trennmaterial ansehen", "Vergleichen Sie die Trennkraft mit derselben Prüfmethode und Prüfgeschwindigkeit. Testen Sie anschließend das Abgittern und Spenden an Ihrer Anlage."],
+      ["Selbstklebende Etikettenmaterialien auf Rolle", "Prüfen Sie halbglänzendes Papier für trockene Kartons, BOPP für starre Behälter, PE für flexible Verpackungen und PET für die Gerätekennzeichnung.", "Stimmen Sie Obermaterial, Klebstoff und Träger aufeinander ab. Bringen Sie ein bedrucktes Muster auf dem tatsächlichen Untergrund an und prüfen Sie Lesbarkeit, Haftung und abstehende Kanten unter den vorgesehenen Bedingungen.", "Etikettenhaftmaterial ansehen", "Kleben Sie ein Muster auf die vorgesehene Verpackung. Prüfen Sie Haftung und abstehende Kanten nach dem Kühlen starrer oder nach wiederholtem Zusammendrücken flexibler Flaschen."]
     ]
   }
 }

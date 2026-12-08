@@ -52,11 +52,12 @@ def catalog_path(lang, use=None):
 
 def overview_body(lang, data, guide, template):
     cards = []
-    for (slug, _, _, photo), (title, *_rest) in zip(SOLUTION_TYPES, data['solutions']):
+    for (slug, _, _, photo), (title, _, _, _, check) in zip(SOLUTION_TYPES, data['solutions']):
         cards.append(
             '<article class="application-scenario">'
             f'<img class="solution-photo" src="/photos/{photo}" width="880" height="660" alt="" decoding="async">'
-            f'<h2>{link(solution_path(lang, slug), title + " →")}</h2></article>'
+            f'<h2>{link(solution_path(lang, slug), title + " →")}</h2>'
+            f'<p>{escape(check)}</p></article>'
         )
     scenarios = []
     can_filter = 'data-product-finder' in template
@@ -87,7 +88,7 @@ def overview_body(lang, data, guide, template):
 
 def detail_body(lang, data, guide, template, index):
     slug, use, material, photo = SOLUTION_TYPES[index]
-    title, overview, trial, material_label = data['solutions'][index]
+    title, overview, trial, material_label, _ = data['solutions'][index]
     materials = catalog_path(lang, use)
     if use and 'data-product-finder' not in template:
         if material == 'thermal':

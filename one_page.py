@@ -37,7 +37,7 @@ FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
 FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
 ASSETS = (
     '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
-    '<link rel="stylesheet" href="/one-page.css?v=20261208-coater-photo">'
+    '<link rel="stylesheet" href="/one-page.css?v=20261208-buyer-layout">'
     '<script defer src="/one-page.js?v=20261207"></script>'
 )
 

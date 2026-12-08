@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-coater-photo">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-buyer-layout">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -28,9 +28,8 @@ TECHNICAL_PAGES = {
     '/pt/guia-tecnico-materiais.htm',
 }
 ROLLS_PHOTO = ('catalog-jumbo-rolls.webp', 1920, 640)
-FACTORY_PHOTO = ('factory-entrance.webp', 1200, 800)
 COATER_PHOTO = ('roll-to-roll-coater-photo.webp', 794, 348)
-SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'company': FACTORY_PHOTO, 'technical': COATER_PHOTO}
+SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'technical': COATER_PHOTO}
 SECTION_PHOTOS = {
     'applications': ('rigid', 'appsAlt'),
     'request': ('parcel', 'samplesAlt'),
@@ -86,16 +85,20 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
-def backdrop_intro(content, photo, *, lazy=False):
-    file, width, height = photo
-    loading = ' loading="lazy"' if lazy else ''
+def banner_intro(content, photo=None, *, lazy=False):
+    media = ''
+    if photo:
+        file, width, height = photo
+        loading = ' loading="lazy"' if lazy else ''
+        media = (
+            '<figure class="section-banner-backdrop">'
+            f'<img src="/photos/{file}" width="{width}" height="{height}" alt=""{loading} decoding="async">'
+            '</figure>'
+        )
     return (
         '<div class="section-intro wrap">'
-        f'<div class="section-intro-copy">{content}</div><figure class="section-banner-backdrop">'
-        f'<img src="/photos/{file}" width="{width}" height="{height}" alt=""{loading} decoding="async">'
-        '</figure></div>'
+        f'<div class="section-intro-copy">{content}</div>{media}</div>'
     )
-
 
 
 def add_coater_credit(html, crop_note):
@@ -109,8 +112,8 @@ def add_coater_credit(html, crop_note):
 
 
 def section_intro(kind, content, copy, photos):
-    if kind in SECTION_BACKDROPS:
-        return backdrop_intro(content, SECTION_BACKDROPS[kind])
+    if kind == 'company' or kind in SECTION_BACKDROPS:
+        return banner_intro(content, SECTION_BACKDROPS.get(kind))
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
