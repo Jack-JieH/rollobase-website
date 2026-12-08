@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-factory-banner">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-coater-photo">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -29,9 +29,10 @@ TECHNICAL_PAGES = {
 }
 ROLLS_PHOTO = ('catalog-jumbo-rolls.webp', 1920, 640)
 FACTORY_PHOTO = ('factory-entrance.webp', 1200, 800)
+COATER_PHOTO = ('roll-to-roll-coater-photo.webp', 794, 348)
+SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'company': FACTORY_PHOTO, 'technical': COATER_PHOTO}
 SECTION_PHOTOS = {
     'applications': ('rigid', 'appsAlt'),
-    'technical': ('coater', 'techAlt'),
     'request': ('parcel', 'samplesAlt'),
     'news': ('news-barcode', 'newsAlt'),
 }
@@ -97,18 +98,25 @@ def backdrop_intro(content, photo, *, lazy=False):
 
 
 
+def add_coater_credit(html, crop_note):
+    credit = (
+        '<p class="wrap coater-photo-credit">'
+        '<a href="https://arxiv.org/abs/2305.09000v1">Wagner et al. (2023), Fig. S2(c)</a>'
+        ' · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+        f' · {escape(crop_note)}</p>'
+    )
+    return html.replace('</footer>', credit + '</footer>', 1)
+
+
 def section_intro(kind, content, copy, photos):
-    if kind in ('catalog', 'company'):
-        photo = FACTORY_PHOTO if kind == 'company' else ROLLS_PHOTO
-        return backdrop_intro(content, photo)
+    if kind in SECTION_BACKDROPS:
+        return backdrop_intro(content, SECTION_BACKDROPS[kind])
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']
     media_class = 'section-intro-media'
     if key == 'news-barcode':
         media_class += ' section-intro-media--contain'
-    elif key == 'coater':
-        media_class = 'section-intro-watermark'
     credit = ''
     if key == 'parcel':
         credit = (
@@ -116,8 +124,6 @@ def section_intro(kind, content, copy, photos):
             f' · <a href="{escape(photo["license_url"], quote=True)}">{escape(photo["license"])}</a>'
             f'{(" · " + escape(copy["cropNote"])) if photo.get("cropped") else ""}</figcaption>'
         )
-    elif key == 'coater':
-        credit = f'<figcaption>{escape(copy["techCaption"])}</figcaption>'
     alternative = escape(copy[alt], quote=True)
     return (
         '<div class="section-intro wrap">'
@@ -171,7 +177,7 @@ def add_section_banners(html, copy, photos):
     published, replacements = SHELL.subn(move_lead, html, count=1)
     if replacements != 1:
         raise ValueError(f'Missing section layout: {canonical}')
-    return published
+    return add_coater_credit(published, copy["cropNote"]) if kind == "technical" else published
 
 
 def apply_brand_layout(dist):
@@ -179,9 +185,7 @@ def apply_brand_layout(dist):
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
     section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
     section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
-    coater = ('roll-to-roll-coater-watermark.webp', 1200, 472)
-    section_photos['coater'] = {'file': coater[0], 'size': coater[1:]}
-    for file, _, _ in (coater, FACTORY_PHOTO, ROLLS_PHOTO):
+    for file, _, _ in SECTION_BACKDROPS.values():
         (dist / 'photos' / file).write_bytes((source / file).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
         (dist / asset).write_bytes((source / asset).read_bytes())

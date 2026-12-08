@@ -1,4 +1,4 @@
-"""Keep external research and photographic license records out of the public build."""
+"""Remove research references while preserving required equipment photo credit."""
 
 from html import escape, unescape
 from pathlib import Path
@@ -62,7 +62,10 @@ AUDIENCE = (
 
 FLAGS = re.I | re.S
 ANCHOR = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>.*?</a>', FLAGS)
-EXTERNAL_REFERENCE = re.compile(r'\s*(?:·\s*)?' + ANCHOR.pattern, FLAGS)
+EXTERNAL_REFERENCE = re.compile(
+    r'(?P<photo_credit><p class="wrap coater-photo-credit">.*?</p>)|\s*(?:·\s*)?' + ANCHOR.pattern,
+    FLAGS,
+)
 REFERENCE_LIST = re.compile(r'(<h2>[^<]*</h2>\s*)?(<ul class="news-links">.*?</ul>)', FLAGS)
 REFERENCE_BLOCK = re.compile(
     r'<div class="source-note">.*?</div>|<p class="(?:refs|technical-reference)">.*?</p>', FLAGS
@@ -87,7 +90,8 @@ def remove_references(body, origin_host):
     body = REFERENCE_LIST.sub(ref_list, body)
     body = REFERENCE_BLOCK.sub('', body)
     return EXTERNAL_REFERENCE.sub(
-        lambda match: '' if external_reference(match[1], origin_host) else match[0], body
+        lambda match: match[0] if match['photo_credit'] or not external_reference(match[2], origin_host) else '',
+        body,
     )
 
 

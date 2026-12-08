@@ -4,7 +4,7 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
-from brand_layout import FACTORY_PHOTO, backdrop_intro
+from brand_layout import COATER_PHOTO, FACTORY_PHOTO, backdrop_intro
 
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
@@ -25,7 +25,7 @@ SOLUTION_CARDS = re.compile(
 )
 TECH_LEAD = re.compile(
     r'<section class="brand-banner brand-banner--technical brand-banner--section"[^>]*>.*?'
-    r'<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>).*?(<figure\b.*?</figure>)',
+    r'<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>)',
     re.S,
 )
 TECH_LAYERS = re.compile(r'<section id="layers"><h2>.*?</h2><div class="grid">(.*?)</div></section>', re.S)
@@ -52,22 +52,18 @@ LOCAL_SUMMARIES = {
     'ko': (
         'RolloBase는 라벨 인쇄 및 가공 업체에 점착 라벨 원단을 공급합니다. 종이·필름 점보롤과 이형지를 제공하며, 실제 인쇄 방식과 부착 환경에 맞춰 샘플을 검토할 수 있습니다.',
         '점착 라벨 원단은 인쇄할 표면재, 부착을 위한 점착제, 점착층을 보호하는 이형재로 구성됩니다. 실제 포장과 장비에서 인쇄, 다이커팅, 부착 성능을 함께 확인하세요.',
-        '라벨 원단을 코팅하는 롤투롤 설비 도해',
     ),
     'ur-PK': (
         'RolloBase لیبل پرنٹنگ اور کنورٹنگ اداروں کو خود چپکنے والے لیبل کا خام مال فراہم کرتا ہے۔ کاغذ اور فلم کے جمبو رول اور ریلیز لائنر دستیاب ہیں۔ نمونوں کو پرنٹنگ کے طریقے اور استعمال کی اصل صورتحال کے مطابق جانچیں۔',
         'خود چپکنے والے لیبل میں پرنٹنگ کے لیے سطحی مواد، دباؤ سے چپکنے والی تہہ اور اس تہہ کو محفوظ رکھنے والا ریلیز لائنر شامل ہوتے ہیں۔ پرنٹنگ، ڈائی کٹنگ اور چپکنے کی کارکردگی اصل پیکجنگ اور مشین پر جانچیں۔',
-        'رول سے رول تک کوٹنگ کے نظام کی وضاحتی تصویر',
     ),
     'it': (
         'RolloBase fornisce materiali autoadesivi agli stampatori e ai trasformatori di etichette. La gamma comprende bobine madri di carta e film e supporti siliconati. I campioni consentono di verificare la stampa e l’adesione nelle condizioni di utilizzo previste.',
         'Il materiale per etichette autoadesive comprende un frontale stampabile, un adesivo sensibile alla pressione e un supporto protettivo. Verifica stampa, fustellatura e adesione con l’imballaggio e le attrezzature effettivamente utilizzati.',
-        'Schema di una macchina spalmatrice da bobina a bobina',
     ),
     'de': (
         'RolloBase beliefert Etikettendruckereien und Verarbeitungsbetriebe mit selbstklebenden Etikettenmaterialien. Das Sortiment umfasst Papier- und Folienjumborollen sowie Trennmaterialien. Muster helfen, Druck und Haftung unter den vorgesehenen Einsatzbedingungen zu prüfen.',
         'Selbstklebendes Etikettenmaterial besteht aus bedruckbarem Obermaterial, Haftklebstoff und Trennmaterial. Prüfen Sie Druck, Stanzen und Haftung mit der tatsächlich eingesetzten Verpackung und Anlage.',
-        'Schema einer Rolle-zu-Rolle-Beschichtungsanlage',
     ),
 }
 
@@ -129,26 +125,22 @@ def solutions_section(solution_html, label, solution_href):
 def technology_section(technical_html_or_none, solution_html, tech_label, tech_href_or_none):
     lang = LANG.search(solution_html)[1]
     if technical_html_or_none:
-        heading, lead, photo = TECH_LEAD.search(technical_html_or_none).groups()
-        photo = photo.replace('decoding="async"', 'loading="lazy" decoding="async"')
+        heading, lead = TECH_LEAD.search(technical_html_or_none).groups()
         layers_match = TECH_LAYERS.search(technical_html_or_none)
         layers = f'<div class="one-page-card-grid one-page-technical-layers">{layers_match[1]}</div>' if layers_match else ''
         more = action(tech_href_or_none, MORE[lang][2])
     else:
         heading = escape(tech_label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][1])}</p>'
-        alt = escape(LOCAL_SUMMARIES[lang][2], quote=True)
-        photo = (
-            '<figure class="section-intro-watermark">'
-            '<img src="/photos/roll-to-roll-coater-watermark.webp" width="1200" height="472" '
-            f'alt="{alt}" loading="lazy" decoding="async"></figure>'
-        )
         layers = ''
         target = tech_href_or_none or re.search(r'href="([^"]+/pressure-sensitive-labelstock\.htm)"', solution_html)[1]
         more = action(target, MORE[lang][2])
-    return fragment(
-        'technology', '<div class="one-page-technology-grid">'
-        f'<div>{title("technology", heading)}{lead}{more}</div>{photo}</div>{layers}',
+    intro = backdrop_intro(title('technology', heading) + lead + more, COATER_PHOTO, lazy=True)
+    details = f'<div class="wrap">{layers}</div>' if layers else ''
+    return (
+        '<section id="technology" class="one-page-panel one-page-technology" aria-labelledby="technology-title">'
+        f'<div class="brand-banner brand-banner--technical brand-banner--section">{intro}</div>'
+        f'{details}</section>'
     )
 
 

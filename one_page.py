@@ -1,9 +1,11 @@
 """Put the buyer journey on each localized landing page with deep links intact."""
 from html import escape, unescape
+import json
 from pathlib import Path
 import re
 from shutil import copyfile
 
+from brand_layout import add_coater_credit
 from label_selection import HERO, HOMES, WOODFREE
 from material_solution_pages import solution_path
 from news_library import CATALOG, REQUEST, file_for, hub_path
@@ -35,7 +37,7 @@ FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
 FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
 ASSETS = (
     '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
-    '<link rel="stylesheet" href="/one-page.css?v=20261208-factory-banner">'
+    '<link rel="stylesheet" href="/one-page.css?v=20261208-coater-photo">'
     '<script defer src="/one-page.js?v=20261207"></script>'
 )
 
@@ -77,6 +79,7 @@ def prepare_assets(html):
 def add_one_page(dist):
     for asset in ('one-page.css', 'one-page.js'):
         copyfile(SOURCE / asset, dist / asset)
+    section_copy = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
 
     def page(route):
         return file_for(dist, route).read_text(encoding='utf-8')
@@ -126,4 +129,5 @@ def add_one_page(dist):
         if replacements != 1:
             raise ValueError(f'Missing landing main: {landing}')
         new = new.replace("if(matchMedia('(max-width:760px)').matches)document.querySelector('.category-menu').open=false;", '')
+        new = add_coater_credit(new, section_copy[lang]['cropNote'])
         file_for(dist, landing).write_text(prepare_assets(update_header(new, navigation)), encoding='utf-8')
