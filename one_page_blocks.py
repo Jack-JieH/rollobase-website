@@ -4,7 +4,7 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
-from brand_layout import COATER_PHOTO, banner_intro
+from brand_layout import COATER_PHOTO, FACTORY_PHOTO, banner_intro
 
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
@@ -102,7 +102,7 @@ def company_section(catalog_html, about_html_or_none, label):
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
         featured = more = ''
-    intro = banner_intro(title('company', heading) + lead + more)
+    intro = banner_intro(title('company', heading) + lead + more, FACTORY_PHOTO, lazy=True)
     materials = f'<div class="wrap">{featured}</div>' if featured else ''
     return (
         '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'

@@ -8,7 +8,7 @@ from urllib.parse import urlsplit
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261208-buyer-layout">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261210-photo-headers">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -28,8 +28,9 @@ TECHNICAL_PAGES = {
     '/pt/guia-tecnico-materiais.htm',
 }
 ROLLS_PHOTO = ('catalog-jumbo-rolls.webp', 1920, 640)
+FACTORY_PHOTO = ('factory-entrance.webp', 1200, 800)
 COATER_PHOTO = ('roll-to-roll-coater-photo.webp', 794, 348)
-SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'technical': COATER_PHOTO}
+SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'company': FACTORY_PHOTO, 'technical': COATER_PHOTO}
 SECTION_PHOTOS = {
     'applications': ('rigid', 'appsAlt'),
     'request': ('parcel', 'samplesAlt'),
@@ -112,8 +113,8 @@ def add_coater_credit(html, crop_note):
 
 
 def section_intro(kind, content, copy, photos):
-    if kind == 'company' or kind in SECTION_BACKDROPS:
-        return banner_intro(content, SECTION_BACKDROPS.get(kind))
+    if kind in SECTION_BACKDROPS:
+        return banner_intro(content, SECTION_BACKDROPS[kind])
     key, alt = SECTION_PHOTOS[kind]
     photo = photos[key]
     width, height = photo['size']

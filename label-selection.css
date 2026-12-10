@@ -1,27 +1,14 @@
 .unified-site .brand-banner.selection-home-hero {
-  background: linear-gradient(107deg, var(--forest-hover), var(--forest));
-  padding-block: clamp(24px, 4vw, 50px);
+  grid-template-columns: minmax(0, 1fr);
+  padding: 0;
 }
-[dir="rtl"] .unified-site .brand-banner.selection-home-hero {
-  background: linear-gradient(253deg, var(--forest-hover), var(--forest));
-}
+.selection-home-hero .section-banner-backdrop img,
+.selection-entry-catalog .section-banner-backdrop img { object-position: 75% 55%; }
 .unified-site .selection-home-hero h1 {
   max-inline-size: none;
   font-size: clamp(1.9rem, 4.35vw, 3.55rem);
   line-height: 1.13;
   overflow-wrap: anywhere;
-}
-.selection-home-hero .eyebrow { display: none; }
-.selection-home-hero .brand-banner-content > p { max-inline-size: 35em; }
-.selection-home-hero .hero-actions { max-inline-size: none; }
-.unified-site .selection-home-hero > .site-photo {
-  inline-size: min(100%, 31rem);
-  justify-self: center;
-}
-.selection-home-hero > .site-photo img {
-  block-size: clamp(198px, 26vw, 330px);
-  scale: 1.10;
-  transform-origin: 48% 53%;
 }
 .selection-catalog-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-block-start: 16px; }
 .selection-home-hero .hero-actions .button,
@@ -198,9 +185,6 @@
   .selection-materials { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 660px) {
-  .unified-site .brand-banner.selection-home-hero { padding-block: 21px 17px; }
-  .unified-site .selection-home-hero > .site-photo { inline-size: min(100%, 18rem); }
-  .selection-home-hero > .site-photo img { block-size: clamp(153px, 45vw, 215px); }
   .selection-home-hero .hero-actions,
   .selection-entry-catalog .selection-catalog-actions {
     display: grid;

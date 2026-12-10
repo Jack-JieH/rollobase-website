@@ -4,6 +4,9 @@ import json
 from pathlib import Path
 import re
 from shutil import copyfile
+from zipfile import ZipFile
+
+from brand_layout import banner_intro
 
 from material_solution_pages import sample_path
 from news_library import CATALOG, file_for
@@ -12,6 +15,7 @@ from site_design import product_data
 
 
 SOURCE = Path(__file__).parent
+HOME_PHOTO = ('coloured-paper-rolls.webp', 1680, 1120)
 HOMES = {
     'es-419': '/index', 'en': '/en', 'zh-Hant': '/zh', 'zh-Hans': '/zh-cn',
     'ru': '/ru', 'ja': '/ja', 'pt-PT': '/pt/index.htm',
@@ -36,7 +40,7 @@ USES = {
     'equipment': (PRODUCTS['pet'], ('pet',)),
 }
 ASSETS = (
-    '<link rel="stylesheet" href="/label-selection.css?v=20261208">'
+    '<link rel="stylesheet" href="/label-selection.css?v=20261210-photo-headers">'
     '<script defer src="/label-selection.js?v=20261207"></script>'
 )
 HERO = re.compile(r'(<section class="brand-banner brand-banner--(?:home|catalog)[^"]*">)(.*?</section>)', re.S)
@@ -133,28 +137,32 @@ def update_hero(found, text, lang, homepage):
     entry_catalog = lang not in HOMES
     if homepage or entry_catalog:
         introduction = f'<h1>{escape(text["headline"])}</h1><p>{escape(text["lead"])}</p>'
-        body, changed = re.subn(r'<h1>.*?</h1>\s*<p>.*?</p>', lambda _: introduction, body, count=1, flags=re.S)
-        if changed != 1:
-            raise ValueError(f'Missing entry hero copy: {lang}')
-    if homepage:
+        if homepage:
+            classes = ' brand-banner--section selection-home-hero'
+            action_class = 'hero-actions'
+            primary, secondary = 'button purchase-quote', 'button purchase-secondary'
+        else:
+            classes = ' selection-entry-catalog'
+            action_class = 'selection-catalog-actions'
+            primary, secondary = 'selection-primary', 'selection-secondary'
         buttons = (
-            action('#select-by-use', text['find'], 'button purchase-quote', '↓')
-            + action(sample_path(lang), text['heroSample'], 'button purchase-secondary selection-hero-sample', '↗')
+            action('#select-by-use', text['find'], primary, '↓')
+            + action(sample_path(lang), text['heroSample'], secondary + ' selection-hero-sample', '↗')
         )
-        body = re.sub(r'(<div class="hero-actions">).*?</div>', lambda match: match[1] + buttons + '</div>',
-                      body, count=1, flags=re.S)
-        return opening.replace('">', ' selection-home-hero">') + body
-    if entry_catalog:
-        opening = opening.replace('">', ' selection-entry-catalog">')
-        secondary = action(sample_path(lang), text['heroSample'], 'selection-secondary selection-hero-sample', '↗')
-    else:
-        secondary = action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
+        content = introduction + f'<div class="{action_class}">{buttons}</div>'
+        return opening.replace('">', classes + '">') + banner_intro(content, HOME_PHOTO) + '</section>'
+    secondary = action('#product-finder', text['catalogSearch'], 'selection-secondary', '↓')
     buttons = action('#select-by-use', text['find'], 'selection-primary', '↓') + secondary
     return opening + body.replace('</div><figure', f'<div class="selection-catalog-actions">{buttons}</div></div><figure', 1)
 
 
 def add_label_selection(dist):
     copies = json.loads((SOURCE / 'label-selection-copy.json').read_text(encoding='utf-8'))
+    credits = json.loads((SOURCE / 'photo-credits.json').read_text(encoding='utf-8'))
+    photo = next(item for item in credits if item['file'] == 'hero-rolls.webp')
+    with ZipFile(SOURCE / 'site-assets.zip') as archive:
+        (dist / 'photos' / HOME_PHOTO[0]).write_bytes(archive.read(photo['file']))
+    crop_notes = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
     for asset in ('label-selection.css', 'label-selection.js'):
         copyfile(SOURCE / asset, dist / asset)
     for lang, catalog_route in CATALOG.items():
@@ -176,4 +184,12 @@ def add_label_selection(dist):
             )
             if changed != 1:
                 raise ValueError(f'Missing homepage or catalogue banner: {path}')
+            if homepage or lang not in HOMES:
+                credit = (
+                    f'<p class="wrap rolls-photo-credit"><a href="{escape(photo["source"], quote=True)}">'
+                    f'{escape(photo["author"])} · {escape(photo["title"])}</a> · '
+                    f'<a href="{escape(photo["license_url"], quote=True)}">{escape(photo["license"])}</a>'
+                    f' · {escape(crop_notes[lang]["cropNote"])}</p>'
+                )
+                html = html.replace('</footer>', credit + '</footer>', 1)
             path.write_text(html.replace('</head>', ASSETS + '</head>', 1), encoding='utf-8')
