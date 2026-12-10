@@ -450,13 +450,13 @@
 }
 .section-intro-media figcaption a { color: var(--forest); text-decoration: underline; }
 
-.brand-banner--section:is(.brand-banner--home, .brand-banner--catalog, .brand-banner--company, .brand-banner--technical) { grid-template-columns: minmax(0, 1fr); }
-.brand-banner--section:is(.brand-banner--home, .brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro {
+.brand-banner--section:has(.section-banner-backdrop) { grid-template-columns: minmax(0, 1fr); }
+.brand-banner--section:has(.section-banner-backdrop) .section-intro {
   display: flex;
   align-items: center;
   min-block-size: clamp(240px, 25vw, 390px);
 }
-:is(.brand-banner--home, .brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro-copy {
+.brand-banner:has(.section-banner-backdrop) .section-intro-copy {
   position: relative;
   z-index: 1;
   max-inline-size: min(65%, 44rem);
@@ -481,19 +481,19 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(var(--shade-direction), #123c64 4%, #123c64ee 35%, #123c64b0 57%, transparent 85%);
+  background: linear-gradient(var(--shade-direction), #102e4de0 0%, #123c64bf 44%, #123c6466 70%, transparent 100%);
 }
 @media (max-width: 660px) {
-  .brand-banner--section:is(.brand-banner--home, .brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro { padding-block-end: clamp(96px, 26vw, 156px); }
-  :is(.brand-banner--home, .brand-banner--catalog, .brand-banner--company, .brand-banner--technical) .section-intro-copy { max-inline-size: 100%; }
+  .brand-banner--section:has(.section-banner-backdrop) .section-intro { padding-block: clamp(30px, 9vw, 54px); }
+  .brand-banner:has(.section-banner-backdrop) .section-intro-copy { max-inline-size: 100%; }
   .section-banner-backdrop img {
     position: absolute;
     inset-block-end: 0;
-    block-size: clamp(145px, 38vw, 250px);
+    block-size: 100%;
     object-position: 88% center;
   }
   .section-banner-backdrop::after {
-    background: linear-gradient(to bottom, var(--forest) 24%, #205891ee 54%, #20589166 78%, transparent);
+    background: linear-gradient(0deg, #113558db, #123c649c 68%, #123c6473);
   }
 }
 .brand-banner--company .section-banner-backdrop img { object-position: center 62%; }
@@ -586,3 +586,28 @@
 .home-materials .home-catalog-link { display: inline-block; margin-block-start: 1rem; }
 .request-selection-summary { margin: 0 0 .75rem; padding: .6rem .75rem; background: var(--sand); font-weight: 700; }
 .unified-site .request-selection-summary[hidden] { display: none; }
+
+.brand-banner--solutions .section-banner-backdrop img { object-position: center 65%; }
+.brand-banner--news .section-banner-backdrop img,
+.brand-banner--request .section-banner-backdrop img { object-position: center 53%; }
+
+.one-page :is(.one-page-solutions, .one-page-news, .one-request) { padding-block-start: 0; }
+.one-page :is(.one-page-solutions, .one-page-news, .one-request) .section-intro-copy p { color: white; }
+
+#product-finder { --heading-photo: url('/photos/catalog-jumbo-rolls.webp'); }
+.label-selection { --heading-photo: url('/photos/color-bottles.jpg'); }
+#compare { --heading-photo: url('/photos/paper-roll-detail.jpg'); }
+
+.unified-site :is(#product-finder > .section-heading, #product-finder > h2,
+                  .label-selection > .selection-heading, #compare > h2) {
+  --heading-direction: 90deg;
+  padding: clamp(18px, 4vw, 44px);
+  background: linear-gradient(var(--heading-direction), #102e4df2, #123c64bd 62%, #123c6440),
+              var(--heading-photo) center 60% / cover;
+  background-color: var(--forest);
+  color: white;
+}
+[dir="rtl"] .unified-site :is(#product-finder > .section-heading, #product-finder > h2,
+                              .label-selection > .selection-heading, #compare > h2) { --heading-direction: 270deg; }
+.unified-site :is(#product-finder > .section-heading, .label-selection > .selection-heading) :is(h2, p, a) { color: white; }
+.unified-site .selection-heading .selection-all { background: #123c64; padding: .4em .65em; border-radius: 4px; }

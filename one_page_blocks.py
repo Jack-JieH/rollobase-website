@@ -4,7 +4,7 @@ from html import escape
 import re
 from urllib.parse import urlsplit
 
-from brand_layout import COATER_PHOTO, FACTORY_PHOTO, banner_intro
+from section_photos import COATER_PHOTO, FACTORY_PHOTO, NEWS_PHOTO, SOLUTION_PHOTO, banner_intro, photo_banner
 
 
 LANG = re.compile(r'<html\b[^>]*\blang="([^"]+)"')
@@ -16,7 +16,7 @@ ABOUT = re.compile(
 )
 FEATURED = re.compile(r'<section class="home-materials company-featured"[^>]*>.*?</section>', re.S)
 SOLUTION_LEAD = re.compile(
-    r'<div class="material-solutions-panel"><h1>(.*?)</h1>(<p\b[^>]*>.*?</p>)',
+    r'<div class="brand-banner brand-banner--solutions brand-banner--section">.*?<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>)',
     re.S,
 )
 SOLUTION_CARDS = re.compile(
@@ -75,10 +75,10 @@ def action(href, label):
     )
 
 
-def fragment(anchor, body):
+def fragment(anchor, heading, photo, body):
     return (
         f'<section id="{anchor}" class="one-page-panel one-page-{anchor}" aria-labelledby="{anchor}-title">'
-        f'<div class="wrap">{body}</div></section>'
+        f'{photo_banner(anchor, heading, photo, lazy=True)}<div class="wrap">{body}</div></section>'
     )
 
 
@@ -102,7 +102,7 @@ def company_section(catalog_html, about_html_or_none, label):
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
         featured = more = ''
-    intro = banner_intro(title('company', heading) + lead + more, FACTORY_PHOTO, lazy=True)
+    intro = banner_intro(title('company', heading) + lead + more, FACTORY_PHOTO)
     materials = f'<div class="wrap">{featured}</div>' if featured else ''
     return (
         '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'
@@ -117,7 +117,7 @@ def solutions_section(solution_html, label, solution_href):
     cards = subsection_cards(SOLUTION_CARDS.search(solution_html)[1])
     cards = cards.replace('decoding="async"', 'loading="lazy" decoding="async"')
     return fragment(
-        'solutions', f'{title("solutions", heading or escape(label))}{lead}'
+        'solutions', f'{title("solutions", heading or escape(label))}{lead}', SOLUTION_PHOTO,
         f'<div class="one-page-card-grid">{cards}</div>{action(solution_href, MORE[lang][1])}',
     )
 
@@ -153,7 +153,7 @@ def news_section(news_html, label, hub_href):
     briefs = ''.join(re.sub(r'<p>[^<]*</p>(?=</article>)', '', card) for card in cards[1:])
     lead = NEWS_LEAD.search(news_html)
     return fragment(
-        'news', f'{title("news", escape(label))}{lead[1] if lead else ""}'
+        'news', f'{title("news", escape(label))}{lead[1] if lead else ""}', NEWS_PHOTO,
         '<div class="one-page-news-cards">'
         f'<div class="one-page-news-feature">{feature}</div>'
         f'<div class="one-page-news-briefs">{subsection_cards(briefs)}</div></div>'

@@ -5,10 +5,11 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from section_photos import COATER_PHOTO, FACTORY_PHOTO, NEWS_PHOTO, REQUEST_PHOTO, ROLLS_PHOTO, SOLUTION_PHOTO, banner_intro
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261210-photo-headers">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261210-section-photos">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -27,15 +28,7 @@ TECHNICAL_PAGES = {
     '/productos', '/products', '/products-zh', '/guide-zh-cn', '/products-ru', '/products-ja',
     '/pt/guia-tecnico-materiais.htm',
 }
-ROLLS_PHOTO = ('catalog-jumbo-rolls.webp', 1920, 640)
-FACTORY_PHOTO = ('factory-entrance.webp', 1200, 800)
-COATER_PHOTO = ('roll-to-roll-coater-photo.webp', 794, 348)
 SECTION_BACKDROPS = {'catalog': ROLLS_PHOTO, 'company': FACTORY_PHOTO, 'technical': COATER_PHOTO}
-SECTION_PHOTOS = {
-    'applications': ('rigid', 'appsAlt'),
-    'request': ('parcel', 'samplesAlt'),
-    'news': ('news-barcode', 'newsAlt'),
-}
 SECTION_BANNER = re.compile(
     r'<section class="brand-banner brand-banner--(?P<kind>company|catalog|news)"(?P<attrs>[^>]*)>'
     r'<div class="brand-banner-content wrap">(?P<content>.*?)</div></section>',
@@ -86,22 +79,6 @@ def mark_current_page(html):
     return HEADER_NAV.sub(mark_navigation, html, count=1)
 
 
-def banner_intro(content, photo=None, *, lazy=False):
-    media = ''
-    if photo:
-        file, width, height = photo
-        loading = ' loading="lazy"' if lazy else ''
-        media = (
-            '<figure class="section-banner-backdrop">'
-            f'<img src="/photos/{file}" width="{width}" height="{height}" alt=""{loading} decoding="async">'
-            '</figure>'
-        )
-    return (
-        '<div class="section-intro wrap">'
-        f'<div class="section-intro-copy">{content}</div>{media}</div>'
-    )
-
-
 def add_coater_credit(html, crop_note):
     credit = (
         '<p class="wrap coater-photo-credit">'
@@ -112,34 +89,15 @@ def add_coater_credit(html, crop_note):
     return html.replace('</footer>', credit + '</footer>', 1)
 
 
-def section_intro(kind, content, copy, photos):
+def section_intro(kind, content):
     if kind in SECTION_BACKDROPS:
         return banner_intro(content, SECTION_BACKDROPS[kind])
-    key, alt = SECTION_PHOTOS[kind]
-    photo = photos[key]
-    width, height = photo['size']
-    media_class = 'section-intro-media'
-    if key == 'news-barcode':
-        media_class += ' section-intro-media--contain'
-    credit = ''
-    if key == 'parcel':
-        credit = (
-            f'<figcaption><a href="{escape(photo["page"], quote=True)}">{escape(photo["author"])}</a>'
-            f' · <a href="{escape(photo["license_url"], quote=True)}">{escape(photo["license"])}</a>'
-            f'{(" · " + escape(copy["cropNote"])) if photo.get("cropped") else ""}</figcaption>'
-        )
-    alternative = escape(copy[alt], quote=True)
-    return (
-        '<div class="section-intro wrap">'
-        f'<div class="section-intro-copy">{content}</div><figure class="{media_class}">'
-        f'<img src="/photos/{escape(photo["file"], quote=True)}" width="{width}" height="{height}" '
-        f'alt="{alternative}" decoding="async">{credit}</figure></div>'
-    )
+    return banner_intro(content, {'news': NEWS_PHOTO, 'request': REQUEST_PHOTO, 'applications': SOLUTION_PHOTO}[kind])
 
 
-def add_section_banners(html, copy, photos):
+def add_section_banners(html, copy):
     def full_banner(kind, content, attrs=''):
-        intro = section_intro(kind, content, copy, photos)
+        intro = section_intro(kind, content)
         return f'<section class="brand-banner brand-banner--{kind} brand-banner--section"{attrs}>{intro}</section>'
 
     html = SECTION_BANNER.sub(
@@ -154,7 +112,7 @@ def add_section_banners(html, copy, photos):
     )
     html = APPLICATIONS.sub(
         lambda found: found[1] + section_intro(
-            'applications', found[2] + f'<p>{escape(copy["applications"])}</p>', copy, photos
+            'applications', found[2] + f'<p>{escape(copy["applications"])}</p>'
         ) + '<div class="wrap">', html, count=1,
     )
 
@@ -187,8 +145,6 @@ def add_section_banners(html, copy, photos):
 def apply_brand_layout(dist):
     source = Path(__file__).parent
     section_copy = json.loads((source / 'section-banner-copy.json').read_text(encoding='utf-8'))
-    section_photos = json.loads((source / 'site-photos.json').read_text(encoding='utf-8'))['photos']
-    section_photos['news-barcode'] = {'file': 'news-barcode-quiet-zone.webp', 'size': (1000, 560)}
     for file, _, _ in SECTION_BACKDROPS.values():
         (dist / 'photos' / file).write_bytes((source / file).read_bytes())
     for asset in ('brand-layout.css', 'purchase-layout.js'):
@@ -204,4 +160,4 @@ def apply_brand_layout(dist):
         )
     apply_site_design(pages)
     for page, html in pages.items():
-        page.write_text(add_section_banners(html, section_copy[PAGE_LANG.search(html)[1]], section_photos), encoding='utf-8')
+        page.write_text(add_section_banners(html, section_copy[PAGE_LANG.search(html)[1]]), encoding='utf-8')

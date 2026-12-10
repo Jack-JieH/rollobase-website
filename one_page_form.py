@@ -3,6 +3,8 @@
 from html import escape, unescape
 import re
 
+from section_photos import REQUEST_PHOTO, photo_banner
+
 
 REQUEST_LEAD = re.compile(
     r'<section class="brand-banner brand-banner--request[^\"]*"[^>]*>.*?'
@@ -36,10 +38,11 @@ def request_section(request_html, request_href):
         button = phone[0].replace('<a ', '<a class="button" ', 1)
         contact_markup = f'<aside class="contact-panel"><h3>{escape(unescape(label[1]).strip())}</h3>{button}</aside>'
 
+    heading = f'<h2 id="one-request-title" tabindex="-1">{lead[1]}</h2>{lead[2]}'
+    banner = photo_banner('request', heading, REQUEST_PHOTO, lazy=True)
     return (
         '<section id="one-request" class="one-section one-request" aria-labelledby="one-request-title" '
-        f'data-request-path="{escape(request_href, quote=True)}"><div class="wrap">'
-        f'<h2 id="one-request-title" tabindex="-1">{lead[1]}</h2>{lead[2]}'
+        f'data-request-path="{escape(request_href, quote=True)}">{banner}<div class="wrap">'
         '<div class="one-request-grid">'
         f'<div class="one-request-fields">{steps_markup}{form[0]}</div>{contact_markup}</div></div></section>'
     )

@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlencode
 
+from section_photos import SOLUTION_PHOTO, photo_banner
 from news_library import CATALOG, CODES, HEADERS, REQUEST, file_for, news_picker
 from priority_locales import ROUTES as PRIORITY_ROUTES
 
@@ -72,10 +73,11 @@ def overview_body(lang, data, guide, template):
     compare_link = link(compare[1], guide['specsLink'] + ' →') if compare else ''
     fields = ''.join(f'<dt>{escape(label)}</dt><dd>{escape(detail)}</dd>'
                      for label, detail in zip(guide['fieldLabels'], guide['fieldDetails']))
+    heading = f'<h1>{escape(data["title"])}</h1><p>{escape(data["intro"])}</p>'
+    banner = photo_banner('solutions', heading, SOLUTION_PHOTO)
     return (
-        '<main class="brand-page solutions-page"><div class="wrap solutions-content">'
+        f'<main class="brand-page solutions-page">{banner}<div class="wrap solutions-content">'
         '<div class="material-solutions-panel">'
-        f'<h1>{escape(data["title"])}</h1><p>{escape(data["intro"])}</p>'
         f'<div class="application-scenarios application-scenarios--materials">{"".join(cards)}</div></div>'
         f'<section class="catalog-guidance application-guide"><h2>{escape(guide["heading"])}</h2>'
         f'<p>{escape(guide["intro"])}</p><div class="application-scenarios">{"".join(scenarios)}</div></section>'
@@ -100,14 +102,10 @@ def detail_body(lang, data, guide, template, index):
         '<li>' + link(solution_path(lang, other_slug), content[0] + ' →') + '</li>'
         for (other_slug, *_rest), content in zip(SOLUTION_TYPES, data['solutions']) if other_slug != slug
     )
+    heading = f'<h1>{escape(title)}</h1><p>{escape(overview)}</p>'
+    banner = photo_banner('solutions', heading, (photo, 880, 660))
     return (
-        '<main class="brand-page solutions-page solution-detail-page">'
-        '<section class="brand-banner brand-banner--section solution-detail-hero">'
-        '<div class="section-intro wrap"><div class="section-intro-copy">'
-        f'<h1>{escape(title)}</h1><p>{escape(overview)}</p></div>'
-        '<figure class="section-intro-media section-intro-media--contain">'
-        f'<img src="/photos/{photo}" width="880" height="660" alt="{escape(title, quote=True)}" decoding="async">'
-        '</figure></div></section><div class="wrap solutions-content">'
+        f'<main class="brand-page solutions-page solution-detail-page">{banner}<div class="wrap solutions-content">'
         f'<p class="solution-overview-link">{link(solution_path(lang), data["title"])}</p>'
         f'<section class="solution-detail-trial catalog-guidance"><h2>{escape(TRIAL_LABELS[lang])}</h2><p>{escape(trial)}</p>'
         f'<div class="application-guide-actions">{link(materials, material_label + " →")}'
