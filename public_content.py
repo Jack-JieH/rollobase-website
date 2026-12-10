@@ -140,3 +140,48 @@ def clean_public_content(dist, origin):
             path.write_text(css, encoding='utf-8')
     for name in PHOTOS:
         (dist / name.lstrip('/')).unlink(missing_ok=True)
+
+
+IMAGE_LICENSE_LABELS = {
+    'es-419': 'Licencias de imágenes', 'en': 'Image licensing', 'zh-Hant': '圖片授權',
+    'zh-Hans': '图片授权', 'ru': 'Лицензии на изображения', 'ja': '画像のライセンス',
+    'pt-PT': 'Licenças das imagens', 'ko': '이미지 라이선스', 'ur-PK': 'تصاویر کے لائسنس',
+    'it': 'Licenze delle immagini', 'de': 'Bildlizenzen',
+}
+PHOTO_NOTICE = re.compile(r'<p class="wrap (?:coater|rolls)-photo-credit">(.*?)</p>', re.S)
+
+
+def publish_image_licenses(dist):
+    """Move credits from the finished localized footers to linked license pages."""
+    directory = dist / 'image-licenses'
+    directory.mkdir(exist_ok=True)
+    entries = {}
+    for page in dist.rglob('*.htm'):
+        html = page.read_text(encoding='utf-8')
+        footer = re.search(r'<footer\b[^>]*>.*?</footer>', html, re.S)
+        if not footer:
+            continue
+        notices = PHOTO_NOTICE.findall(footer[0])
+        if not notices:
+            continue
+        lang = LANGUAGE.search(html)[1]
+        entries.setdefault(lang, {}).update(dict.fromkeys(notices))
+        link = f'<p class="wrap"><a href="/image-licenses/{lang}.htm">{IMAGE_LICENSE_LABELS[lang]}</a></p>'
+        updated = PHOTO_NOTICE.sub('', footer[0]).replace('</footer>', link + '</footer>', 1)
+        page.write_text(html[:footer.start()] + updated + html[footer.end():], encoding='utf-8')
+
+    for lang, notices in entries.items():
+        label = IMAGE_LICENSE_LABELS[lang]
+        direction = 'rtl' if lang == 'ur-PK' else 'ltr'
+        items = ''.join(f'<li>{item}</li>' for item in notices)
+        html = (
+            f'<!doctype html><html lang="{lang}" dir="{direction}"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            f'<title>{label} | RolloBase</title><meta name="robots" content="noindex,follow">'
+            '<style>body{font:1rem/1.65 system-ui,sans-serif;color:#183552;margin:0}'
+            'main{max-width:56rem;margin:auto;padding:clamp(1.2rem,5vw,4rem)}'
+            'h1{line-height:1.2}li{margin-block:1rem}a{color:#205891}</style></head>'
+            f'<body><main><h1>{label}</h1><ul>{items}</ul></main></body></html>'
+        )
+        (directory / f'{lang}.htm').write_text(html, encoding='utf-8')
+    return len(entries)
