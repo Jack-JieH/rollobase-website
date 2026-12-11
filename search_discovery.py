@@ -190,3 +190,37 @@ def apply_search_discovery(dist, origin):
             xml,
         )
     sitemap.write_text(xml, encoding='utf-8')
+
+
+def update_buyer_page_dates(dist, origin):
+    """Record the December buyer-content revision across equivalent pages."""
+    from urllib.parse import urlsplit
+    from japanese import ALTERNATE
+    from news_library import file_for
+
+    revision = '2026-12-11'
+    urls = set()
+    for route in ('/en', '/self-adhesive-labelstock-jumbo-rolls', '/direct-thermal-paper', '/uncoated-woodfree'):
+        template = file_for(dist, route).read_text(encoding='utf-8')
+        urls.update(url for _, url in ALTERNATE.findall(template))
+
+    def update_webpage(match):
+        data = json.loads(match[2])
+        for node in data.get('@graph', [data]):
+            if node.get('@type') == 'WebPage':
+                node['dateModified'] = max(node.get('dateModified', ''), revision)
+        return match[1] + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + match[3]
+
+    sitemap = dist / 'sitemap.xml'
+    xml = sitemap.read_text(encoding='utf-8')
+    for url in sorted(urls):
+        path = urlsplit(url).path
+        file = file_for(dist, '/index' if path == '/' else path)
+        html = file.read_text(encoding='utf-8')
+        html = SCHEMA.sub(update_webpage, html)
+        html = re.sub(r'(<p class="updated">[^<]*<time datetime=")([\d-]+)("[^>]*>)[\d-]+',
+                      lambda m: m[1] + max(m[2], revision) + m[3] + max(m[2], revision), html)
+        file.write_text(html, encoding='utf-8')
+        loc = re.escape(f'<loc>{escape(origin + path)}</loc><lastmod>')
+        xml = replace_once(rf'({loc})([\d-]+)', lambda m: m[1] + max(m[2], revision), xml)
+    sitemap.write_text(xml, encoding='utf-8')

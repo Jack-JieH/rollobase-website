@@ -4,14 +4,15 @@ import json
 from pathlib import Path
 import re
 from shutil import copyfile
+from urllib.parse import urlsplit
 from zipfile import ZipFile
 
 from brand_layout import banner_intro
 
 from material_solution_pages import sample_path
-from news_library import CATALOG, file_for
+from news_library import CATALOG, REQUEST, file_for
 from priority_locales import ROUTES
-from site_design import product_data
+from site_design import LANG, product_data
 
 
 SOURCE = Path(__file__).parent
@@ -36,11 +37,11 @@ PRODUCTS = {
 USES = {
     'logistics': (('news-barcode-quiet-zone.webp', 1000, 560), ('thermal', 'coated')),
     'rigid': (('color-bottles.jpg', 900, 1350), ('bopp',)),
-    'squeeze': (PRODUCTS['pe'], ('pe', 'synthetic-paper')),
-    'equipment': (PRODUCTS['pet'], ('pet',)),
+    'squeeze': (('squeezed-bottle-label.webp', 768, 512), ('pe', 'synthetic-paper')),
+    'equipment': (('equipment-asset-label.webp', 768, 512), ('pet',)),
 }
 ASSETS = (
-    '<link rel="stylesheet" href="/label-selection.css?v=20261210-photo-headers">'
+    '<link rel="stylesheet" href="/label-selection.css?v=20261211-applications">'
     '<script defer src="/label-selection.js?v=20261207"></script>'
 )
 HERO = re.compile(r'(<section class="brand-banner brand-banner--(?:home|catalog)[^"]*">)(.*?</section>)', re.S)
@@ -140,11 +141,11 @@ def update_hero(found, text, lang, homepage):
         if homepage:
             classes = ' brand-banner--section selection-home-hero'
             action_class = 'hero-actions'
-            primary, secondary = 'button purchase-quote', 'button purchase-secondary'
+            primary, secondary = 'button purchase-secondary', 'button purchase-quote'
         else:
             classes = ' selection-entry-catalog'
             action_class = 'selection-catalog-actions'
-            primary, secondary = 'selection-primary', 'selection-secondary'
+            primary, secondary = 'selection-secondary', 'selection-primary'
         buttons = (
             action('#select-by-use', text['find'], primary, '↓')
             + action(sample_path(lang), text['heroSample'], secondary + ' selection-hero-sample', '↗')
@@ -165,6 +166,9 @@ def add_label_selection(dist):
     crop_notes = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
     for asset in ('label-selection.css', 'label-selection.js'):
         copyfile(SOURCE / asset, dist / asset)
+    for key in ('squeeze', 'equipment'):
+        filename = USES[key][0][0]
+        copyfile(SOURCE / filename, dist / 'photos' / filename)
     for lang, catalog_route in CATALOG.items():
         text = copies['es' if lang == 'es-419' else lang]
         catalog = file_for(dist, catalog_route)
@@ -193,3 +197,32 @@ def add_label_selection(dist):
                 )
                 html = html.replace('</footer>', credit + '</footer>', 1)
             path.write_text(html.replace('</head>', ASSETS + '</head>', 1), encoding='utf-8')
+
+def add_mobile_sample_actions(dist):
+    """Link the existing contact bar to the local sample form and current product."""
+    copies = json.loads((SOURCE / 'label-selection-copy.json').read_text(encoding='utf-8'))
+    materials = {}
+    for lang, catalog_path in CATALOG.items():
+        catalog = file_for(dist, catalog_path).read_text(encoding='utf-8')
+        for key, (_, details, *_) in product_data(catalog).items():
+            path = file_for(dist, urlsplit(details).path)
+            materials[path] = 'woodfree' if key == 'wood' else key
+        for key in ('woodfree', 'coated', 'thermal'):
+            if lang in ROUTES:
+                materials[file_for(dist, ROUTES[lang][key])] = key
+    for path in dist.rglob('*.htm'):
+        html = path.read_text(encoding='utf-8')
+        dock = re.search(r'<div class="contact-icons"[^>]*>', html)
+        if not dock:
+            continue
+        lang = LANG.search(html)[1]
+        if path == file_for(dist, REQUEST[lang]):
+            continue
+        if path == file_for(dist, HOMES.get(lang, CATALOG[lang])):
+            href = '#one-request'
+        else:
+            href = sample_path(lang, materials.get(path))
+        label = copies['es' if lang == 'es-419' else lang]['heroSample']
+        anchor = action(href, label, 'contact-sample')
+        html = html[:dock.end()] + anchor + html[dock.end():]
+        path.write_text(html, encoding='utf-8')

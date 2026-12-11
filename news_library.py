@@ -3,6 +3,7 @@ from html import escape, unescape
 import json
 from pathlib import Path
 import re
+from urllib.parse import parse_qs, urlsplit
 
 from design_update import replace_once
 from japanese import ALTERNATE
@@ -12,12 +13,23 @@ from priority_locales import ROUTES as PRIORITY_ROUTES, language_option
 ROOT = Path(__file__).parent
 DATE = '2026-11-29'
 PRACTICE_DATE = '2026-12-05'
+MATERIAL_LINKS_DATE = '2026-12-11'
 COLD_DATE = '2026-11-21'
 COLD = 'bopp-chilled-bottles'
 ORIGINAL_GUIDES = tuple(SLUGS) + (COLD,)
 NEW_GUIDES = ('glassine-vs-pet-liners', 'cold-chain-adhesive-trial', 'jumbo-roll-storage')
 PRACTICE_GUIDES = ('die-cut-matrix-stripping', 'finished-label-barcode-verification', 'thermal-transfer-ribbon-compatibility')
 GUIDES = ORIGINAL_GUIDES + NEW_GUIDES + PRACTICE_GUIDES
+GUIDE_MATERIALS = {
+    'thermal-transfer-ribbon-compatibility': ('coated',),
+    'thermal-vs-semigloss': ('thermal', 'coated'),
+    'bopp-vs-pe': ('bopp', 'pe'),
+    'woodfree-a-d': ('woodfree',),
+    'finished-label-barcode-verification': ('thermal', 'bopp'),
+    'glassine-vs-pet-liners': ('release-paper',),
+    COLD: ('bopp',),
+    'cold-chain-adhesive-trial': ('bopp',),
+}
 LIMITED = ('ko', 'ur-PK', 'it', 'de')
 CODES = {
     'es-419': 'es', 'en': 'en', 'zh-Hant': 'zh', 'zh-Hans': 'zh-cn', 'ru': 'ru',
@@ -72,8 +84,11 @@ PRACTICE_CSS = '''
 .news-card .news-cover{margin-bottom:16px}
 main :is(.news-cover,.news-photo){margin:22px 0 26px}
 main .news-card .news-cover{margin:0 0 16px}
+.news-material-links{display:grid;gap:12px;list-style:none;padding:0;margin:0}
+.news-material-links li{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px 18px}
+.news-material-links li a{margin:0}
 '''
-NEWS_STYLESHEET = '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
+NEWS_STYLESHEET = '<link rel="stylesheet" href="/news.css?v=20261211-materials">'
 NEWS_CARD = re.compile(r'(<article class="news-card">)(.*?</article>)', re.S)
 CARD_LINK = re.compile(r'<h2><a href="([^"]+)"')
 CATALOG = {
@@ -234,6 +249,40 @@ def card(route, title, description, image=''):
     )
 
 
+def catalog_materials(html):
+    """Use the same product names, destinations and language fallbacks as the catalog."""
+    materials = {}
+    for item in re.findall(r'<article class="finder-card\b[^>]*>.*?</article>', html, re.S):
+        title = re.search(r'<h[23]>(.*?)</h[23]>', item, re.S)[1]
+        actions = re.search(r'<div class="finder-actions">(.*?)</div>', item, re.S)[1]
+        details, sample = re.findall(r'<a\b([^>]*\bhref="([^"]+)"[^>]*)>', actions)
+        sample_url = urlsplit(unescape(sample[1]))
+        if sample_url.fragment == 'compare':
+            code = 'woodfree'
+            route = unescape(sample[1])
+        else:
+            code = parse_qs(sample_url.query)['material'][0]
+            route = unescape(details[1])
+        materials[code] = (unescape(re.sub('<[^>]+>', '', title)), route, 'hreflang="en"' in details[0])
+    return materials
+
+
+def material_links(guide, lang, materials):
+    rows = []
+    sample = HEADERS[lang][3]
+    for code in GUIDE_MATERIALS[guide]:
+        title, route, english = materials[code]
+        language = ' hreflang="en"' if english else ''
+        label = title + (' (EN)' if english else '')
+        sample_href = f'{REQUEST[lang]}?mode=sample&material={code}'
+        rows.append(
+            f'<li><a href="{escape(route, quote=True)}"{language}>{escape(label)}</a>'
+            f'<a class="button" href="{escape(sample_href, quote=True)}" '
+            f'aria-label="{escape(sample + " · " + title, quote=True)}">{escape(sample)} →</a></li>'
+        )
+    return '<aside class="news-related"><ul class="news-material-links">' + ''.join(rows) + '</ul></aside>'
+
+
 def article_body(guide, lang, copy):
     title, description, *sections = copy
     hub, _, sources, sample, catalog = HEADERS[lang]
@@ -251,10 +300,8 @@ def article_body(guide, lang, copy):
         body += f'<h2>{escape(sources)}</h2><ul class="news-links">'
         body += ''.join(f'<li><a href="{escape(url, quote=True)}" rel="noopener">{escape(label)}</a></li>' for label, url in source_links)
         body += '</ul>'
-    material = 'bopp' if guide in (COLD, 'cold-chain-adhesive-trial') else ''
-    query = '?mode=sample' + ('&amp;material=' + material if material else '')
     body += (f'<aside class="news-related"><a href="{CATALOG[lang]}">{escape(catalog)}</a>'
-             f'<a class="button" href="{REQUEST[lang]}{query}">{escape(sample)} →</a></aside></article>')
+             f'<a class="button" href="{REQUEST[lang]}?mode=sample">{escape(sample)} →</a></aside></article>')
     return body, date
 
 
@@ -296,6 +343,7 @@ def apply_news_library(dist, origin):
     with (dist / 'news.css').open('a', encoding='utf-8') as stylesheet:
         stylesheet.write(PRACTICE_CSS)
     templates = {}
+    materials = {}
     hubs = {lang: hub_path(lang) for lang in CODES}
     for lang in CODES:
         if lang in LIMITED:
@@ -306,6 +354,7 @@ def apply_news_library(dist, origin):
             templates[lang] = file_for(dist, CATALOG[lang]).read_text(encoding='utf-8')
         else:
             templates[lang] = file_for(dist, hubs[lang]).read_text(encoding='utf-8')
+        materials[lang] = catalog_materials(file_for(dist, CATALOG[lang]).read_text(encoding='utf-8'))
 
     entries = {}
     new_cards = {lang: {} for lang in CODES}
@@ -332,6 +381,12 @@ def apply_news_library(dist, origin):
                 html = render_new(templates[lang], title, description, body, paths, lang, origin, date, image_url)
                 new_cards[lang][guide] = card(route, title, description, cover(guide, lang, decorative=True))
                 entries[route] = max(date, DATE)
+            # The three full chilled-bottle guides already link both product and BOPP sample.
+            if guide in GUIDE_MATERIALS and not (guide == COLD and lang in COLD_EXISTING):
+                html = replace_once(r'<aside class="news-related">.*?</aside>',
+                                    lambda _: material_links(guide, lang, materials[lang]), html)
+                html = replace_once(r'("dateModified"\s*:\s*")[^"]+', lambda m: m[1] + MATERIAL_LINKS_DATE, html)
+                entries[route] = MATERIAL_LINKS_DATE
             file.parent.mkdir(parents=True, exist_ok=True)
             file.write_text(html, encoding='utf-8')
 

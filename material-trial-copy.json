@@ -1,0 +1,146 @@
+{
+  "en": {
+    "faqTitle": "Questions before you order",
+    "compare": "Start with the paper weight. A and B use 60 g/m² facestock, C and D use 70 g/m². Within each pair, compare the two adhesive coat weights on the same package.",
+    "thermalTitle": "How to choose and trial direct thermal labelstock",
+    "steps": [
+      "Describe the job. What will the label stick to, and how long must the barcode scan? Note any moisture, rubbing, light or heat it will encounter.",
+      "Shortlist the grade. Compare Eco and Top in the supplier’s data sheet. Check the protective coating and the adhesive’s application and service temperatures.",
+      "Print the same barcode on each sample at your usual speed and darkness. Apply it to the actual package, scan it before and after handling or storage, and check for lifted edges.",
+      "When requesting a sample, include the grade, printer model, roll width and length, core ID, maximum roll diameter and winding direction."
+    ],
+    "trialRecord": "Agree acceptance criteria before printing. Log the sample lot, printer settings, surface, temperature and dwell time. Ask for the current data sheet, recommended storage conditions and the results for that grade and lot."
+  },
+  "es-419": {
+    "faqTitle": "Preguntas antes de comprar",
+    "compare": "Empiece por el frontal. A y B llevan papel de 60 g/m². C y D llevan papel de 70 g/m². Dentro de cada par, pruebe los dos gramajes de adhesivo en el mismo envase.",
+    "thermalTitle": "Cómo elegir y probar el papel térmico directo",
+    "steps": [
+      "Indique el envase y el tiempo durante el cual se debe leer el código. Anote si la etiqueta estará expuesta a humedad, roce, luz o calor.",
+      "Compare los grados Eco y Top en la ficha técnica. Revise el recubrimiento protector y las temperaturas de aplicación y servicio del adhesivo.",
+      "Imprima el mismo código en cada muestra a la velocidad e intensidad habituales. Péguelo al envase y escanéelo antes y después de manipularlo o almacenarlo. Revise si se levantan los bordes.",
+      "Al pedir la muestra, indique el grado, el modelo de impresora, el ancho y largo de la bobina, el diámetro interior del núcleo, el diámetro exterior máximo y el sentido de bobinado."
+    ],
+    "trialRecord": "Acuerde los criterios de aceptación antes de imprimir. Registre el lote, los ajustes de impresión, la superficie, la temperatura y el tiempo de reposo. Pida la ficha técnica vigente, las condiciones de almacenamiento y los resultados del grado y lote ensayados."
+  },
+  "zh-Hant": {
+    "faqTitle": "採購常見問題",
+    "compare": "先選面紙克重。A、B 使用 60 g/m² 面紙，C、D 使用 70 g/m² 面紙。再把同一組的兩種塗膠量貼到相同包材上試黏。",
+    "thermalTitle": "直熱感紙怎麼選、怎麼試樣？",
+    "steps": [
+      "先說明標籤要貼在哪種包材上、條碼要能讀取多久，以及使用途中是否會遇到水氣、摩擦、光照或高溫。",
+      "對照 Eco 與 Top 料號的技術資料表，確認表面保護塗層、膠黏劑的貼標溫度與使用溫度範圍。",
+      "用平常的列印速度與濃度在各個試樣上印出同一條碼，貼到實際包材上。搬運或存放前後各掃描一次，並檢查邊緣是否翹起。",
+      "索樣時附上料號、印表機型號、卷寬、卷長、紙芯內徑、設備允許的最大卷徑及收卷方向。"
+    ],
+    "trialRecord": "試印前先約定驗收條件，記錄試樣批號、列印設定、被貼物、溫度與靜置時間。向供應商索取該料號的現行技術資料表、建議儲存條件與對應批次的試驗結果。"
+  },
+  "zh-Hans": {
+    "faqTitle": "采购常见问题",
+    "compare": "先选面纸克重。A、B 使用 60 g/m² 面纸，C、D 使用 70 g/m² 面纸。再把同一组的两种涂胶量贴到相同包装上试粘。",
+    "thermalTitle": "直热敏纸怎么选、怎么试样？",
+    "steps": [
+      "先说明标签要贴在哪种包装上、条码需要保持可读多久，以及使用中是否会遇到水汽、摩擦、光照或高温。",
+      "对照 Eco 与 Top 料号的技术资料表，确认表面保护涂层、胶粘剂的贴标温度与使用温度范围。",
+      "用平常的打印速度和浓度在各个试样上打印同一条码，贴到实际包装上。搬运或存放前后各扫描一次，并检查边缘是否翘起。",
+      "索样时附上料号、打印机型号、卷宽、卷长、纸芯内径、设备允许的最大卷径和收卷方向。"
+    ],
+    "trialRecord": "试印前先约定验收条件，记录试样批号、打印设置、被贴物、温度与静置时间。向供应商索取该料号的现行技术资料表、建议储存条件和对应批次的试验结果。"
+  },
+  "ru": {
+    "faqTitle": "Вопросы перед заказом",
+    "compare": "Сначала выберите плотность лицевой бумаги. У вариантов A и B она составляет 60 г/м², у C и D — 70 г/м². Сравните два варианта в выбранной паре на одной и той же упаковке: они различаются массой клеевого слоя.",
+    "thermalTitle": "Как выбрать и испытать термобумагу для этикеток",
+    "steps": [
+      "Укажите материал упаковки и срок, в течение которого штрихкод должен считываться. Учтите контакт с влагой, трение, свет и нагрев.",
+      "Сравните марки Eco и Top по техническим паспортам. Уточните защитное покрытие и допустимые температуры нанесения и эксплуатации клея.",
+      "Напечатайте одинаковый штрихкод на каждом образце при рабочих настройках скорости и насыщенности. Наклейте образцы на упаковку и проверьте считывание до и после хранения или перевозки. Осмотрите края на отслоение.",
+      "В запросе образца укажите марку материала, модель принтера, ширину и длину полотна, внутренний диаметр втулки, максимальный диаметр рулона и направление намотки."
+    ],
+    "trialRecord": "До печати согласуйте критерии приёмки. Запишите номер партии образца, настройки принтера, поверхность, температуру и время выдержки. Запросите актуальный технический паспорт, условия хранения и результаты испытаний для выбранной марки и партии."
+  },
+  "ja": {
+    "faqTitle": "ご注文前によくあるご質問",
+    "compare": "まず表面基材の坪量を選びます。A・B は 60 g/m²、C・D は 70 g/m² です。選んだ組み合わせの中で、粘着剤の塗工量が異なる2種類を同じ包装材に貼って比較します。",
+    "thermalTitle": "感熱ラベル原反の選び方と試験手順",
+    "steps": [
+      "貼り付ける包装材と、バーコードを読み取る必要がある期間を確認します。使用中の水分、摩擦、光、熱への曝露も記録します。",
+      "Eco と Top の各品番の技術資料で、表面保護層と、粘着剤の貼付時および使用時の温度範囲を確認します。",
+      "普段の印字速度・濃度で同じバーコードを各サンプルに印字し、実際の包装材に貼ります。運搬や保管の前後にスキャンし、端の浮きも確認します。",
+      "サンプル依頼には品番、プリンターの型式、原反幅、巻長、紙管内径、最大巻外径、巻方向を記載します。"
+    ],
+    "trialRecord": "試験前に合否基準を決め、サンプルのロット、印字設定、貼付面、温度、貼付後の経過時間を記録します。対象品番の最新の技術資料、推奨保管条件、対象ロットの試験結果を確認してください。"
+  },
+  "pt-PT": {
+    "faqTitle": "Perguntas antes da encomenda",
+    "compare": "Comece pela gramagem do papel frontal. As opções A e B usam 60 g/m² e as opções C e D usam 70 g/m². Dentro de cada par, ensaie as duas gramagens de adesivo na mesma embalagem.",
+    "thermalTitle": "Como escolher e ensaiar papel térmico direto",
+    "steps": [
+      "Indique a embalagem e durante quanto tempo o código de barras deve permanecer legível. Considere a exposição a humidade, abrasão, luz ou calor.",
+      "Compare as referências Eco e Top nas fichas técnicas. Confirme a camada de proteção e as temperaturas de aplicação e de serviço do adesivo.",
+      "Imprima o mesmo código em cada amostra à velocidade e intensidade habituais. Aplique as amostras na embalagem real, leia o código antes e depois do manuseamento ou armazenamento e verifique se os bordos se levantam.",
+      "Ao pedir a amostra, indique a referência, o modelo de impressora, a largura e comprimento da bobine, o diâmetro interno do núcleo, o diâmetro exterior máximo e o sentido de enrolamento."
+    ],
+    "trialRecord": "Acorde os critérios de aceitação antes da impressão. Registe o lote da amostra, as definições da impressora, a superfície, a temperatura e o tempo após a aplicação. Peça a ficha técnica atual, as condições de armazenamento e os resultados relativos à referência e ao lote."
+  },
+  "ko": {
+    "faqTitle": "주문 전 자주 묻는 질문",
+    "faq": [
+      "점보롤, 슬릿롤, 무지 타발 라벨롤은 어떻게 다른가요?",
+      "점보롤은 인쇄·슬리팅·타발 전의 연속 점착 원단입니다. 슬릿롤은 지정한 폭으로 절단한 롤로, 인쇄와 타발은 아직 하지 않았을 수 있습니다. 무지 타발 라벨롤은 라벨 크기와 간격이 정해져 있습니다. 문의할 때 필요한 가공 상태, 폭, 길이, 지관 내경과 롤 외경을 알려 주세요."
+    ],
+    "compare": "먼저 표면지 평량을 선택하세요. A·B는 60 g/m², C·D는 70 g/m²입니다. 선택한 쌍에서 점착제 도포량이 다른 두 시료를 같은 포장재에 붙여 비교하세요.",
+    "thermalTitle": "감열 라벨 원단 선택과 샘플 시험",
+    "steps": [
+      "라벨을 붙일 포장재와 바코드를 읽을 수 있어야 하는 기간을 정하세요. 습기, 마찰, 빛, 열에 노출되는지도 기록하세요.",
+      "직접 감열 인쇄는 리본 없이 열로 이미지를 만듭니다. Eco와 Top 품번별 기술자료에서 표면 보호층, 점착제의 부착 온도와 사용 온도를 확인하세요.",
+      "평소 인쇄 속도와 농도로 같은 바코드를 각 샘플에 인쇄해 실제 포장재에 붙이세요. 운반이나 보관 전후에 스캔하고 가장자리가 들뜨는지 확인하세요.",
+      "샘플 요청 시 품번, 프린터 모델, 롤 폭과 길이, 지관 내경, 허용 최대 롤 외경과 권취 방향을 알려 주세요."
+    ]
+  },
+  "ur-PK": {
+    "faqTitle": "آرڈر سے پہلے عام سوالات",
+    "faq": [
+      "جمبو رول، چوڑائی کے مطابق کٹے رول اور ڈائی کٹ سادہ لیبل کے رول میں کیا فرق ہے؟",
+      "جمبو رول خود چپکنے والے مواد کا مسلسل رول ہے جس پر بعد میں چھپائی، چوڑائی کی کٹائی اور ڈائی کٹنگ کی جا سکتی ہے۔ چوڑائی کے مطابق کٹے رول پر چھپائی اور ڈائی کٹنگ باقی ہو سکتی ہے۔ ڈائی کٹ سادہ لیبل کے رول میں لیبل کا سائز اور درمیانی فاصلہ پہلے سے مقرر ہوتے ہیں۔ درخواست میں مطلوبہ شکل، چوڑائی، لمبائی، کور کا اندرونی قطر اور رول کا بیرونی قطر درج کریں۔"
+    ],
+    "compare": "پہلے اوپری کاغذ کا وزن منتخب کریں۔ A اور B میں 60 گرام فی مربع میٹر اور C اور D میں 70 گرام فی مربع میٹر کاغذ ہے۔ منتخب جوڑے کے دونوں نمونے ایک ہی پیکنگ پر لگا کر گوند کی دو مختلف مقداروں کا موازنہ کریں۔",
+    "thermalTitle": "براہِ راست حرارتی لیبل کے مواد کا انتخاب اور آزمائش",
+    "steps": [
+      "پیکنگ کا مواد اور وہ مدت لکھیں جس کے دوران بارکوڈ پڑھنے کے قابل رہنا چاہیے۔ نمی، رگڑ، روشنی اور گرمی کے اثرات بھی مدنظر رکھیں۔",
+      "براہِ راست حرارتی پرنٹنگ میں ربن کی ضرورت نہیں ہوتی۔ Eco اور Top گریڈ کی تکنیکی شیٹس کا موازنہ کریں۔ حفاظتی تہہ اور لیبل لگاتے وقت اور استعمال کے دوران گوند کے لیے موزوں درجۂ حرارت دیکھیں۔",
+      "معمول کی رفتار اور پرنٹ کی گہرائی پر ہر نمونے پر ایک ہی بارکوڈ چھاپ کر اصل پیکنگ پر لگائیں۔ نقل و حمل یا ذخیرہ کرنے سے پہلے اور بعد میں اسکین کریں اور دیکھیں کہ کنارے اٹھ تو نہیں رہے۔",
+      "نمونہ مانگتے وقت گریڈ، پرنٹر کا ماڈل، رول کی چوڑائی اور لمبائی، کور کا اندرونی قطر، رول کا زیادہ سے زیادہ بیرونی قطر اور لپیٹنے کی سمت لکھیں۔"
+    ]
+  },
+  "it": {
+    "faqTitle": "Domande prima dell’ordine",
+    "faq": [
+      "Qual è la differenza tra una bobina madre, una bobina tagliata a misura e un rotolo di etichette neutre fustellate?",
+      "La bobina madre è una banda continua di materiale autoadesivo destinata alla stampa, al taglio e alla fustellatura. Una bobina tagliata ha già la larghezza richiesta e può essere ancora da stampare e fustellare. In un rotolo di etichette neutre fustellate, formato e distanza tra le etichette sono già definiti. Indica la lavorazione richiesta, la larghezza, la lunghezza, il diametro interno dell’anima e il diametro esterno del rotolo."
+    ],
+    "compare": "Scegli prima la grammatura del frontale. A e B usano carta da 60 g/m², C e D da 70 g/m². Confronta le due grammature di adesivo della coppia scelta sullo stesso imballaggio.",
+    "thermalTitle": "Come scegliere e provare la carta termica diretta",
+    "steps": [
+      "Indica il materiale dell’imballaggio e per quanto tempo il codice a barre deve rimanere leggibile. Considera l’esposizione a umidità, sfregamento, luce e calore.",
+      "La stampa termica diretta non richiede nastro. Confronta i gradi Eco e Top nelle schede tecniche. Verifica il rivestimento protettivo e le temperature di applicazione e di esercizio dell’adesivo.",
+      "Stampa lo stesso codice su ogni campione alle consuete impostazioni di velocità e intensità. Applica i campioni sull’imballaggio reale, scansiona il codice prima e dopo la movimentazione o lo stoccaggio e controlla se i bordi si sollevano.",
+      "Nella richiesta del campione indica il grado, il modello di stampante, la larghezza e la lunghezza della bobina, il diametro interno dell’anima, il diametro esterno massimo e il senso di avvolgimento."
+    ]
+  },
+  "de": {
+    "faqTitle": "Fragen vor der Bestellung",
+    "faq": [
+      "Wie unterscheiden sich Jumborollen, auf Breite geschnittene Rollen und Rollen mit gestanzten Blankoetiketten?",
+      "Eine Jumborolle enthält durchgehendes Haftmaterial zum Bedrucken, Schneiden und Stanzen. Eine auf Breite geschnittene Rolle hat bereits die gewünschte Bahnbreite und kann noch unbedruckt und ungestanzt sein. Bei gestanzten Blankoetiketten stehen Etikettenformat und Abstand bereits fest. Nennen Sie bei der Anfrage die gewünschte Ausführung, Bahnbreite, Lauflänge, den Kerninnendurchmesser und den Rollenaußendurchmesser."
+    ],
+    "compare": "Wählen Sie zuerst das Oberpapier. A und B haben 60 g/m², C und D haben 70 g/m². Vergleichen Sie innerhalb des gewählten Paares die beiden Klebstoffauftragsgewichte auf derselben Verpackung.",
+    "thermalTitle": "Thermodirektmaterial auswählen und bemustern",
+    "steps": [
+      "Geben Sie die Verpackungsoberfläche an und legen Sie fest, wie lange der Barcode lesbar sein muss. Berücksichtigen Sie Feuchtigkeit, Abrieb, Licht und Wärme.",
+      "Thermodirektdruck kommt ohne Farbband aus. Vergleichen Sie Eco- und Top-Sorten anhand ihrer Datenblätter. Prüfen Sie die Schutzbeschichtung sowie die Verklebe- und Gebrauchstemperaturen des Klebstoffs.",
+      "Drucken Sie denselben Barcode mit Ihrer üblichen Geschwindigkeit und Heizstufe auf jedes Muster. Kleben Sie die Muster auf die Originalverpackung, scannen Sie vor und nach Transport oder Lagerung und prüfen Sie die Kanten auf Ablösung.",
+      "Nennen Sie bei der Musteranfrage Sorte, Druckermodell, Bahnbreite, Lauflänge, Kerninnendurchmesser, maximalen Rollenaußendurchmesser und Wickelrichtung."
+    ]
+  }
+}

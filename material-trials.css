@@ -1,0 +1,49 @@
+.landing-questions h3,
+.landing-questions p,
+.thermal-trial ol,
+#compare .trial-lead {
+  max-inline-size: 76ch;
+}
+.landing-questions h3 {
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.4;
+  margin-block: 1.2rem .45rem;
+}
+.landing-questions p {
+  margin-block: .45rem 0;
+}
+.thermal-trial ol { padding-inline-start: 1.8rem; }
+.thermal-trial li { margin-block: .6rem; padding-inline-start: .3rem; }
+.thermal-trial li::marker { font-weight: 700; }
+#compare .trial-lead { font-weight: 600; }
+.trial-table-scroll {
+  max-inline-size: 100%;
+  overflow-x: auto;
+}
+.trial-table-scroll:focus-visible {
+  outline: 2px solid var(--forest);
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .trial-table-scroll .trial-comparison {
+    min-inline-size: 32rem;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  .trial-table-scroll .trial-comparison th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    inline-size: 7rem;
+    background: white;
+    color: var(--ink);
+    text-align: start;
+    padding-inline: .5rem;
+    border-inline-end: 1px solid var(--line);
+  }
+  .trial-table-scroll .trial-comparison thead th:first-child {
+    background: var(--ink);
+    color: white;
+  }
+  .trial-table-scroll .trial-comparison tbody tr:nth-child(even) th { background: var(--sand); }
+}

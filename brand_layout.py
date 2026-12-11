@@ -9,7 +9,7 @@ from section_photos import COATER_PHOTO, FACTORY_PHOTO, NEWS_PHOTO, REQUEST_PHOT
 from site_design import apply_site_design
 
 
-STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261210-section-photos">'
+STYLESHEET = '<link rel="stylesheet" href="/brand-layout.css?v=20261211-sample">'
 SHELL = re.compile(
     r'</header>(?P<breadcrumb>\s*(?:<div class="wrap breadcrumb">.*?</div>\s*)?)'
     r'(?P<layout><div class="wrap layout(?: unified-layout)?">\s*<aside\b.*?</aside>\s*)'
@@ -156,7 +156,7 @@ def apply_brand_layout(dist):
         html = mark_current_page(html)
         html = re.sub(r'src="/buyer\.js(?:\?[^"]*)?"', 'src="/buyer.js?v=20261204-review"', html)
         pages[page] = html.replace(
-            '</head>', STYLESHEET + '<script defer src="/purchase-layout.js?v=20261201"></script></head>', 1
+            '</head>', STYLESHEET + '<script defer src="/purchase-layout.js?v=20261211-sample"></script></head>', 1
         )
     apply_site_design(pages)
     for page, html in pages.items():

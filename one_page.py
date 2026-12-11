@@ -8,7 +8,8 @@ from shutil import copyfile
 from brand_layout import add_coater_credit
 from label_selection import HERO, HOMES, WOODFREE
 from material_solution_pages import solution_path
-from news_library import CATALOG, REQUEST, file_for, hub_path
+from material_trials import STYLES as TRIAL_STYLES, add_trial_guidance, landing_faq
+from news_library import CATALOG, REQUEST, NEWS_STYLESHEET, file_for, hub_path
 from one_page_blocks import company_section, news_section, solutions_section, technology_section
 from one_page_form import request_section
 from one_page_materials import comparison_section, materials_section
@@ -36,9 +37,9 @@ HEADER = re.compile(r'<header class="purchase-header".*?</header>', re.S)
 FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
 FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
 ASSETS = (
-    '<link rel="stylesheet" href="/news.css?v=20261207-covers">'
-    '<link rel="stylesheet" href="/one-page.css?v=20261208-buyer-layout">'
-    '<script defer src="/one-page.js?v=20261207"></script>'
+    NEWS_STYLESHEET +
+    '<link rel="stylesheet" href="/one-page.css?v=20261211-sample">'
+    '<script defer src="/one-page.js?v=20261211-sample"></script>'
 )
 
 
@@ -73,11 +74,11 @@ def prepare_assets(html):
     if '/product-finder.js' not in html:
         html = html.replace('<script defer src="/purchase-layout.js', FINDER_SCRIPT + '<script defer src="/purchase-layout.js', 1)
     html = re.sub(r'(/buyer\.js)(?:\?[^"]*)?"', r'\1?v=20261207-inline-request"', html, count=1)
-    return html.replace('</head>', ASSETS + '</head>', 1)
+    return html.replace('</head>', ASSETS + TRIAL_STYLES + '</head>', 1)
 
 
 def add_one_page(dist):
-    for asset in ('one-page.css', 'one-page.js'):
+    for asset in ('one-page.css', 'one-page.js', 'material-trials.css'):
         copyfile(SOURCE / asset, dist / asset)
     section_copy = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
 
@@ -96,7 +97,8 @@ def add_one_page(dist):
         news = page(news_route)
         form_route = REQUEST[lang]
         request = page(form_route)
-        woodfree = page(WOODFREE[lang])
+        woodfree = add_trial_guidance(dist, lang, catalog)
+        entry, faq = landing_faq(entry, lang)
         nav = re.search(r'<nav class="purchase-nav">(.*?)</nav>', entry, re.S)[1]
         labels = {unescape(href): plain(label) for href, label in ANCHOR.findall(nav)}
         company_label = labels[COMPANY.get(lang, '/about')].removesuffix(' (EN)')
@@ -118,7 +120,7 @@ def add_one_page(dist):
             + materials_section(catalog) + comparison_section(woodfree) + '</div>'
         )
         blocks = (
-            hero, selector, full_products, company,
+            hero, selector, faq, full_products, company,
             solutions_section(solutions, labels[solution_route], solution_route),
             technology_section(tech, solutions, technology_label, TECHNICAL.get(lang)),
             news_section(news, labels[news_route], news_route),

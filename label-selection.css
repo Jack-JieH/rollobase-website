@@ -27,7 +27,7 @@
 .label-selection {
   --selection-line: #d5e0ea;
   --selection-wash: #eaf2fa;
-  --selection-photo: #eef0f2;
+  --selection-photo: var(--product-photo);
   padding-block: clamp(24px, 4.7vw, 53px);
   color: var(--ink);
   scroll-margin-block-start: 20px;
@@ -79,7 +79,7 @@
   object-fit: cover;
   background: var(--selection-photo);
 }
-.selection-use--logistics img, .selection-use--equipment img { object-fit: contain; }
+.selection-use--logistics img { object-fit: contain; }
 .selection-use--rigid img { object-position: center 56%; }
 .selection-use-copy {
   display: grid;
@@ -110,6 +110,7 @@
   border: 1px solid var(--selection-line);
   border-radius: 6px;
   overflow: hidden;
+  background: var(--surface);
 }
 .selection-material figure {
   position: relative;
@@ -128,7 +129,18 @@
 .selection-material-copy { display: grid; align-content: start; gap: 5px; padding: 12px; }
 .selection-material-copy h4 { font-size: 1.05rem; line-height: 1.35; overflow-wrap: anywhere; }
 .selection-material-copy p { color: var(--muted); font-size: .88rem; }
-.selection-sample { display: flex; align-items: center; gap: 5px; min-block-size: 44px; justify-self: start; }
+.label-selection .selection-sample {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-block-size: 44px;
+  padding: 6px 12px;
+  justify-self: start;
+  border-radius: 4px;
+  color: var(--cream);
+  background: var(--forest);
+}
+.label-selection .selection-sample:hover { background: var(--forest-hover); }
 .selection-extra { border-block-start: 1px solid var(--selection-line); margin-block-start: 14px; padding-block-start: 12px; }
 .selection-primary, .selection-secondary {
   display: inline-flex;
@@ -200,7 +212,7 @@
     padding: 7px 9px;
     text-align: center;
   }
-  .selection-use img { block-size: 60px; }
+  .selection-use img { block-size: clamp(78px, 23vw, 122px); }
   .selection-use-copy { padding: 8px; }
   .selection-material { min-block-size: 106px; }
 }

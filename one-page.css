@@ -164,3 +164,42 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Align the photograph-backed introductions and card grids to the same content edges. */
+.one-page { --entry-gutter: max(32px, calc((100% - 1180px) / 2)); }
+.unified-site .one-page > .brand-banner { padding-inline: 0; }
+.one-page .brand-banner > .section-intro,
+.one-page > .one-page-products,
+.one-page > :is(.one-page-panel, .one-request) > .wrap {
+  width: calc(100% - var(--entry-gutter) * 2);
+  max-inline-size: none;
+  margin-inline: auto;
+}
+.unified-site .one-page > .label-selection {
+  width: 100%;
+  padding-inline: var(--entry-gutter);
+  background: var(--surface);
+}
+.one-page-products { padding-block-start: clamp(26px, 4vw, 50px); }
+.one-page-products .finder-card, .one-page-news { background: var(--surface); }
+.one-page-products .finder-card > img, .one-page-products .finder-card figure img {
+  background: var(--product-photo);
+}
+.one-page .one-page-technical-layers > * { background: var(--surface); }
+@media (min-width: 761px) and (max-width: 1300px) {
+  .one-page { --entry-gutter: 64px; }
+}
+@media (max-width: 760px) {
+  .one-page { --entry-gutter: 16px; }
+}
+
+.unified-site .one-page-products .finder-actions a:first-child {
+  border-color: var(--control-line);
+  background: var(--surface);
+  color: var(--forest);
+}
+.unified-site .one-page-products .finder-actions a:last-child {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: var(--cream);
+}

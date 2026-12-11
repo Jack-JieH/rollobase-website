@@ -56,7 +56,7 @@ from publish_paths import publish_pages
 page_count = publish_pages(dist, os.environ['SITE_ORIGIN']) + priority_count
 from portuguese import add_portuguese
 page_count += add_portuguese(dist, os.environ['SITE_ORIGIN'])
-from search_discovery import apply_search_discovery
+from search_discovery import apply_search_discovery, update_buyer_page_dates
 apply_search_discovery(dist, os.environ['SITE_ORIGIN'])
 from news_library import apply_news_library
 page_count += apply_news_library(dist, os.environ['SITE_ORIGIN'])
@@ -68,9 +68,11 @@ from company_featured import add_company_featured
 add_company_featured(dist)
 from public_content import clean_public_content, publish_image_licenses
 clean_public_content(dist, os.environ['SITE_ORIGIN'])
-from label_selection import add_label_selection
+from label_selection import add_label_selection, add_mobile_sample_actions
 add_label_selection(dist)
 from one_page import add_one_page
 add_one_page(dist)
+add_mobile_sample_actions(dist)
+update_buyer_page_dates(dist, os.environ['SITE_ORIGIN'])
 page_count += publish_image_licenses(dist)
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])

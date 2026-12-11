@@ -25,7 +25,7 @@ if (modeButtons.length) {
 const faces = [...document.querySelectorAll('button[data-bopp-variant]')]
 if (faces.length) {
   const summary = document.querySelector('[data-selected-face]')
-  const inquiryLinks = [...document.querySelectorAll('main a[href]')].filter(link => {
+  const inquiryLinks = [...document.querySelectorAll('main a[href], .contact-sample')].filter(link => {
     return new URL(link.href).searchParams.get('material') === 'bopp'
   })
   const languageLinks = [...document.querySelectorAll('.language-picker a')]
