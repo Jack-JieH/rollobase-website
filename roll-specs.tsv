@@ -1,0 +1,56 @@
+category	model	face	basis	adhesive	liner	backing	width	use
+thermal	HS7260X	brightTop	72g/m²	water	whiteGlass	60	1535	scale
+thermal	HY7060X	brightThermal	70g/m²	water	whiteGlass	60	1535	scale
+thermal	MY6552	plainThermal	65g/m²	melt	yellowGlass	50	1535	takeout
+thermal	MY7052	plainThermal	70g/m²	melt	yellowGlass	50	1535	takeout
+thermal	MY7060	plainThermal	70g/m²	melt	whiteGlass	60	1535	takeout
+thermal	MY7062	plainThermal	70g/m²	melt	yellowGlass	60	1535	takeout
+thermal	SC7250	brightTop	72g/m²	melt	whiteGlass	50	1535	food
+thermal	SC7260	brightTop	72g/m²	melt	whiteGlass	60	1535	food
+thermal	SC7262	brightTop	72g/m²	melt	yellowGlass	60	1535	food
+thermal	SD6552	brightTop	65g/m²	melt	yellowGlass	50	1535	food
+thermal	SD7240	brightTop	72g/m²	melt	whiteGlass	40	1535	food
+thermal	SD7250	brightTop	72g/m²	melt	whiteGlass	50	1535	food
+thermal	SD7251	brightTop	72g/m²	melt	blueGlass	50	1535	food
+thermal	SD7260	brightTop	72g/m²	melt	whiteGlass	60	1535	food
+thermal	SD7262	brightTop	72g/m²	melt	yellowGlass	60	1535	food
+thermal	WD6540	top	65g/m²	melt	whiteGlass	40	1535	shipping
+thermal	WD6541	top	65g/m²	melt	blueGlass	40	1535	shipping
+thermal	WD7040	top	70g/m²	melt	whiteGlass	40	1535	shipping
+thermal	WD7041	top	70g/m²	melt	blueGlass	40	1535	shipping
+thermal	WD7050	top	70g/m²	melt	whiteGlass	50	1535	shipping
+thermal	WD7051	top	70g/m²	melt	blueGlass	50	1535	shipping
+thermal	WD7060	top	70g/m²	melt	whiteGlass	60	1535	shipping
+thermal	WD7061	top	70g/m²	melt	blueGlass	60	1535	shipping
+thermal	WD7062	top	70g/m²	melt	yellowGlass	60	1535	shipping
+thermal	WL7060	top	70g/m²	melt	whiteGlass	60	1535	shipping
+thermal	WL7061	top	70g/m²	melt	blueGlass	60	1535	shipping
+thermal	WY7060	plainThermal	70g/m²	melt	whiteGlass	60	1535	sorting
+thermal	WY7062	plainThermal	70g/m²	melt	yellowGlass	60	1535	sorting
+film	HP2356	bopp	50µm	water	whiteGlass	60	1535	bottle
+film	MH5790	synthetic	54µm	melt	whiteGlass	60	1535	goods
+film	HH5290	synthetic	54µm	water	whiteGlass	60	1535	promo
+film	DP2161	pearl	60µm	winter	whiteGlass	60	1535	wine
+film	MP3161	pearl	60µm	melt	whiteGlass	60	1535	cosmetic
+film	HP2361	pearl	60µm	water	whiteGlass	60	1535	cosmetic
+film	DH5730	synthetic	75µm	winter	whiteGlass	60	1535	frozen
+film	MH5735	synthetic	75µm	melt	whiteGlass	50	1535	pack
+film	MH5730	synthetic	75µm	melt	whiteGlass	60	1535	pack
+film	HH5230	synthetic	75µm	water	whiteGlass	60	1535	pack
+thermal-film	DF2020	cold	75µm	winter	whiteGlass	60	1535	chain
+thermal-film	MF9025	heat	75µm	melt	whiteGlass	50	1535	drinks
+thermal-film	MF9820	topFilm	75µm	melt	whiteGlass	60	1535	trace
+thermal-film	MF9020	heat	75µm	melt	whiteGlass	60	1535	drinks
+thermal-film	MF9030	topFilm	95µm	melt	whiteGlass	60	1535	industrial
+coated	HC2900	art	80g/m²	water	whiteGlass	60	1535	bottle
+coated	MC2799	art	80g/m²	melt	whiteGlass	60	1535	carton
+writing	HB7078	offset	70g/m²	water	cck	78	1535	office
+writing	HB2900	offset	70g/m²	water	whiteGlass	60	1535	price
+receipt	SY700	white	55/60/65g/m²				1530	retail
+receipt	SY800	white	62/65/70g/m²				1545/1620	retail
+protected	SC101	bright	72g/m²				1545/1620	retail
+protected	SD201	bright	65/72g/m²				1545/1620	retail
+protected	WD202	white	65/70/72g/m²				1545/1620	logistic
+protected	WL102	white	65/70/72g/m²				1545/1620	logistic
+glassine		colors	40/50/60g/m²				1535/1079/1016	retail
+cck		white	58/78g/m²				1545	tape

@@ -1,0 +1,57 @@
+/* Shared catalogue and specification views */
+.roll-index, .roll-detail, .roll-grid { color:#112d4a; min-width:0; overflow-wrap:anywhere }
+.roll-index { padding-block:clamp(30px,4vw,62px) }
+.roll-index h2, .roll-head h1 { margin:0; color:#123759; font-size:clamp(25px,2.3vw,36px); line-height:1.28 }
+.roll-tools { display:flex; gap:14px; align-items:end; background:#edf4fa; padding:18px; border-radius:8px; margin-block:20px 26px }
+.roll-tools label { display:grid; gap:7px; font-size:14px; font-weight:700; flex:1; min-width:0 }
+.roll-tools input,.roll-tools select,.roll-tools button { box-sizing:border-box; width:100%; min-width:0; height:46px; border:1px solid #aabed3; background:white; color:#143855; font:inherit; font-size:16px; border-radius:5px; padding:0 12px }
+.roll-tools button { width:auto; cursor:pointer; background:#1d568c; color:white; border:none; padding:0 20px }
+.roll-tools output { direction:ltr; min-width:64px; line-height:46px; font-weight:bold }
+.roll-grid { display:grid; gap:18px; grid-template-columns:repeat(3,minmax(0,1fr)); margin-block:20px }
+.roll-grid .roll-card { border:1px solid #c5d5e5; padding:0; background:white; border-radius:8px; overflow:hidden; align-self:start }
+.roll-card:hover,.roll-card:focus-within { border-color:#1d568c }
+.roll-card .roll-link { display:block; text-decoration:none; color:#173558 }
+.roll-link img,.roll-head img { display:block; width:100%; height:165px; background:#eef0f2; object-fit:contain; margin:0 }
+.roll-link img[src*=".jpg"],.roll-link img[src*="catalog-jumbo"] { object-fit:cover }
+.roll-link div { padding:18px }
+.roll-grid .roll-link h3 { display:flex; justify-content:space-between; margin:0; font-size:19px; line-height:1.35; color:#123759 }
+.roll-grid .roll-link p,.roll-head p { color:#425d79; font-size:14px; margin:9px 0 14px; line-height:1.6 }
+.roll-link strong,.roll-link span,.roll-back { color:#1d568c; font-weight:700 }
+.roll-grid ul { padding:0; margin:0; list-style:none }
+.roll-grid li a { display:block; font-size:14px; line-height:1.6; padding:12px 18px; border-top:1px solid #d7e2ea; color:#164f87 }
+.roll-grid li a:hover { background:#edf4fa }
+.roll-grid [hidden],.roll-index [hidden] { display:none!important }
+.roll-head { display:flex; justify-content:space-between; align-items:center; gap:20px; margin:24px 0 }
+.roll-head img { width:32%; border-radius:7px }
+.roll-detail .roll-table { width:100%; border-collapse:collapse; font-size:14px; line-height:1.5; color:#173558; table-layout:auto }
+.roll-table caption { text-align:start; font-size:20px; font-weight:bold; margin-bottom:16px }
+.roll-detail .roll-table :is(td,th) { text-align:start; padding:13px 8px; vertical-align:middle; border:0; border-bottom:1px solid #cddbe8; background:transparent; width:auto }
+.roll-detail .roll-table th { background:#194f83; color:white }
+.roll-table td:first-child { font-weight:bold; color:#124979 }
+.roll-table td>span { display:none }
+.roll-table tr:nth-child(even) { background:#f6f9fc }
+.roll-detail .roll-table tr:target,.category-links a[aria-current] { background:#d8eafe }
+.roll-detail .roll-table .button { font-size:13px; line-height:1.4; min-width:82px; padding:10px; text-align:center; color:#fff; background:#1d568c }
+.roll-table tr,#product-finder,#select-by-use { scroll-margin-top:110px }
+@media(max-width:1050px) {
+ .roll-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ .roll-detail .roll-table, .roll-table tbody, .roll-table tr, .roll-table caption { display:block }
+ .roll-table thead { display:none }
+ .roll-table tr { border:1px solid #c5d5e5; padding:10px 16px; border-radius:8px; margin-bottom:16px }
+ .roll-detail .roll-table td { display:grid; grid-template-columns:36% 1fr; gap:8px; padding:9px 0 }
+ .roll-table td>span { display:block; font-weight:600; color:#425d79 }
+ .roll-detail .roll-table td:last-child { display:block; border:0 }
+ .roll-detail .roll-table .button { display:block; width:100%; box-sizing:border-box; font-size:15px; min-height:44px }
+}
+@media(max-width:680px) {
+ .roll-tools { display:grid; grid-template-columns:auto 1fr; gap:10px; padding:14px }
+ .roll-tools label { grid-column:1/-1 }
+ .roll-tools output { justify-self:end }
+ .roll-grid { grid-template-columns:minmax(0,1fr); gap:14px }
+ .roll-grid .roll-link { display:grid; grid-template-columns:32% 1fr; align-items:stretch }
+ .roll-link img { height:100%; min-height:108px; max-height:188px }
+ .roll-link div { padding:13px }
+ .roll-grid .roll-link h3 { font-size:17px }
+ .roll-grid .roll-link p { font-size:13px; margin:6px 0; line-height:1.5 }
+ .roll-head img { height:110px }
+}

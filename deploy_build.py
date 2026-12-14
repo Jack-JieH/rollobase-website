@@ -75,4 +75,6 @@ add_one_page(dist)
 add_mobile_sample_actions(dist)
 update_buyer_page_dates(dist, os.environ['SITE_ORIGIN'])
 page_count += publish_image_licenses(dist)
+from roll_catalog import publish
+page_count += publish(dist, os.environ["SITE_ORIGIN"])
 print('Built', page_count, 'pages for', os.environ['SITE_ORIGIN'])

@@ -46,6 +46,8 @@ if (form) {
     if (whatsapp && dock) dock.href = whatsapp.href
   }
   const params = new URLSearchParams(location.search)
+  const previous = { woodfree: 'writing', bopp: 'film', 'synthetic-paper': 'film', 'release-paper': 'glassine' }
+  if (Object.hasOwn(previous, params.get('material'))) params.set('material', previous[params.get('material')])
   for (const select of form.querySelectorAll('select')) {
     const wanted = params.get(select.name)
     if ([...select.options].some(option => option.value === wanted)) select.value = wanted
@@ -53,7 +55,14 @@ if (form) {
   function update() {
     const material = form.elements.material.value
     const choice = form.elements.option
-    choice.disabled = material !== 'woodfree'
+    let available = false
+    for (const item of choice.options) {
+      if (!item.value) continue
+      item.hidden = item.disabled = item.dataset.group !== material
+      if (!item.disabled) available = true
+    }
+    if (choice.selectedOptions[0]?.disabled) choice.value = ''
+    choice.disabled = !available
     choice.parentElement.hidden = choice.disabled
     if (choice.disabled) choice.value = ''
     const summary = form.querySelector('.request-selection-summary')
@@ -62,13 +71,8 @@ if (form) {
       summary.textContent = choice.value ? choice.selectedOptions[0].textContent.trim() : ''
     }
 
-    for (const field of form.querySelectorAll('[data-bopp-field]')) {
-      field.disabled = material !== 'bopp'
-      field.parentElement.hidden = field.disabled
-    }
-
     const query = new URLSearchParams()
-    for (const key of ['material', 'mode', 'option', 'bopp_face', 'bopp_surface']) {
+    for (const key of ['material', 'mode', 'option']) {
       const field = form.elements[key]
       if (field && !field.disabled && field.value) query.set(key, field.value)
     }
@@ -101,4 +105,56 @@ if (form) {
     }
     setTimeout(()=>URL.revokeObjectURL(url),1000)
   })
+}
+
+const tools = document.querySelector('.roll-tools')
+if (tools) {
+  const search = tools.querySelector('input')
+  const use = tools.querySelector('select')
+  const categories = [...document.querySelectorAll('.roll-index [data-roll]')]
+  const normalize = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '')
+  const total = document.querySelectorAll('.roll-index li').length
+  function filterGrades() {
+    const terms = search.value.trim().split(/\s+/).map(normalize)
+    let count = 0
+    for (const card of categories) {
+      const title = card.querySelector('h3').textContent
+      const list = card.querySelector('ul')
+      let matches = 0
+      for (const item of list.children) {
+        const text = normalize(title + item.textContent)
+        item.hidden = !terms.every(term => text.includes(term)) || !item.textContent.endsWith(use.value)
+        if (!item.hidden) matches++
+      }
+      card.hidden = matches === 0
+      list.hidden = !search.value.trim() && !use.value
+      count += matches
+    }
+    tools.querySelector('output').textContent = count + ' / ' + total
+    document.querySelector('.roll-empty').hidden = count !== 0
+  }
+  tools.hidden = false
+  search.addEventListener('input', filterGrades)
+  use.addEventListener('change', filterGrades)
+  tools.querySelector('button').addEventListener('click', () => {
+    search.value = use.value = ''
+    filterGrades()
+    search.focus()
+  })
+  search.value = new URLSearchParams(location.search).get('q') || ''
+  filterGrades()
+}
+
+// When a search result targets a grade, carry it into the mobile sample shortcut too.
+const gradeTable = document.querySelector('.roll-table')
+if (gradeTable) {
+  const sampleLink = document.querySelector('.contact-sample')
+  const categoryHref = sampleLink?.href
+  function syncSample() {
+    const grade = document.getElementById(location.hash.slice(1))
+    if (sampleLink) sampleLink.href = grade && gradeTable.contains(grade) && grade.matches('tr')
+      ? grade.querySelector('a').href : categoryHref
+  }
+  syncSample()
+  window.addEventListener('hashchange', syncSample)
 }
