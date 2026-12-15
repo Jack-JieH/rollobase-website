@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit, urlencode
 
 from label_selection import HOMES, WOODFREE
-from one_page import company_and_guide_links
+from one_page import COMPANY, LANDING, build_landings, company_and_guide_links
 from news_library import (CATALOG, REQUEST, CODES, COLD, article_path, file_for,
                           alternatives, news_picker)
 
@@ -244,6 +244,7 @@ def publish(dist, origin):
             target = file_for(dist, urls[lang])
             target.parent.mkdir(exist_ok=True, parents=True)
             target.write_text(render_group(template, lang, g, paths, origin))
+    menus = build_landings(dist,origin,paths,COPY,metadata,photo,overview)
     targets = {file_for(dist, k): v for k,v in redirects.items()}
     by_file = {file_for(dist, p):p for p in [*HOMES.values(), *CATALOG.values(), *REQUEST.values(),
                                            *(url for urls in paths.values() for url in urls.values())]}
@@ -266,13 +267,11 @@ def publish(dist, origin):
                          f'<body><a href="{new}">{t["catalog"]}</a></body></html>')
             continue
         page = by_file.get(p, '')
-        if page in (CATALOG[lang], HOMES.get(lang, '-')):
+        if page == CATALOG[lang]:
             start = html.index('<section id="select-by-use"')
-            landing = 'class="brand-page one-page"' in html
-            end = html.index('<section id="solutions"',start) if landing else html.index('</main>',start)
-            html = html[:start] + finder(lang, paths) + html[end:]
-            heading = r'<h2 id="catalog-title">(.*?)</h2>' if landing else r'<h1[^>]*>(.*?)</h1>'
-            banner = re.search(heading + r'<p>(.*?)</p>', html, re.S)
+            html = html[:start] + finder(lang, paths) + html[html.index('</main>',start):]
+            html = re.sub(r'<div class="selection-catalog-actions">.*?</div>', '', html, flags=re.S)
+            banner = re.search(r'<h1[^>]*>(.*?)</h1><p>(.*?)</p>', html, re.S)
             title = banner[1]
             html = html[:banner.start(2)] + t['intro'] + html[banner.end(2):]
             url = origin + ('/' if page == '/index' else page)
@@ -294,14 +293,14 @@ def publish(dist, origin):
         html = re.sub(r'<article class="news-card".*?</article>',lambda m: '' if any(f'href="{k}"' in m[0] for k in redirects) else m[0],html,flags=re.S)
         html = update_links(html,lang,paths,redirects)
         html = clean_content(html,lang,paths,page,origin)
-        html = company_and_guide_links(html, lang)
+        html = company_and_guide_links(html, lang, menus[lang])
         html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=20261214-rolls"',html)
-        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=20261215"></head>')
+        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=multi1"><script defer src="/one-page.js?v=multi1"></script></head>')
         p.write_text(html)
     xml = re.sub(r'<url><loc>(.*?)</loc>.*?</url>',lambda m:'' if m[1].removeprefix(origin) in redirects else re.sub(
-        r'<lastmod>.*?</lastmod>','<lastmod>2026-12-14</lastmod>',m[0]),xml,flags=re.S)
-    additions = ''.join(f'<url><loc>{origin}{url}</loc><lastmod>2026-12-14</lastmod></url>'
-                        for urls in paths.values() for url in urls.values() if f'<loc>{origin}{url}</loc>' not in xml)
+        r'<lastmod>.*?</lastmod>','<lastmod>2026-12-15</lastmod>',m[0]),xml,flags=re.S)
+    additions = ''.join(f'<url><loc>{origin}{url}</loc><lastmod>2026-12-15</lastmod></url>'
+                        for urls in [*paths.values(),LANDING,COMPANY] for url in urls.values() if f'<loc>{origin}{url}</loc>' not in xml)
     sitemap.write_text(xml.replace('</urlset>',additions+'</urlset>'))
     (dist/'roll-catalog.css').write_bytes((ROOT/'roll-catalog.css').read_bytes())
     for lang in CATALOG:
@@ -309,9 +308,13 @@ def publish(dist, origin):
             output = file_for(dist,urls[lang]).read_text()
             if output.count('<tbody>') != 1 or output.count('aria-label="'+COPY[lang]['sample']+' · ') != len(GROUPS[g]):
                 raise ValueError((lang, g, 'incomplete model range'))
-        for view in {HOMES.get(lang,CATALOG[lang]),REQUEST[lang]}:
-            if file_for(dist,view).read_text().count('data-group="') != 53:
-                raise ValueError((lang,view,'incomplete request options'))
+        if file_for(dist,REQUEST[lang]).read_text().count('data-group="') != 53:
+            raise ValueError((lang,REQUEST[lang],'incomplete request options'))
+        home = file_for(dist,HOMES.get(lang,LANDING[lang])).read_text()
+        if home.count('class="rb-slide"') != 3 or home.count('<time datetime=') != 3 or 'id="inquiry"' in home:
+            raise ValueError((lang,'invalid homepage'))
+        if file_for(dist,CATALOG[lang]).read_text().count('data-roll="') != len(GROUPS):
+            raise ValueError((lang,'incomplete catalogue'))
     return len(set(dist.rglob('*.htm'))-previous)
 
 

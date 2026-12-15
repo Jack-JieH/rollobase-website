@@ -1,5 +1,5 @@
-"""Put the buyer journey on each localized landing page with deep links intact."""
-from html import escape, unescape
+"""Shared multilingual navigation, guide integration and homepage generation."""
+from html import escape
 import json
 from pathlib import Path
 import re
@@ -7,97 +7,82 @@ from shutil import copyfile
 from urllib.parse import urlsplit
 
 from brand_layout import add_coater_credit
-from label_selection import HERO, HOMES, WOODFREE
+from label_selection import HOMES
 from material_solution_pages import solution_path
-from material_trials import STYLES as TRIAL_STYLES, add_trial_guidance, landing_faq
-from news_library import CATALOG, HEADERS, REQUEST, NEWS_STYLESHEET, file_for, hub_path
-from one_page_blocks import company_section, news_section, solutions_section, technology_card
-from one_page_form import request_section
-from one_page_materials import comparison_section, materials_section
+from news_library import CATALOG, HEADERS, REQUEST, CODES, file_for, hub_path, alternatives, news_picker
+from one_page_blocks import NEWS_CARDS, technology_card
+from section_photos import COATER_PHOTO, FACTORY_PHOTO, ROLLS_PHOTO, photo_banner
 from site_design import ANCHOR, plain
-
 
 SOURCE = Path(__file__).parent
 COMPANY = {
     'es-419': '/empresa', 'en': '/about', 'zh-Hant': '/about-zh', 'zh-Hans': '/about-zh-cn',
     'ru': '/about-ru', 'ja': '/about-ja', 'pt-PT': '/pt/empresa.htm',
+    'ko': '/ko/about.htm', 'ur-PK': '/ur/about.htm', 'it': '/it/chi-siamo.htm', 'de': '/de/ueber-uns.htm',
 }
+LANDING = {lang: '/' if lang == 'es-419' else HOMES.get(lang, f'/{CODES[lang]}/index.htm') for lang in CATALOG}
 TECHNICAL = {
     'es-419': '/productos', 'en': '/products', 'zh-Hant': '/products-zh', 'zh-Hans': '/guide-zh-cn',
     'ru': '/products-ru', 'ja': '/products-ja', 'pt-PT': '/pt/guia-tecnico-materiais.htm',
 }
 ADDITIONAL_TECH_LABELS = {
-    'ko': '소재 기술', 'ur-PK': 'مواد کی تکنیکی معلومات', 'it': 'Tecnica dei materiali',
-    'de': 'Materialtechnik',
+    'ko': '소재 기술', 'ur-PK': 'مواد کی تکنیکی معلومات', 'it': 'Tecnica dei materiali', 'de': 'Materialtechnik',
+}
+TEXT = {
+    'zh-Hant': ('首頁','最新消息','熱門產品','上一張','下一張','暫停輪播','播放輪播'),
+    'zh-Hans': ('首页','最新消息','热门产品','上一张','下一张','暂停轮播','播放轮播'),
+    'es-419': ('Inicio','Últimas noticias','Productos destacados','Anterior','Siguiente','Pausar','Reproducir'),
+    'en': ('Home','Latest news','Popular products','Previous slide','Next slide','Pause','Play'),
+    'ru': ('Главная','Последние новости','Популярные товары','Назад','Далее','Пауза','Продолжить'),
+    'ja': ('ホーム','新着情報','人気製品','前へ','次へ','一時停止','再生'),
+    'pt-PT': ('Início','Últimas notícias','Produtos em destaque','Anterior','Seguinte','Pausar','Reproduzir'),
+    'ko': ('홈','새 소식','인기 제품','이전','다음','일시 정지','재생'),
+    'ur-PK': ('صفحہ اول','تازہ ترین خبریں','مقبول مصنوعات','پچھلی تصویر','اگلی تصویر','روکیں','چلائیں'),
+    'it': ('Home','Ultime notizie','Prodotti in evidenza','Precedente','Successiva','Pausa','Riproduci'),
+    'de': ('Startseite','Aktuelles','Beliebte Produkte','Vorheriges Bild','Nächstes Bild','Pause','Abspielen'),
 }
 NAV = re.compile(r'(<nav class="purchase-nav">|<nav>)(.*?)(</nav>)', re.S)
-MAIN = re.compile(r'<main class="brand-page">.*?</main>', re.S)
-SECTION_TAG = re.compile(r'</?section\b[^>]*>')
-CHOOSER = re.compile(r'<section\b[^>]*\bid="select-by-use"[^>]*>')
 HEADER = re.compile(r'<header class="purchase-header\b[^"]*".*?</header>', re.S)
-FINDER_STYLESHEET = '<link rel="stylesheet" href="/product-finder.css">'
-FINDER_SCRIPT = '<script defer src="/product-finder.js"></script>'
-ASSETS = (
-    NEWS_STYLESHEET +
-    '<link rel="stylesheet" href="/one-page.css?v=20261215-company">'
-    '<script defer src="/one-page.js?v=20261215-company"></script>'
-)
-
-
-def section_html(html, start):
-    depth = 0
-    for token in SECTION_TAG.finditer(html, start):
-        depth += -1 if token[0].startswith('</') else 1
-        if depth == 0:
-            return html[start:token.end()]
-    raise ValueError('Unclosed landing page section')
-
-
-def section_link(href, title):
-    return f'<a href="{escape(href, quote=True)}">{escape(title)}</a>'
-
-
-def update_header(html, navigation):
-    def update(match):
-        header = match[0].replace('class="purchase-header"', 'class="purchase-header one-page-header"', 1)
-        return NAV.sub(
-            lambda menu: menu[1] + navigation + ''.join(
-                link[0] for link in ANCHOR.finditer(menu[2]) if 'class="button purchase-quote"' in link[0]
-            ) + menu[3],
-            header,
-        )
-    return HEADER.sub(update, html, count=1)
-
-
 RELATED_GUIDES = re.compile(r'<div class="shared-tech"><h3>.*?</h3>(.*?)</div>', re.S)
+MAIN = re.compile(r'<main\b.*?</main>', re.S)
+NOTES = json.loads((SOURCE / 'section-banner-copy.json').read_text())
 
 
-def company_and_guide_links(html, lang):
-    """Apply to the finished site, including pages copied from product templates."""
-    home = HOMES.get(lang, CATALOG[lang])
-    company = ('/' if home == '/index' else home) + '#company'
-    tech = TECHNICAL.get(lang)
-    hub = hub_path(lang)
-    guide = section_link(hub, HEADERS[lang][0])
+def link(path, label, current=False):
+    selected = ' aria-current="page"' if current else ''
+    return f'<a href="{path}"{selected}>{escape(label)}</a>'
+
+
+def navigation(html, lang):
+    labels = {href: plain(title) for href, title in ANCHOR.findall(NAV.search(html)[2])}
+    return {
+        LANDING[lang]: TEXT[lang][0],
+        COMPANY[lang]: labels[COMPANY[lang] if lang in HOMES else '/about'].removesuffix(' (EN)'),
+        **{path: labels[path] for path in (CATALOG[lang],solution_path(lang),hub_path(lang),REQUEST[lang])},
+    }
+
+
+def company_and_guide_links(html, lang, menu):
+    home, company = LANDING[lang], COMPANY[lang]
+    tech, hub = TECHNICAL.get(lang), hub_path(lang)
+    guide = link(hub, menu[hub])
     sidebar = RELATED_GUIDES.search(html)
     related = [href for href, _ in ANCHOR.findall(sidebar[1])] if sidebar else []
-    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', html)
-    is_technical = canonical and urlsplit(canonical[1]).path in [tech, *related]
-
-    def menu_link(link):
-        if link[1] == tech:
-            return ''
-        if is_technical and link[1] == hub:
-            return f'<a href="{hub}" aria-current="page">{link[2]}</a>'
-        if lang not in COMPANY and link[1] == '/about':
-            return section_link(company, plain(link[2]).removesuffix(' (EN)'))
-        return link[0]
+    current = urlsplit(re.search(r'<link rel="canonical" href="([^"]+)"', html)[1]).path
+    is_technical = current in [tech, *related]
+    if is_technical or 'class="news-article' in html or current.startswith('/news'):
+        current = hub
+    elif 'class="site-main roll-detail"' in html:
+        current = CATALOG[lang]
+    elif current.startswith('/solutions/'):
+        current = solution_path(lang)
+    links = ''.join(link(url, title, url == current) for url, title in menu.items())
 
     def header(match):
         block = re.sub(r'<a\b(?=[^>]*class="brand")[^>]*>',
                        lambda m: re.sub(r'href="[^"]+"', f'href="{company}"', m[0]), match[0])
-        return NAV.sub(lambda m: m[1] + ANCHOR.sub(menu_link, m[2]) + m[3], block)
-
+        return NAV.sub(lambda m: m[1] + links + ''.join(
+            a[0] for a in ANCHOR.finditer(m[2]) if 'class="button purchase-quote"' in a[0]) + m[3], block)
     html = HEADER.sub(header, html, count=1)
     if sidebar:
         html = RELATED_GUIDES.sub(lambda m: f'<div class="shared-tech"><h3>{guide}</h3>{m[1]}</div>', html)
@@ -106,83 +91,109 @@ def company_and_guide_links(html, lang):
             lambda a: guide if a[1] == tech else a[0], m[0]), html, flags=re.S)
     if is_technical:
         html = re.sub(r'(<p class="crumb">.*?</a>)', lambda m: m[1] + ' / ' + guide, html, count=1)
-    return html
-
-
-def prepare_assets(html):
-    if '/product-finder.css' not in html:
-        html = html.replace('<link rel="stylesheet" href="/catalog-layout.css">', FINDER_STYLESHEET + '<link rel="stylesheet" href="/catalog-layout.css">', 1)
-    if '/product-finder.js' not in html:
-        html = html.replace('<script defer src="/purchase-layout.js', FINDER_SCRIPT + '<script defer src="/purchase-layout.js', 1)
-    html = re.sub(r'(/buyer\.js)(?:\?[^"]*)?"', r'\1?v=20261207-inline-request"', html, count=1)
-    return html.replace('</head>', ASSETS + TRIAL_STYLES + '</head>', 1)
+    if current == hub and 'class="news-grid"' in html:
+        html = html.replace('<div class="news-grid">','<div class="news-grid" id="technology">',1)
+    if lang not in HOMES:
+        html = re.sub(r'(<p class="crumb"><a href=")[^"]*"', rf'\g<1>{home}"', html)
+    return html.replace('href="#one-request"',f'href="{REQUEST[lang]}?mode=sample"')
 
 
 def add_one_page(dist):
-    for asset in ('one-page.css', 'one-page.js', 'material-trials.css'):
+    """Retain the build hook, but put technical content only in the guide library."""
+    for asset in ('one-page.css','one-page.js'):
         copyfile(SOURCE / asset, dist / asset)
-    section_copy = json.loads((SOURCE / 'section-banner-copy.json').read_text(encoding='utf-8'))
-
-    def page(route):
-        return file_for(dist, route).read_text(encoding='utf-8')
-
-    for lang, catalog_route in CATALOG.items():
-        landing = HOMES.get(lang, catalog_route)
-        entry = page(landing)
-        catalog = page(catalog_route)
-        about = page(COMPANY[lang]) if lang in COMPANY else None
-        tech = page(TECHNICAL[lang]) if lang in TECHNICAL else None
-        solution_route = solution_path(lang)
-        solutions = page(solution_route)
-        news_route = hub_path(lang)
-        news = page(news_route)
-        form_route = REQUEST[lang]
-        request = page(form_route)
-        woodfree = add_trial_guidance(dist, lang, catalog)
-        entry, faq = landing_faq(entry, lang)
-        nav = re.search(r'<nav class="purchase-nav">(.*?)</nav>', entry, re.S)[1]
-        labels = {unescape(href): plain(label) for href, label in ANCHOR.findall(nav)}
-        company_label = labels[COMPANY.get(lang, '/about')].removesuffix(' (EN)')
-        technology_label = labels.get(TECHNICAL.get(lang)) or ADDITIONAL_TECH_LABELS.get(lang)
-        links = (
-            ('#company', company_label), ('#product-finder', labels[catalog_route]),
-            ('#solutions', labels[solution_route]),
-            ('#news', labels[news_route]), ('#one-request', labels[form_route]),
-        )
-        navigation = ''.join(section_link(href, title) for href, title in links)
-        hero = HERO.search(entry)[0].replace(f'href="{catalog_route}#product-finder"', 'href="#product-finder"')
-        hero = hero.replace('<h1>', '<h2 id="catalog-title">').replace('</h1>', '</h2>')
-        chooser = CHOOSER.search(entry)
-        selector = section_html(entry, chooser.start())
-        selector = selector.replace(f'href="{catalog_route}#product-finder"', 'href="#product-finder"')
-        selector = selector.replace(f'href="{WOODFREE[lang]}#compare"', 'href="#compare"')
-        company = company_section(catalog, about, company_label)
-        # Share one featured guide across the hub and landing page, retaining the full article URL.
+    for lang in CATALOG:
+        path = file_for(dist, hub_path(lang))
+        news = path.read_text()
+        tech = file_for(dist,TECHNICAL[lang]).read_text() if lang in TECHNICAL else None
+        solutions = file_for(dist,solution_path(lang)).read_text()
+        guide = technology_card(tech, solutions, ADDITIONAL_TECH_LABELS.get(lang), TECHNICAL.get(lang))
+        related = RELATED_GUIDES.search(news)
+        if related:
+            guide = guide.replace('</article>', f'<div class="guide-topics">{related[1]}</div></article>')
         grid = '<div class="news-grid">'
         if news.count(grid) != 1:
-            raise ValueError(f'Missing guide grid: {news_route}')
-        guide = technology_card(tech, solutions, technology_label, TECHNICAL.get(lang))
+            raise ValueError(path)
         news = news.replace(grid, grid + guide, 1)
-        hub = add_coater_credit(news, section_copy[lang]['cropNote'])
-        related = RELATED_GUIDES.search(hub)
-        if related:
-            # On mobile the sidebar is hidden. Keep its links with the featured guide.
-            hub = hub.replace(guide, guide.replace('</article>', f'<div class="guide-topics">{related[1]}</div></article>'), 1)
-        file_for(dist, news_route).write_text(hub, encoding='utf-8')
-        full_products = (
-            '<div class="wrap one-page-products">'
-            + materials_section(catalog) + comparison_section(woodfree) + '</div>'
-        )
-        blocks = (
-            company, hero, selector, faq, full_products,
-            solutions_section(solutions, labels[solution_route], solution_route),
-            news_section(news, labels[news_route], news_route),
-            request_section(request, form_route),
-        )
-        main = f'<main class="brand-page one-page">{"".join(blocks)}</main>'
-        new, replacements = MAIN.subn(lambda _: main, entry, count=1)
-        if replacements != 1:
-            raise ValueError(f'Missing landing main: {landing}')
-        new = new.replace("if(matchMedia('(max-width:760px)').matches)document.querySelector('.category-menu').open=false;", '')
-        new = add_coater_credit(new, section_copy[lang]['cropNote'])
-        file_for(dist, landing).write_text(prepare_assets(update_header(new, navigation)), encoding='utf-8')
+        path.write_text(add_coater_credit(news, NOTES[lang]['cropNote']))
+
+
+def news_items(dist, lang):
+    items = []
+    for card in NEWS_CARDS.findall(file_for(dist, hub_path(lang)).read_text())[1:]:
+        path, title = ANCHOR.search(card).groups()
+        article = file_for(dist,path).read_text()
+        date = re.search(r'<time datetime="(\d{4}-\d{2}-\d{2})',article)
+        if not date or 'http-equiv="refresh"' in article:
+            continue
+        img = re.search(r'<img [^>]*src="([^"]+)"', card)[1]
+        items.append((date[1], f'<a href="{path}"><img src="{img}" alt="" loading="lazy">'
+                      f'<div><time datetime="{date[1]}">{date[1].replace("-",".")}</time><h3>{title}</h3></div></a>'))
+    if len(items) < 3:
+        raise ValueError((lang,'missing latest articles'))
+    return ''.join(item for _,item in sorted(items,key=lambda row:row[0],reverse=True)[:3])
+
+
+def homepage(dist,lang,menu,t,headline,featured):
+    home, news, popular, prev, nxt, pause, play = TEXT[lang]
+    company, catalog, hub = COMPANY[lang], CATALOG[lang], hub_path(lang)
+    slides = ''
+    for i,(photo,target,title,lead) in enumerate([
+        (FACTORY_PHOTO,company,'RolloBase',t['about']),
+        (ROLLS_PHOTO,catalog,headline,t['intro']),
+        (COATER_PHOTO,hub,menu[hub],HEADERS[lang][1]),
+    ]):
+        name,w,h = photo
+        priority = 'high' if i==0 else 'low'
+        state = '' if i==0 else ' inert aria-hidden="true"'
+        slides += f'''<div class="rb-slide"{state}><img src="/photos/{name}" width="{w}" height="{h}" alt="" fetchpriority="{priority}">
+<div class="wrap"><h{1 if not i else 2}>{escape(title)}</h{1 if not i else 2}><p>{escape(lead)}</p>
+<a href="{target}">{escape(menu[target])} <span aria-hidden="true">→</span></a></div></div>'''
+    def shelf(title,path,body,kind):
+        return f'''<section class="wrap rb-shelf"><div class="rb-heading"><h2>{title}</h2>
+<a href="{path}">{escape(menu[path])} <span aria-hidden="true">→</span></a></div>
+<div class="rb-{kind}">{body}</div></section>'''
+    return f'''<main class="rb-home">
+<section class="rb-show" aria-label="RolloBase">{slides}
+<div class="wrap rb-controls" hidden><button type="button" aria-label="{prev}">←</button>
+<span dir="ltr">01 / 03</span><button type="button" aria-label="{nxt}">→</button>
+<button type="button" aria-label="{pause}" data-play="{play}" data-pause="{pause}">Ⅱ</button></div></section>
+{shelf(news, hub, news_items(dist,lang),'news')}
+{shelf(popular,catalog,featured,'products')}</main>'''
+
+
+def build_landings(dist,origin,paths,copy,metadata,photo,overview):
+    menus = {}
+    headlines = json.loads((SOURCE / 'label-selection-copy.json').read_text())
+    for lang, route in CATALOG.items():
+        t = copy[lang]
+        template = file_for(dist,route).read_text()
+        menus[lang] = menu = navigation(template,lang)
+        headline = headlines['es' if lang=='es-419' else lang]['headline']
+        featured = ''.join(
+            f'<a href="{paths[g][lang]}"><img loading="lazy" src="{photo(g)}" alt="">'
+            f'<h3>{t[g]} <span aria-hidden="true">↗</span></h3><p>{overview(g)}</p></a>'
+            for g in ('thermal','coated','film','glassine'))
+        def make(html,urls,main,title,image):
+            html = MAIN.sub(lambda _:main,html,count=1)
+            html = re.sub(r'<link rel="alternate"[^>]*>|<p class="wrap rolls-photo-credit">.*?</p>', '',html,flags=re.S)
+            html = re.sub(r'<script [^>]*src="/(?:product-finder|label-selection|buyer)\.js[^"]*"></script>', '', html)
+            html = news_picker(html, urls, lang)
+            html = html.replace('</head>', alternatives(urls,origin) + '<link rel="stylesheet" href="/one-page.css?v=multi1"></head>')
+            return metadata(html,title+' | RolloBase',t['about'],origin+urls[lang],origin+'/photos/'+image)
+        if lang not in HOMES:
+            banner = photo_banner('company',f'<h1>{menu[COMPANY[lang]]}</h1><p>{t["about"]}</p>',FACTORY_PHOTO)
+            main = f'''<main class="rb-home">{banner}<section class="wrap rb-shelf"><p>{t["intro"]}</p>
+<div class="rb-heading"><h2>{TEXT[lang][2]}</h2>{link(route,menu[route])}</div>
+<div class="rb-products">{featured}</div></section></main>'''
+            file_for(dist,COMPANY[lang]).write_text(make(template,COMPANY,main,menu[COMPANY[lang]],FACTORY_PHOTO[0]))
+        else:
+            about = file_for(dist,COMPANY[lang])
+            markup = re.sub(r'<link rel="alternate"[^>]*>', '',about.read_text())
+            about.write_text(news_picker(markup,COMPANY,lang).replace('</head>',alternatives(COMPANY,origin)+'</head>'))
+        home = file_for(dist,HOMES.get(lang,LANDING[lang]))
+        entry = home.read_text() if lang in HOMES else template
+        main = homepage(dist,lang,menu,t,headline,featured)
+        html = make(entry, LANDING, main, headline, FACTORY_PHOTO[0])
+        home.write_text(add_coater_credit(html,NOTES[lang]['cropNote']))
+    return menus

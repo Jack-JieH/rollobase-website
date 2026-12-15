@@ -61,3 +61,28 @@
  .roll-grid .roll-link p { font-size:13px; margin:6px 0; line-height:1.5 }
  .roll-head img { height:110px }
 }
+
+/* Inner pages keep their original photos at roughly one third of the old height. */
+.unified-site .brand-banner.brand-banner--section:has(.section-banner-backdrop) .section-intro {
+  min-block-size:clamp(90px,8.33vw,130px); padding-block:14px; box-sizing:border-box
+}
+.unified-site .brand-banner.brand-banner--section .section-intro-copy { max-inline-size:min(83%,900px) }
+.unified-site .brand-banner.brand-banner--section .section-intro-copy :is(h1,h2) {
+  margin:0; font-size:clamp(23px,2.05vw,32px); line-height:1.24
+}
+.unified-site .brand-banner.brand-banner--section .section-intro-copy p {
+  margin:6px 0 0; font-size:15px; line-height:1.5; color:white
+}
+.brand-banner--section .section-banner-backdrop::after {
+  background:linear-gradient(var(--shade-direction),#102e4df0,#123c64c9 55%,#123c6455 88%,#123c6422)
+}
+.unified-site .purchase-header { position:sticky; inset-block-start:0; z-index:60 }
+@media(max-width:760px) {
+ .unified-site .brand-banner.brand-banner--section .section-intro-copy { max-inline-size:100% }
+ .unified-site .brand-banner.brand-banner--section .section-intro-copy p { font-size:14px }
+ .brand-banner--section .section-banner-backdrop::after { background:#0c3054b8 }
+}
+
+#technology, .brand-page [id] { scroll-margin-block-start:110px }
+.unified-site .purchase-mobile nav a { white-space:normal; overflow-wrap:anywhere }
+[dir=rtl] .rb-slide a span,[dir=rtl] .rb-heading a span { display:inline-block; transform:scaleX(-1) }

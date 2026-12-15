@@ -1,36 +1,68 @@
 (() => {
-  const section = document.getElementById('one-request');
-  const form = section.querySelector('#inquiry');
-  const title = section.querySelector('#one-request-title');
-  const presetFields = ['mode', 'material', 'option', 'bopp_face', 'bopp_surface'];
-
-  document.querySelector('.one-page-header')?.addEventListener('click', event => {
-    const menu = event.currentTarget.querySelector('.purchase-mobile');
-    if (menu && event.target.closest('nav a, a.brand')) menu.open = false;
+  const show = document.querySelector('.rb-show');
+  const nav = document.querySelector('.purchase-nav');
+  if (!nav) return;
+  const links = nav.querySelectorAll('a');
+  // Keep bookmarks to sections of the former scrolling homepage working.
+  function followBookmark() {
+    if (!show && !document.querySelector('.roll-index')) return;
+    const hash = location.hash.slice(1);
+    const index = new Map([['company',1],['featured-materials',1],['materials',2],
+      ['select-by-use',2],['product-finder',2],['compare',2],['solutions',3],
+      ['news',4],['technology',4],['one-request',5]]).get(hash);
+    if (!index || !links[index] || document.getElementById(hash)) return;
+    const target = new URL(links[index].href);
+    if (target.pathname === location.pathname) return;
+    if (index === 2 || index === 5) target.search = location.search;
+    if (index === 2) target.hash = 'product-finder';
+    if (hash === 'technology') target.hash = 'technology';
+    location.replace(target);
+  }
+  followBookmark();
+  window.addEventListener('hashchange', followBookmark);
+  if (!show) return;
+  const slides = [...show.querySelectorAll('.rb-slide')];
+  const controls = show.querySelector('.rb-controls');
+  const [previous,next,toggle] = controls.querySelectorAll('button');
+  const count = controls.querySelector('span');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !motion.matches, index = 0, timer, start;
+  function schedule() {
+    clearInterval(timer);
+    if (playing && !document.hidden) timer = setInterval(() => step(1), 6000);
+    toggle.textContent = playing ? 'Ⅱ' : '▶';
+    toggle.setAttribute('aria-label', playing ? toggle.dataset.pause : toggle.dataset.play);
+    count.setAttribute('aria-live', playing ? 'off' : 'polite');
+  }
+  function step(direction) {
+    index = (index + direction + slides.length) % slides.length;
+    slides.forEach((slide,i) => {
+      slide.inert = i !== index;
+      slide.setAttribute('aria-hidden', String(i !== index));
+    });
+    count.textContent = [index+1,slides.length].map(n => String(n).padStart(2,'0')).join(' / ');
+  }
+  function manual(delta) {
+    playing = false;
+    schedule();
+    step(delta);
+  }
+  previous.onclick = () => manual(-1);
+  next.onclick = () => manual(1);
+  toggle.onclick = () => { playing = !playing; schedule(); };
+  show.addEventListener('focusin', e => {
+    if (e.target.closest('.rb-slide')) { playing = false; schedule(); }
   });
-
-  document.addEventListener('click', event => {
-    if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-    const link = event.target.closest('a[href]');
-    if (!link) return;
-    const target = new URL(link.href);
-    const dockSample = link.classList.contains('contact-sample') && link.getAttribute('href') === '#one-request';
-    if (!dockSample && (target.origin !== location.origin || target.pathname !== section.dataset.requestPath)) return;
-    event.preventDefault();
-    if (!dockSample && target.searchParams.has('material')) {
-      for (const key of presetFields) {
-        const field = form.elements[key];
-        if (!field) continue;
-        const wanted = target.searchParams.get(key) ?? '';
-        if ([...field.options].some(option => option.value === wanted)) field.value = wanted;
-      }
-    } else if (dockSample || target.searchParams.has('mode')) {
-      const mode = dockSample ? 'sample' : target.searchParams.get('mode');
-      if ([...form.elements.mode.options].some(option => option.value === mode)) form.elements.mode.value = mode;
-    }
-    form.dispatchEvent(new Event('change', { bubbles: true }));
-    if (location.hash !== '#one-request') location.hash = 'one-request';
-    section.scrollIntoView({ block: 'start' });
-    title.focus({ preventScroll: true });
-  });
+  show.addEventListener('touchstart', e => { start = e.touches[0]; }, {passive:true});
+  show.addEventListener('touchend', e => {
+    if (!start) return;
+    const dx = start.clientX - e.changedTouches[0].clientX;
+    const dy = start.clientY - e.changedTouches[0].clientY;
+    if (Math.abs(dx) > Math.max(45,Math.abs(dy)*1.5)) manual(Math.sign(dx));
+    start = null;
+  }, {passive:true});
+  motion.addEventListener('change', () => { playing = !motion.matches; schedule(); });
+  document.addEventListener('visibilitychange',schedule);
+  controls.hidden = false;
+  schedule();
 })();
