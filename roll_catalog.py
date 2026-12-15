@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit, urlencode
 
 from label_selection import HOMES, WOODFREE
+from one_page import company_and_guide_links
 from news_library import (CATALOG, REQUEST, CODES, COLD, article_path, file_for,
                           alternatives, news_picker)
 
@@ -267,11 +268,14 @@ def publish(dist, origin):
         page = by_file.get(p, '')
         if page in (CATALOG[lang], HOMES.get(lang, '-')):
             start = html.index('<section id="select-by-use"')
-            end = html.index('<section id="company"',start) if 'class="brand-page one-page"' in html else html.index('</main>',start)
+            landing = 'class="brand-page one-page"' in html
+            end = html.index('<section id="solutions"',start) if landing else html.index('</main>',start)
             html = html[:start] + finder(lang, paths) + html[end:]
-            html = re.sub(r'(<h1[^>]*>.*?</h1><p>).*?</p>',lambda m:m[1]+t['intro']+'</p>',html, count=1,flags=re.S)
+            heading = r'<h2 id="catalog-title">(.*?)</h2>' if landing else r'<h1[^>]*>(.*?)</h1>'
+            banner = re.search(heading + r'<p>(.*?)</p>', html, re.S)
+            title = banner[1]
+            html = html[:banner.start(2)] + t['intro'] + html[banner.end(2):]
             url = origin + ('/' if page == '/index' else page)
-            title = re.search('<h1[^>]*>(.*?)</h1>',html)[1]
             html = metadata(html, title+' | RolloBase',t['intro'],url,origin+'/photos/catalog-jumbo-rolls.webp',
                             [(t[g],origin+urls[lang]) for g,urls in paths.items()])
             html = re.sub(r'<script [^>]*src="/(?:product-finder|label-selection)\.js[^"]*"></script>', '', html)
@@ -279,7 +283,7 @@ def publish(dist, origin):
                 html = html.replace('</head>','<script defer src="/buyer.js"></script></head>')
         html = re.sub(r'<details class="category-menu"[^>]*>.*?</details>(?=<div class="sidebar-contact"|</aside>|<div class="shared-tech")',
                       category_menu(lang,paths,page),html, flags=re.S)
-        html = re.sub(r'(<div class="footer-brand"><b>RolloBase</b><p>|<h2 id="company-title">.*?</h2><p>|<section class="brand-banner brand-banner--company[^>]*>.*?</h1><p>).*?</p>',
+        html = re.sub(r'(<div class="footer-brand"><b>RolloBase</b><p>|<h1 id="company-title">.*?</h1><p>|<section class="brand-banner brand-banner--company[^>]*>.*?</h1><p>).*?</p>',
                       lambda m: m[1]+t['about']+'</p>', html, flags=re.S)
         html = re.sub(r'(<section class="company-story"><p>).*?</p>', lambda m:m[1]+t['intro']+'</p>',html,flags=re.S)
         if 'id="inquiry"' in html:
@@ -290,8 +294,9 @@ def publish(dist, origin):
         html = re.sub(r'<article class="news-card".*?</article>',lambda m: '' if any(f'href="{k}"' in m[0] for k in redirects) else m[0],html,flags=re.S)
         html = update_links(html,lang,paths,redirects)
         html = clean_content(html,lang,paths,page,origin)
+        html = company_and_guide_links(html, lang)
         html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=20261214-rolls"',html)
-        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=20261214"></head>')
+        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=20261215"></head>')
         p.write_text(html)
     xml = re.sub(r'<url><loc>(.*?)</loc>.*?</url>',lambda m:'' if m[1].removeprefix(origin) in redirects else re.sub(
         r'<lastmod>.*?</lastmod>','<lastmod>2026-12-14</lastmod>',m[0]),xml,flags=re.S)

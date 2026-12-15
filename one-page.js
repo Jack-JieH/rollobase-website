@@ -4,8 +4,9 @@
   const title = section.querySelector('#one-request-title');
   const presetFields = ['mode', 'material', 'option', 'bopp_face', 'bopp_surface'];
 
-  document.querySelector('.one-page-header .purchase-mobile')?.addEventListener('click', event => {
-    if (event.target.closest('nav a')) event.currentTarget.open = false;
+  document.querySelector('.one-page-header')?.addEventListener('click', event => {
+    const menu = event.currentTarget.querySelector('.purchase-mobile');
+    if (menu && event.target.closest('nav a, a.brand')) menu.open = false;
   });
 
   document.addEventListener('click', event => {

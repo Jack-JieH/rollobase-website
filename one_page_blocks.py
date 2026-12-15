@@ -28,7 +28,6 @@ TECH_LEAD = re.compile(
     r'<h1>(.*?)</h1>(<p\b[^>]*>.*?</p>)',
     re.S,
 )
-TECH_LAYERS = re.compile(r'<section id="layers"><h2>.*?</h2><div class="grid">(.*?)</div></section>', re.S)
 NEWS_CARDS = re.compile(r'<article class="news-card">.*?</article>', re.S)
 NEWS_LEAD = re.compile(r'(<p class="news-lead">.*?</p>)', re.S)
 
@@ -102,7 +101,7 @@ def company_section(catalog_html, about_html_or_none, label):
         heading = escape(label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][0])}</p>'
         featured = more = ''
-    intro = banner_intro(title('company', heading) + lead + more, FACTORY_PHOTO)
+    intro = banner_intro(f'<h1 id="company-title">{heading}</h1>' + lead + more, FACTORY_PHOTO)
     materials = f'<div class="wrap">{featured}</div>' if featured else ''
     return (
         '<section id="company" class="one-page-panel one-page-company" aria-labelledby="company-title">'
@@ -122,40 +121,35 @@ def solutions_section(solution_html, label, solution_href):
     )
 
 
-def technology_section(technical_html_or_none, solution_html, tech_label, tech_href_or_none):
+def technology_card(technical_html_or_none, solution_html, tech_label, target):
     lang = LANG.search(solution_html)[1]
     if technical_html_or_none:
         heading, lead = TECH_LEAD.search(technical_html_or_none).groups()
-        layers_match = TECH_LAYERS.search(technical_html_or_none)
-        layers = f'<div class="one-page-card-grid one-page-technical-layers">{layers_match[1]}</div>' if layers_match else ''
-        more = action(tech_href_or_none, MORE[lang][2])
     else:
         heading = escape(tech_label)
         lead = f'<p>{escape(LOCAL_SUMMARIES[lang][1])}</p>'
-        layers = ''
-        target = tech_href_or_none or re.search(r'href="([^"]+/pressure-sensitive-labelstock\.htm)"', solution_html)[1]
-        more = action(target, MORE[lang][2])
-    intro = banner_intro(title('technology', heading) + lead + more, COATER_PHOTO, lazy=True)
-    details = f'<div class="wrap">{layers}</div>' if layers else ''
+        target = re.search(r'href="([^"]+/pressure-sensitive-labelstock\.htm)"', solution_html)[1]
+    file, width, height = COATER_PHOTO
     return (
-        '<section id="technology" class="one-page-panel one-page-technology" aria-labelledby="technology-title">'
-        f'<div class="brand-banner brand-banner--technical brand-banner--section">{intro}</div>'
-        f'{details}</section>'
+        '<article class="news-card">'
+        f'<img class="news-cover" src="/photos/{file}" width="{width}" height="{height}" '
+        'alt="" loading="lazy" decoding="async">'
+        f'<h2><a href="{target}">{heading}</a></h2>{lead}</article>'
     )
 
 
 def news_section(news_html, label, hub_href):
     lang = LANG.search(news_html)[1]
-    cards = NEWS_CARDS.findall(news_html)[:3]
-    if len(cards) != 3:
-        raise ValueError(f'{hub_href}: expected three news cards for the home page')
+    cards = NEWS_CARDS.findall(news_html)[:4]
+    if len(cards) != 4:
+        raise ValueError(f'{hub_href}: expected a technical guide and three news cards')
     feature = subsection_cards(cards[0])
     briefs = ''.join(re.sub(r'<p>[^<]*</p>(?=</article>)', '', card) for card in cards[1:])
     lead = NEWS_LEAD.search(news_html)
     return fragment(
         'news', f'{title("news", escape(label))}{lead[1] if lead else ""}', NEWS_PHOTO,
         '<div class="one-page-news-cards">'
-        f'<div class="one-page-news-feature">{feature}</div>'
+        f'<div id="technology" class="one-page-news-feature">{feature}</div>'
         f'<div class="one-page-news-briefs">{subsection_cards(briefs)}</div></div>'
         f'{action(hub_href, MORE[lang][3])}',
     )

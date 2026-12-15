@@ -1,3 +1,9 @@
+.shared-tech h3 a { font: inherit; color: inherit; padding: 0 }
+.guide-topics { display: none }
+@media (max-width: 760px) {
+  .guide-topics { display: grid; margin-block-start: 12px }
+  .guide-topics a { padding: 12px 0; border-top: 1px solid var(--line); color: var(--forest); font-weight: 650 }
+}
 /* Shared catalogue and specification views */
 .roll-index, .roll-detail, .roll-grid { color:#112d4a; min-width:0; overflow-wrap:anywhere }
 .roll-index { padding-block:clamp(30px,4vw,62px) }
