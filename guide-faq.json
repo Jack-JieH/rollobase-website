@@ -1,0 +1,739 @@
+{
+  "zh-Hant": {
+    "title": "選材常見問題",
+    "groups": [
+      "不乾膠材料",
+      "感壓膠",
+      "離型底紙"
+    ],
+    "articles": "技術文章",
+    "items": [
+      [
+        "要印物流面單，訂母卷還是成品標籤？",
+        "母卷是供印刷廠分切、印刷與模切的原料。若要直接裝進桌上型條碼機，請先確認標籤尺寸、間距、紙管內徑和最大卷徑，再向加工廠訂成品卷。"
+      ],
+      [
+        "同樣是 70 g/m² 書寫紙，換底紙會影響加工嗎？",
+        "HB7078 搭配 78 g/m² 的 CCK 底紙，HB2900 則用 60 g/m² 白格拉辛。面材決定印刷表現，膠層影響貼合，換底紙還要重新檢查刀痕、排廢和出標。"
+      ],
+      [
+        "熱敏紙和銅版紙能用同一台條碼機嗎？",
+        "先查機器是否支援熱轉印。直熱模式靠熱敏面材顯色，無需碳帶。若改用銅版紙印條碼，需搭配熱轉印模式與合適的碳帶，再試印、擦拭並掃碼。"
+      ],
+      [
+        "新母卷上機前，怎樣試料才有比較依據？",
+        "保留上一批合格樣張。用同一台設備、速度和印刷設定試跑新料，比對印字、條碼和模切結果，再貼到實際包裝上觀察。把批號與調整過的參數記在樣張旁。"
+      ],
+      [
+        "同樣的面材，為什麼每平方米報價不同？",
+        "先對齊面材克重、膠種、底紙、幅寬和訂購量。若要分切成多種寬度，請附上各寬度的用量，把切邊損耗也算進每千張合格標籤的成本。"
+      ],
+      [
+        "剛貼上很黏，為什麼過一晚標籤卻滑動？",
+        "剛壓上時的黏性叫初黏。受力後能維持多久，要看持黏。先在包裝上標記標籤邊線，依實際堆疊和溫度放置，再看位置有沒有偏移。"
+      ],
+      [
+        "瓶身和紙箱都用銅版紙，該配水膠還是熱熔膠？",
+        "可用水膠款 HC2900 試瓶身，熱熔膠款 MC2799 試外箱。兩款都是 80 g/m² 銅版紙。打樣時請帶實際瓶器或紙箱，表面塗層、粗糙度都會影響貼合。"
+      ],
+      [
+        "冷凍包裝要在入庫前貼，還是出庫後貼？",
+        "兩種都要看貼標當下的表面溫度。常溫貼好再冷凍，與直接貼在結霜包裝上，條件差很多。可先索取 DH5730 試貼，記錄有無凝露，再按實際冷凍與回溫流程檢查。"
+      ],
+      [
+        "整張標籤脫落，怎麼查原因？",
+        "把同批標籤分別貼在原包裝和清潔乾燥的對照面上，保持壓力一致。檢查粉塵、油污與水氣，再看殘膠留在包裝上還是標籤背面，拍照留樣。"
+      ],
+      [
+        "小瓶身的標籤只有兩端翹起，怎麼改善？",
+        "用同一種材料，在相同瓶徑上比較原尺寸和較短的標籤。若短版較平整，再評估面材柔軟度、貼標方向與邊緣壓合，並在溫濕度變化後複查。"
+      ],
+      [
+        "換批後怎麼確認黏性一致？",
+        "新舊批次用同一被貼物、壓合方式與靜置時間，分開記錄初黏、受力滑移和剝離表現。比較剝離數值時，試條寬度、角度和速度也要相同。"
+      ],
+      [
+        "底紙換薄，模切設定可以照舊嗎？",
+        "WD7040 和 WD7060 都用 70 g/m² 熱敏面材，白格拉辛底紙分別是 40 和 60 g/m²。先用短卷檢查是否切穿或傷到底紙，再確認排廢和收卷是否平穩。"
+      ],
+      [
+        "底紙越容易撕開，貼標機出標就越順嗎？",
+        "離型力是將帶膠面材與底紙分開所需的力。太低可能提早掉標，太高則可能讓標籤跟著底紙走。請用實際出標速度和剝離板角度試跑。"
+      ],
+      [
+        "排廢時標籤被帶起，先看底紙還是刀線？",
+        "先留一段未排廢樣張，檢查面材與膠層是否切斷、底紙是否受傷。再固定速度，一次只調一項排廢角度或張力，記下哪個位置開始帶標。"
+      ]
+    ]
+  },
+  "zh-Hans": {
+    "title": "选材常见问题",
+    "groups": [
+      "不干胶材料",
+      "压敏胶",
+      "离型底纸"
+    ],
+    "articles": "技术文章",
+    "items": [
+      [
+        "印快递面单，订母卷还是成品标签？",
+        "母卷供印刷厂分切、印刷和模切。如果要直接装进桌面条码打印机，请先核对标签尺寸、间距、纸芯内径和最大卷径，再向加工厂订成品卷。"
+      ],
+      [
+        "同样是 70 g/m² 书写纸，换底纸会影响加工吗？",
+        "HB7078 配 78 g/m² 的 CCK 底纸，HB2900 配 60 g/m² 白格拉辛。面材影响印刷，胶层影响贴合。换底纸后还要重新检查刀痕、排废和出标。"
+      ],
+      [
+        "热敏纸和铜版纸能用同一台条码打印机吗？",
+        "先查设备是否支持热转印。直热模式靠热敏面材显色，无需碳带。换用铜版纸打印条码时，需要热转印模式和匹配的碳带，再做试印、擦拭和扫码测试。"
+      ],
+      [
+        "新母卷上机前，怎样试料才有比较依据？",
+        "留好上批合格样张。用同一台设备、速度和打印设置试跑新料，比较印字、条码和模切效果，再贴到实际包装上观察。记下批号和调整过的参数。"
+      ],
+      [
+        "同样的面材，为什么每平方米报价不同？",
+        "先核对面材克重、胶种、底纸、幅宽和订购量。需要多种分切宽度时，请列出每种宽度的用量，将切边损耗计入每千枚合格标签的成本。"
+      ],
+      [
+        "刚贴上很黏，为什么过一晚标签却滑动了？",
+        "刚压上时看初粘，受力后能保持多久看持粘。先在包装上标记标签边线，按实际堆放方式和温度放置，再看位置是否偏移。"
+      ],
+      [
+        "瓶身和纸箱都用铜版纸，该配水胶还是热熔胶？",
+        "可用水胶款 HC2900 试瓶身，用热熔胶款 MC2799 试外箱。两款面材都是 80 g/m² 铜版纸。请用实际包装试贴，表面涂层和粗糙度都会影响粘贴效果。"
+      ],
+      [
+        "冷冻包装在入库前贴标和出库后贴标有什么区别？",
+        "要看贴标时包装的表面温度。常温贴好再冷冻，与直接贴在结霜包装上差别很大。可先用 DH5730 试贴，记录凝露情况，按实际冷冻和回温流程检查。"
+      ],
+      [
+        "整张标签脱落，怎么排查？",
+        "将同批标签分别贴在原包装和清洁干燥的对照面上，保持压力一致。检查粉尘、油污与水汽，再看残胶留在包装上还是标签背面，拍照留样。"
+      ],
+      [
+        "小瓶身标签只有两端翘起，怎么改善？",
+        "用同种材料在相同瓶径上比较原尺寸和较短的标签。若短版更平整，再评估面材柔软度、贴标方向和边缘压合，并在温湿度变化后复查。"
+      ],
+      [
+        "换批后怎么确认粘性一致？",
+        "新旧批次使用同一被贴物、压合方式和静置时间，分别记录初粘、受力滑移和剥离表现。比较剥离值时，试条宽度、角度和速度也要相同。"
+      ],
+      [
+        "底纸换薄，模切设置可以照旧吗？",
+        "WD7040 和 WD7060 都用 70 g/m² 热敏面材，白格拉辛底纸分别为 40 和 60 g/m²。先用短卷检查底纸刀痕，再确认排废和收卷是否平稳。"
+      ],
+      [
+        "底纸越容易撕开，贴标机出标就越顺吗？",
+        "离型力是把带胶面材和底纸分开所需的力。太低可能提前掉标，太高则可能让标签跟着底纸走。请按实际出标速度和剥离板角度试机。"
+      ],
+      [
+        "排废时标签被带起，先看底纸还是刀线？",
+        "先留一段未排废样张，检查面材和胶层是否切断、底纸是否受损。固定速度，每次只调排废角度或张力中的一项，记下从哪里开始带标。"
+      ]
+    ]
+  },
+  "en": {
+    "title": "Material selection FAQ",
+    "groups": [
+      "Labelstock",
+      "Adhesives",
+      "Release liners"
+    ],
+    "articles": "Technical articles",
+    "items": [
+      [
+        "Do I need a jumbo roll or finished shipping labels?",
+        "Converters slit and die-cut jumbo rolls. For a desktop printer, order finished rolls to match the label size, gap, core inside diameter and maximum roll diameter."
+      ],
+      [
+        "Can I change the liner under the same 70 g/m² paper?",
+        "HB7078 uses 78 g/m² CCK and HB2900 uses 60 g/m² white glassine. Even if print and adhesion look the same, check die marks, waste stripping and dispensing again."
+      ],
+      [
+        "Can one printer handle direct thermal and coated paper?",
+        "Check for thermal transfer mode. Direct thermal stock develops an image without a ribbon. For coated paper, fit a compatible ribbon, print a few barcodes, rub them and scan again."
+      ],
+      [
+        "How should we qualify a new roll?",
+        "Run it alongside an approved sample using the same settings. Compare print, barcode scans and die cuts, then apply labels to the actual pack. Record lot numbers and adjustments."
+      ],
+      [
+        "Why do quotes for the same face paper differ?",
+        "Match basis weight, adhesive, liner, width and order size. Give quantities for each slit width and include trim loss in the cost per thousand usable labels."
+      ],
+      [
+        "Why does a label stick at first but slide overnight?",
+        "Initial tack and holding power measure different things. Mark the label edge and check for movement under actual stacking loads and storage temperatures."
+      ],
+      [
+        "Which coated paper should I try on bottles and cartons?",
+        "Try water-based HC2900 on bottles and hot-melt MC2799 on cartons. Both have an 80 g/m² face. Test actual packs since coatings and roughness affect contact."
+      ],
+      [
+        "Does it matter when I apply freezer labels?",
+        "Measure the pack surface at application. Labelling before freezing differs from labelling a frosty pack. Trial DH5730 through your freeze and thaw cycle, noting condensation."
+      ],
+      [
+        "What if the whole label falls off?",
+        "Compare the original pack with a clean, dry control using equal pressure. Check for dust, oil and moisture. Photograph which surface retains the adhesive."
+      ],
+      [
+        "How can I stop the ends lifting on small bottles?",
+        "Try a shorter label on the same bottle. If it lies flatter, compare face flexibility, application direction and edge pressure. Recheck after humidity and temperature changes."
+      ],
+      [
+        "How do I compare adhesive performance between lots?",
+        "Keep the substrate, pressure and dwell time constant. Record tack, slip under load and peel separately. Match strip width, angle and speed for peel tests."
+      ],
+      [
+        "Can I keep the die settings with a lighter liner?",
+        "WD7040 and WD7060 use 70 g/m² thermal faces with 40 and 60 g/m² white glassine respectively. Check a short run for liner cuts, stripping and rewind quality."
+      ],
+      [
+        "Is easier release always better?",
+        "Release force separates the adhesive face from its liner. Too little can cause premature dispensing. Too much can carry the label around the peel plate. Test at line speed and the actual peel angle."
+      ],
+      [
+        "Why do labels lift with the waste matrix?",
+        "Save a sample before stripping. Check that the cut passes through the face and adhesive without damaging the liner. Hold speed steady and change stripping angle or tension separately."
+      ]
+    ]
+  },
+  "es-419": {
+    "title": "Preguntas sobre materiales",
+    "groups": [
+      "Autoadhesivos",
+      "Adhesivos",
+      "Soportes siliconados"
+    ],
+    "articles": "Artículos técnicos",
+    "items": [
+      [
+        "¿Necesito una bobina madre o etiquetas de envío terminadas?",
+        "La bobina madre pasa por corte y troquelado. Para una impresora de escritorio, pide rollos terminados e indica las medidas, la separación, el diámetro interior del núcleo y el diámetro máximo del rollo."
+      ],
+      [
+        "¿Cambia el proceso si solo cambio el soporte del papel de 70 g/m²?",
+        "HB7078 lleva CCK de 78 g/m² y HB2900, glassine blanco de 60 g/m². Aunque la impresión y la adhesión sean iguales, revisa las marcas del troquel, el retiro del sobrante y el dispensado."
+      ],
+      [
+        "¿Puedo imprimir papel térmico y estucado en el mismo equipo?",
+        "Comprueba si admite transferencia térmica. El térmico directo no usa cinta. Para el estucado, coloca una cinta compatible, imprime unos códigos, frótalos y vuelve a escanearlos."
+      ],
+      [
+        "¿Cómo pruebo una bobina nueva?",
+        "Usa los mismos ajustes que con la muestra aprobada. Compara impresión, lectura de códigos y troquelado. Aplica las etiquetas al envase real y anota el lote y los ajustes."
+      ],
+      [
+        "¿Por qué cambia el precio si el frontal es el mismo?",
+        "Compara gramaje, adhesivo, soporte, ancho y volumen. Indica la cantidad por ancho de corte e incluye el desperdicio al calcular el costo por mil etiquetas útiles."
+      ],
+      [
+        "¿Por qué la etiqueta se pega al principio y luego se desliza?",
+        "El agarre inicial y la resistencia al deslizamiento son distintos. Marca el borde y comprueba si se mueve con la carga y temperatura reales de almacenamiento."
+      ],
+      [
+        "¿Qué papel estucado pruebo en botellas y cajas?",
+        "Prueba HC2900 con adhesivo base agua en botellas y MC2799 con adhesivo termofusible en cajas. Ambos llevan frontal de 80 g/m². Comprueba el efecto del acabado y la rugosidad del envase."
+      ],
+      [
+        "¿Conviene etiquetar antes o después de congelar?",
+        "Mide la temperatura de la superficie al aplicar. Una caja a temperatura ambiente y otra con escarcha requieren pruebas distintas. Ensaya DH5730 durante la congelación y descongelación y registra la condensación."
+      ],
+      [
+        "¿Qué hago si se desprende toda la etiqueta?",
+        "Con la misma presión, compara el envase original con otro limpio y seco. Busca polvo, grasa o humedad. Fotografía en qué superficie queda el adhesivo."
+      ],
+      [
+        "¿Cómo evito que se levanten los extremos en botellas pequeñas?",
+        "Prueba una etiqueta más corta en la misma botella. Si se adapta mejor, revisa flexibilidad, sentido de aplicación y presión en los bordes. Repite al cambiar la humedad y la temperatura."
+      ],
+      [
+        "¿Cómo comparo dos lotes de adhesivo?",
+        "Mantén la misma superficie, presión y tiempo de reposo. Registra agarre inicial, deslizamiento bajo carga y fuerza de despegue. Usa el mismo ancho, ángulo y velocidad de ensayo."
+      ],
+      [
+        "¿Puedo mantener el ajuste del troquel al reducir el gramaje del soporte?",
+        "WD7040 y WD7060 llevan frontal térmico de 70 g/m² y glassine blanco de 40 y 60 g/m² respectivamente. Haz una tirada corta y revisa cortes en el soporte, desmallado y rebobinado."
+      ],
+      [
+        "¿Es mejor que la etiqueta se desprenda con facilidad?",
+        "Una fuerza de liberación baja puede soltar la etiqueta antes de tiempo. Si es alta, la etiqueta puede seguir al soporte. Prueba con la velocidad y el ángulo de dispensado reales."
+      ],
+      [
+        "¿Por qué se levantan las etiquetas al retirar la matriz?",
+        "Guarda una muestra antes del desmallado. Revisa que el troquel corte frontal y adhesivo sin dañar el soporte. A velocidad constante, cambia por separado ángulo y tensión."
+      ]
+    ]
+  },
+  "pt-PT": {
+    "title": "Perguntas sobre materiais",
+    "groups": [
+      "Autoadesivos",
+      "Adesivos",
+      "Suportes siliconados"
+    ],
+    "articles": "Artigos técnicos",
+    "items": [
+      [
+        "Preciso de uma bobina-mãe ou de etiquetas de expedição acabadas?",
+        "A bobina-mãe passa por corte longitudinal e recorte com cortante. Para uma impressora de secretária, peça rolos acabados e indique formato, intervalo, diâmetro interior do mandril e diâmetro máximo do rolo."
+      ],
+      [
+        "O que muda se trocar apenas o suporte do papel de 70 g/m²?",
+        "O HB7078 usa CCK de 78 g/m² e o HB2900, glassine branco de 60 g/m². Mesmo com impressão e aderência semelhantes, reveja as marcas do cortante, a remoção da matriz e a dispensação."
+      ],
+      [
+        "A mesma impressora aceita papel térmico e couché?",
+        "Confirme se dispõe de transferência térmica. O térmico direto dispensa fita. Para o couché, coloque uma fita compatível, imprima códigos, esfregue e volte a ler."
+      ],
+      [
+        "Como testar uma nova bobina?",
+        "Repita as regulações da amostra aprovada. Compare impressão, leitura dos códigos e corte. Aplique na embalagem real e anote o lote e os ajustes."
+      ],
+      [
+        "Porque variam os preços para o mesmo frontal?",
+        "Compare gramagem, adesivo, suporte, largura e quantidade. Indique o volume por largura de corte e inclua as aparas no custo por mil etiquetas utilizáveis."
+      ],
+      [
+        "Porque adere logo mas desliza durante a noite?",
+        "A aderência inicial difere da resistência ao deslizamento. Marque a margem da etiqueta e verifique se mudou de posição com a carga e a temperatura reais."
+      ],
+      [
+        "Que papel couché devo testar em garrafas e caixas?",
+        "Experimente HC2900 com adesivo aquoso em garrafas e MC2799 com adesivo termofusível em caixas. Ambos usam frontal de 80 g/m². Teste o acabamento e a rugosidade da embalagem real."
+      ],
+      [
+        "Faz diferença etiquetar antes ou depois da congelação?",
+        "Meça a temperatura da superfície na aplicação. Uma embalagem à temperatura ambiente difere de outra com gelo. Teste DH5730 no ciclo de congelação e descongelação e registe a condensação."
+      ],
+      [
+        "Como analisar o desprendimento total da etiqueta?",
+        "Compare a embalagem original com outra limpa e seca, mantendo a pressão. Procure poeiras, gordura e humidade. Fotografe a superfície onde ficou o adesivo."
+      ],
+      [
+        "Como evitar pontas levantadas em frascos pequenos?",
+        "Experimente uma etiqueta mais curta no mesmo frasco. Se assentar melhor, avalie a flexibilidade, o sentido de aplicação e a pressão nas pontas. Repita após variações de humidade e temperatura."
+      ],
+      [
+        "Como comparar o adesivo de dois lotes?",
+        "Mantenha a superfície, a pressão e o tempo de repouso. Registe aderência inicial, deslizamento sob carga e força de descolamento. Use a mesma largura de tira, ângulo e velocidade."
+      ],
+      [
+        "Posso manter a regulação do cortante com suporte mais leve?",
+        "WD7040 e WD7060 têm frontal térmico de 70 g/m² e glassine branco de 40 e 60 g/m², respetivamente. Verifique numa tiragem curta o suporte, a remoção da matriz e a rebobinagem."
+      ],
+      [
+        "Quanto mais fácil for separar a etiqueta, melhor?",
+        "Uma força de libertação baixa pode soltar a etiqueta cedo demais. Se for alta, a etiqueta pode acompanhar o suporte. Teste à velocidade e ao ângulo reais de aplicação."
+      ],
+      [
+        "Porque saem etiquetas com a matriz de desperdício?",
+        "Guarde uma amostra antes de retirar a matriz. Confirme o corte do frontal e do adesivo sem ferir o suporte. Mantenha a velocidade e varie o ângulo e a tensão em separado."
+      ]
+    ]
+  },
+  "ja": {
+    "title": "材料選びのよくある質問",
+    "groups": [
+      "粘着原反",
+      "粘着剤",
+      "剥離紙"
+    ],
+    "articles": "技術記事",
+    "items": [
+      [
+        "配送ラベルには原反と加工済みロールのどちらを注文しますか？",
+        "原反は加工会社がスリットや型抜きを行う材料です。卓上プリンター用にはラベル寸法、間隔、紙管内径、最大外径を確認し、加工済みロールを手配します。"
+      ],
+      [
+        "同じ 70 g/m² の上質紙でも剥離紙を替えると加工に影響しますか？",
+        "HB7078 は 78 g/m² の CCK、HB2900 は 60 g/m² の白グラシンです。印字と接着に問題がなくても、刃跡、カス上げ、ラベルの繰り出しを再確認します。"
+      ],
+      [
+        "感熱紙とコート紙は同じプリンターで使えますか？",
+        "熱転写モードの有無を確認します。直接感熱方式ではリボンは不要です。コート紙は対応する熱転写リボンで印字し、こすった後もバーコードを読めるか試します。"
+      ],
+      [
+        "原反の切り替え時に何を比較しますか？",
+        "前回の合格品と同じ条件で印字、バーコードの読み取り、型抜きを比較し、実際の容器に貼ります。ロット番号と変更した設定を記録します。"
+      ],
+      [
+        "表面基材が同じでも単価が違うのはなぜですか？",
+        "坪量、粘着剤、剥離紙、幅、数量をそろえて比較します。スリット幅ごとの必要量を伝え、端材ロスも含めて良品千枚当たりの費用を計算します。"
+      ],
+      [
+        "貼った直後は強く付くのに翌日ずれるのはなぜですか？",
+        "初期粘着力と保持力は別の特性です。端の位置に印を付け、実際の保管温度と積載荷重でずれを確認します。"
+      ],
+      [
+        "ボトルと段ボールにはどのコート紙を試せばよいですか？",
+        "ボトルには水系の HC2900、段ボールにはホットメルトの MC2799 が試験候補です。どちらも 80 g/m² です。実物の表面処理や凹凸の影響を確認します。"
+      ],
+      [
+        "冷凍前に貼る場合と冷凍後に貼る場合の違いは？",
+        "貼付時の表面温度を測ります。常温の包装と霜が付いた包装では条件が異なります。DH5730 を候補に、結露の有無を記録しながら冷凍から解凍まで試します。"
+      ],
+      [
+        "ラベル全体が剥がれたら何を確認しますか？",
+        "実際の包装と清掃して乾かした包装に同じ圧力で貼ります。ほこり、油分、水分を調べ、どちらの面に粘着剤が残るか撮影します。"
+      ],
+      [
+        "小径ボトルで両端だけ浮く場合は？",
+        "同じボトルに短いラベルを貼って比較します。改善する場合は基材の柔軟性、貼付方向、両端の圧着を見直し、温湿度の変化後にも確認します。"
+      ],
+      [
+        "ロット間の粘着性能はどう比較しますか？",
+        "被着体、圧着条件、放置時間をそろえ、初期粘着力、荷重によるずれ、剥離粘着力を別々に記録します。試験片の幅、角度、速度も統一します。"
+      ],
+      [
+        "薄い剥離紙に替えても型抜きの設定は同じでよいですか？",
+        "WD7040 と WD7060 はともに 70 g/m² の感熱基材で、白グラシンは順に 40、60 g/m² です。短いロールで剥離紙の刃跡、カス上げ、巻き取りを確認します。"
+      ],
+      [
+        "剥離力は小さいほどよいですか？",
+        "小さすぎると搬送中にラベルが外れ、大きすぎると剥離板で台紙に追従することがあります。実際の繰り出し速度と剥離角度で確認します。"
+      ],
+      [
+        "カス上げ時にラベルまで持ち上がる場合は？",
+        "カス上げ前のサンプルを残し、基材と粘着層が切れ、剥離紙に傷がないか確認します。速度を一定にして角度と張力を一つずつ変えます。"
+      ]
+    ]
+  },
+  "ko": {
+    "title": "소재 선택 자주 묻는 질문",
+    "groups": [
+      "점착 원단",
+      "점착제",
+      "이형지"
+    ],
+    "articles": "기술 자료",
+    "items": [
+      [
+        "배송용 라벨은 원단과 완제품 중 무엇을 주문하나요?",
+        "원단은 가공업체에서 폭을 나누고 모양을 따는 자재입니다. 탁상용 프린터에는 라벨 크기, 간격, 지관 내경, 최대 롤 외경에 맞춘 완제품을 주문하세요."
+      ],
+      [
+        "같은 70 g/m² 모조지라도 이형지를 바꾸면 가공이 달라지나요?",
+        "HB7078은 78 g/m² CCK, HB2900은 60 g/m² 백색 글라신지를 씁니다. 인쇄와 접착이 비슷해도 칼자국, 잔지 제거, 라벨 박리 상태를 다시 확인하세요."
+      ],
+      [
+        "감열지와 아트지를 한 프린터에서 쓸 수 있나요?",
+        "열전사 모드를 지원하는지 확인하세요. 직접 감열 방식은 리본이 필요 없습니다. 아트지에는 맞는 열전사 리본을 장착하고 바코드를 인쇄한 뒤 문질러 다시 스캔하세요."
+      ],
+      [
+        "새 원단은 어떻게 평가하나요?",
+        "기존 합격 샘플과 같은 설정으로 인쇄, 바코드 인식, 타발을 비교합니다. 실제 포장에 붙인 뒤 로트 번호와 조정한 값을 기록하세요."
+      ],
+      [
+        "표면지가 같아도 견적이 다른 이유는 무엇인가요?",
+        "평량, 점착제, 이형지, 폭과 수량을 맞춰 비교하세요. 절단 폭별 소요량을 제시하고 가장자리 손실을 포함해 양품 천 장당 비용을 계산하세요."
+      ],
+      [
+        "처음에는 잘 붙는데 다음 날 밀리는 이유는 무엇인가요?",
+        "초기 점착력과 유지력은 다릅니다. 라벨 가장자리를 표시하고 실제 적재 하중과 보관 온도에서 위치가 달라지는지 확인하세요."
+      ],
+      [
+        "병과 상자에는 어떤 아트지를 시험하나요?",
+        "병에는 수성 점착제의 HC2900, 상자에는 핫멜트 MC2799를 시험해 보세요. 둘 다 80 g/m²입니다. 실제 포장의 코팅과 거칠기가 미치는 영향을 확인하세요."
+      ],
+      [
+        "냉동 전과 후에 붙이는 조건이 다른가요?",
+        "붙일 때 포장 표면 온도를 재세요. 상온 포장과 성에가 낀 포장은 조건이 다릅니다. DH5730을 시험할 때 결로 여부를 기록하고 냉동과 해동을 거쳐 확인하세요."
+      ],
+      [
+        "라벨 전체가 떨어질 때 무엇을 확인하나요?",
+        "기존 포장과 깨끗이 닦아 말린 포장에 같은 압력으로 붙이세요. 먼지, 기름, 수분을 확인하고 점착제가 어느 쪽에 남는지 사진으로 남기세요."
+      ],
+      [
+        "작은 병에서 라벨 양 끝이 뜨면 어떻게 하나요?",
+        "같은 병에 더 짧은 라벨을 붙여 보세요. 들뜸이 줄면 소재의 유연성, 부착 방향, 끝부분 압력을 점검하고 온습도가 달라진 뒤 다시 확인하세요."
+      ],
+      [
+        "로트별 점착 성능을 어떻게 비교하나요?",
+        "부착면, 압력, 방치 시간을 맞추세요. 초기 점착력, 하중에 따른 밀림, 박리력을 따로 기록하고 시험편 폭과 박리 각도, 속도를 통일하세요."
+      ],
+      [
+        "얇은 이형지로 바꿔도 타발 설정을 유지할 수 있나요?",
+        "WD7040과 WD7060은 70 g/m² 감열지에 각각 40 및 60 g/m² 백색 글라신지를 씁니다. 소량으로 이형지 손상, 잔지 제거와 권취 상태를 확인하세요."
+      ],
+      [
+        "이형지에서 쉽게 떨어질수록 좋은가요?",
+        "이형력이 너무 낮으면 라벨이 미리 떨어지고 너무 높으면 박리판에서 이형지를 따라갈 수 있습니다. 실제 공급 속도와 박리 각도에서 시험하세요."
+      ],
+      [
+        "잔지를 제거할 때 라벨까지 들리는 이유는 무엇인가요?",
+        "제거 전 샘플을 보관하세요. 표면지와 점착층은 잘리고 이형지는 손상되지 않았는지 확인한 뒤 속도를 고정하고 각도와 장력을 하나씩 바꾸세요."
+      ]
+    ]
+  },
+  "de": {
+    "title": "Fragen zur Materialauswahl",
+    "groups": [
+      "Haftmaterial",
+      "Klebstoffe",
+      "Trennpapiere"
+    ],
+    "articles": "Fachartikel",
+    "items": [
+      [
+        "Brauche ich Jumborollen oder fertige Versandetiketten?",
+        "Verarbeiter schneiden und stanzen die Jumborolle. Für einen Tischdrucker bestellen Sie fertige Rollen passend zu Etikettenformat, Abstand, Kerndurchmesser innen und maximalem Außendurchmesser."
+      ],
+      [
+        "Was ändert sich bei gleichem Schreibpapier mit 70 g/m² und anderem Träger?",
+        "HB7078 hat einen CCK-Träger mit 78 g/m², HB2900 weißes Glassine mit 60 g/m². Prüfen Sie trotz ähnlichem Druckbild und gleicher Haftung die Stanzspuren, Entgitterung und Spendung erneut."
+      ],
+      [
+        "Kann ein Drucker Thermopapier und gestrichenes Papier bedrucken?",
+        "Prüfen Sie, ob das Gerät Thermotransfer unterstützt. Thermodirekt benötigt kein Farbband. Testen Sie gestrichenes Papier mit passendem Farbband und scannen Sie die Barcodes nach dem Reibtest erneut."
+      ],
+      [
+        "Wie prüfe ich eine neue Rolle?",
+        "Vergleichen Sie Druck, Lesbarkeit der Barcodes und Stanzung bei gleichen Einstellungen mit einem Freigabemuster. Bekleben Sie die Originalverpackung und notieren Sie Charge und Änderungen."
+      ],
+      [
+        "Warum unterscheiden sich Angebote bei gleichem Obermaterial?",
+        "Vergleichen Sie Grammatur, Klebstoff, Träger, Breite und Menge. Geben Sie den Bedarf je Schnittbreite an und rechnen Sie den Randbeschnitt in die Kosten je tausend brauchbare Etiketten ein."
+      ],
+      [
+        "Warum haftet ein Etikett sofort und verrutscht über Nacht?",
+        "Anfangshaftung und Scherfestigkeit unterscheiden sich. Markieren Sie die Kante und prüfen Sie die Verschiebung bei tatsächlicher Stapellast und Lagertemperatur."
+      ],
+      [
+        "Welches gestrichene Papier eignet sich für einen Versuch auf Flaschen und Kartons?",
+        "Testen Sie HC2900 mit wasserbasiertem Klebstoff auf Flaschen und MC2799 mit Schmelzklebstoff auf Kartons. Beide haben 80 g/m² Oberpapier. Prüfen Sie die Originaloberfläche auf Beschichtung und Rauheit."
+      ],
+      [
+        "Macht es einen Unterschied, wann Tiefkühlware etikettiert wird?",
+        "Messen Sie die Oberflächentemperatur beim Aufkleben. Eine warme Packung verhält sich anders als eine vereiste. Prüfen Sie DH5730 beim Einfrieren und Auftauen und dokumentieren Sie Kondenswasser."
+      ],
+      [
+        "Was tun, wenn sich das ganze Etikett löst?",
+        "Vergleichen Sie die Originalpackung mit einer sauberen, trockenen Probe bei gleichem Anpressdruck. Prüfen Sie Staub, Fett und Feuchte und fotografieren Sie die Klebstoffreste."
+      ],
+      [
+        "Wie verhindere ich abstehende Enden auf kleinen Flaschen?",
+        "Testen Sie ein kürzeres Etikett auf derselben Flasche. Liegt es besser an, prüfen Sie Flexibilität, Laufrichtung und Randdruck. Wiederholen Sie den Versuch bei veränderter Temperatur und Feuchte."
+      ],
+      [
+        "Wie vergleiche ich die Haftung zweier Chargen?",
+        "Halten Sie Untergrund, Anpressdruck und Wartezeit konstant. Erfassen Sie Anfangshaftung, Verschiebung unter Last und Schälkraft getrennt. Beachten Sie gleiche Streifenbreite, Winkel und Geschwindigkeit."
+      ],
+      [
+        "Kann ich bei leichterem Träger die Stanzeinstellung beibehalten?",
+        "WD7040 und WD7060 haben Thermopapier mit 70 g/m² auf weißem Glassine mit 40 bzw. 60 g/m². Prüfen Sie mit einer kurzen Rolle den Träger auf Einschnitte sowie Entgitterung und Wicklung."
+      ],
+      [
+        "Ist eine geringe Trennkraft immer besser?",
+        "Bei zu geringer Kraft lösen sich Etiketten vorzeitig. Bei zu hoher Kraft folgen sie dem Träger über die Spendekante. Testen Sie mit der üblichen Geschwindigkeit und dem tatsächlichen Abzugswinkel."
+      ],
+      [
+        "Warum hebt sich das Etikett mit dem Stanzgitter ab?",
+        "Bewahren Sie ein Muster vor dem Entgittern auf. Prüfen Sie, ob Obermaterial und Kleber durchtrennt sind und der Träger intakt ist. Ändern Sie bei konstanter Geschwindigkeit jeweils nur Winkel oder Zug."
+      ]
+    ]
+  },
+  "it": {
+    "title": "Domande sulla scelta dei materiali",
+    "groups": [
+      "Autoadesivi",
+      "Adesivi",
+      "Supporti siliconati"
+    ],
+    "articles": "Articoli tecnici",
+    "items": [
+      [
+        "Per le spedizioni servono bobine madri o etichette finite?",
+        "La bobina madre va tagliata e fustellata. Per una stampante da banco ordina rotoli finiti specificando formato, spazio tra etichette, diametro interno dell’anima e diametro esterno massimo."
+      ],
+      [
+        "Cosa cambia con la stessa carta uso mano da 70 g/m² ma un supporto diverso?",
+        "HB7078 usa CCK da 78 g/m² e HB2900 glassine bianca da 60 g/m². Anche a parità di stampa e adesione, verifica incisioni, sfridatura e distacco in applicazione."
+      ],
+      [
+        "La stessa stampante può usare carta termica e patinata?",
+        "Verifica la presenza del trasferimento termico. La termica diretta non richiede nastro. Per la patinata usa un nastro compatibile, stampa alcuni codici, strofinali e ripeti la lettura."
+      ],
+      [
+        "Come si valuta una nuova bobina?",
+        "Con le impostazioni del campione approvato confronta stampa, lettura dei codici e fustellatura. Applica le etichette alla confezione reale e annota lotto e regolazioni."
+      ],
+      [
+        "Perché i prezzi differiscono a parità di frontale?",
+        "Confronta grammatura, adesivo, supporto, larghezza e quantità. Specifica i volumi per ciascuna larghezza di taglio e includi i rifili nel costo per mille etichette utilizzabili."
+      ],
+      [
+        "Perché l’etichetta aderisce subito ma scivola durante la notte?",
+        "La presa iniziale e la tenuta sotto carico sono proprietà diverse. Segna il bordo e controlla gli spostamenti alla temperatura e al carico di stoccaggio effettivi."
+      ],
+      [
+        "Quale carta patinata provo su bottiglie e cartoni?",
+        "Prova HC2900 con adesivo a base acqua sulle bottiglie e MC2799 con adesivo termofusibile sui cartoni. Entrambi hanno frontale da 80 g/m². Verifica finitura e rugosità sulla confezione reale."
+      ],
+      [
+        "Cambia qualcosa se applico prima o dopo il congelamento?",
+        "Misura la temperatura superficiale durante l’applicazione. Una confezione a temperatura ambiente e una con brina richiedono prove diverse. Prova DH5730 durante congelamento e scongelamento e annota la condensa."
+      ],
+      [
+        "Cosa controllo se si stacca tutta l’etichetta?",
+        "Confronta la confezione originale con una pulita e asciutta a parità di pressione. Cerca polvere, grasso o umidità e fotografa la superficie su cui rimane l’adesivo."
+      ],
+      [
+        "Come riduco il sollevamento dei bordi sui flaconi piccoli?",
+        "Prova una versione più corta sullo stesso flacone. Se aderisce meglio, verifica flessibilità, direzione di applicazione e pressione sui bordi. Ripeti dopo variazioni di temperatura e umidità."
+      ],
+      [
+        "Come confronto l’adesione tra lotti?",
+        "Mantieni uguali superficie, pressione e tempo di attesa. Registra separatamente presa iniziale, scorrimento sotto carico e forza di distacco. Usa la stessa larghezza del provino, angolazione e velocità."
+      ],
+      [
+        "Posso mantenere le regolazioni della fustella con un supporto più leggero?",
+        "WD7040 e WD7060 hanno frontale termico da 70 g/m² e glassine bianca rispettivamente da 40 e 60 g/m². Con una breve tiratura verifica incisioni sul supporto, sfridatura e riavvolgimento."
+      ],
+      [
+        "Un distacco più facile è sempre preferibile?",
+        "Una forza di rilascio bassa può far staccare le etichette in anticipo. Se è alta, possono seguire il supporto sulla lama di distacco. Prova con velocità e angolo reali."
+      ],
+      [
+        "Perché le etichette si sollevano con lo sfrido?",
+        "Conserva un campione prima della sfridatura. Verifica che la fustella tagli frontale e adesivo senza incidere il supporto. A velocità costante varia separatamente angolo e tensione."
+      ]
+    ]
+  },
+  "ru": {
+    "title": "Вопросы о выборе материала",
+    "groups": [
+      "Самоклеящиеся материалы",
+      "Клеи",
+      "Подложки"
+    ],
+    "articles": "Статьи",
+    "items": [
+      [
+        "Для печати транспортных этикеток нужен большой рулон или готовые этикетки?",
+        "Рулонный материал ещё нужно нарезать и высечь. Для настольного принтера закажите готовые рулоны с учётом размера этикетки, зазора, внутреннего диаметра втулки и максимального диаметра рулона."
+      ],
+      [
+        "Что изменится при замене подложки под той же бумагой 70 г/м²?",
+        "У HB7078 подложка CCK 78 г/м², у HB2900 белый глассин 60 г/м². Даже при одинаковой печати и адгезии проверьте следы ножа, удаление облоя и отделение этикеток."
+      ],
+      [
+        "Можно ли печатать на термобумаге и мелованной бумаге на одном принтере?",
+        "Проверьте наличие термотрансферного режима. Для прямой термопечати лента не нужна. Для мелованной бумаги подберите ленту, напечатайте штрихкоды, потрите их и повторите сканирование."
+      ],
+      [
+        "Как испытать новый рулон?",
+        "Сравните печать, считывание кодов и высечку с утверждённым образцом при тех же настройках. Наклейте этикетки на реальную упаковку. Запишите номер партии и изменения настроек."
+      ],
+      [
+        "Почему цена отличается при одинаковой лицевой бумаге?",
+        "Сверьте массу на квадратный метр, клей, подложку, ширину и объём заказа. Укажите объём для каждой ширины нарезки и учтите обрезки в стоимости тысячи годных этикеток."
+      ],
+      [
+        "Почему этикетка сразу прилипает, но за ночь сдвигается?",
+        "Начальная липкость и устойчивость к сдвигу различаются. Отметьте край этикетки и проверьте смещение при рабочей температуре хранения и нагрузке в штабеле."
+      ],
+      [
+        "Какую мелованную бумагу испытать на бутылках и коробках?",
+        "Попробуйте HC2900 с клеем на водной основе для бутылок и MC2799 с термоклеем для коробок. У обеих марок лицевая бумага 80 г/м². Проверьте влияние покрытия и шероховатости на реальной таре."
+      ],
+      [
+        "Есть ли разница между наклеиванием до и после заморозки?",
+        "Измерьте температуру поверхности в момент нанесения. Упаковка комнатной температуры и упаковка с инеем требуют разных испытаний. Проверьте DH5730 при заморозке и оттаивании, отмечая появление конденсата."
+      ],
+      [
+        "Что проверить, если этикетка отклеивается целиком?",
+        "Сравните исходную упаковку с чистой сухой при одинаковом прижиме. Проверьте наличие пыли, жира и влаги. Сфотографируйте, на какой поверхности остался клей."
+      ],
+      [
+        "Что делать, если на маленьком флаконе отходят края?",
+        "Попробуйте более короткую этикетку на таком же флаконе. Если прилегание лучше, проверьте гибкость материала, направление нанесения и прижим краёв. Повторите после изменения влажности и температуры."
+      ],
+      [
+        "Как сравнить клей в разных партиях?",
+        "Используйте одинаковую поверхность, прижим и время выдержки. Отдельно оцените начальную липкость, сдвиг под нагрузкой и усилие отслаивания. Сохраняйте ширину полоски, угол и скорость испытания."
+      ],
+      [
+        "Менять ли настройки высечки при переходе на более лёгкую подложку?",
+        "У WD7040 и WD7060 термобумага 70 г/м² и белый глассин 40 и 60 г/м² соответственно. На коротком прогоне проверьте надрезы подложки, снятие облоя и перемотку."
+      ],
+      [
+        "Чем легче снимается этикетка, тем лучше?",
+        "При малом усилии отделения этикетка может сойти раньше времени. При большом она может уйти вместе с подложкой. Проверьте отделение при рабочей скорости и угле перегиба."
+      ],
+      [
+        "Почему этикетки поднимаются вместе с облоем?",
+        "Сохраните образец до снятия облоя. Убедитесь, что нож прорезал лицевой слой и клей, не повредив подложку. При постоянной скорости меняйте угол и натяжение по отдельности."
+      ]
+    ]
+  },
+  "ur-PK": {
+    "title": "مواد کے انتخاب سے متعلق سوالات",
+    "groups": [
+      "خود چپکنے والا مواد",
+      "گوند",
+      "ریلیز لائنر"
+    ],
+    "articles": "تکنیکی مضامین",
+    "items": [
+      [
+        "ترسیل کے لیبل کے لیے جمبو رول چاہیے یا تیار لیبل؟",
+        "جمبو رول کو مطلوبہ چوڑائی اور شکل میں کاٹنا پڑتا ہے۔ ڈیسک ٹاپ پرنٹر کے لیے لیبل کا سائز، درمیانی فاصلہ، کور کا اندرونی قطر اور رول کا زیادہ سے زیادہ قطر بتا کر تیار رول منگوائیں۔"
+      ],
+      [
+        "اگر کاغذ 70 گرام فی مربع میٹر ہی رہے تو لائنر بدلنے سے کیا فرق پڑتا ہے؟",
+        "HB7078 میں 78 گرام کا CCK اور HB2900 میں 60 گرام کا سفید گلاسین فی مربع میٹر استعمال ہوتا ہے۔ چھپائی اور چپکاؤ یکساں ہوں تب بھی کٹ کے نشان، فالتو جالی ہٹانے اور لیبل نکلنے کا عمل جانچیں۔"
+      ],
+      [
+        "کیا ایک ہی پرنٹر پر تھرمل اور کوٹڈ کاغذ چل سکتا ہے؟",
+        "تھرمل ٹرانسفر موڈ کی دستیابی دیکھیں۔ براہ راست تھرمل پرنٹنگ میں ربن کی ضرورت نہیں ہوتی۔ کوٹڈ کاغذ کے لیے مناسب ربن لگا کر بارکوڈ چھاپیں اور رگڑنے کے بعد دوبارہ اسکین کریں۔"
+      ],
+      [
+        "نئے رول کی آزمائش کیسے کریں؟",
+        "منظور شدہ نمونے کی سیٹنگ پر چھپائی، بارکوڈ کی پڑھائی اور ڈائی کٹنگ کا موازنہ کریں۔ اصل پیکنگ پر لیبل لگائیں اور بیچ نمبر اور تبدیلیاں درج کریں۔"
+      ],
+      [
+        "ایک ہی اوپری کاغذ کی قیمت مختلف کیوں ہوتی ہے؟",
+        "کاغذ کا فی مربع میٹر وزن، گوند، لائنر، چوڑائی اور مقدار ملائیں۔ ہر چوڑائی کی مطلوبہ مقدار بتائیں اور ایک ہزار قابل استعمال لیبل کی لاگت میں کٹائی کا ضیاع شامل کریں۔"
+      ],
+      [
+        "لیبل فوراً چپک جاتا ہے مگر رات بھر میں کھسک کیوں جاتا ہے؟",
+        "ابتدائی چپکاؤ اور بوجھ کے نیچے گرفت الگ خصوصیات ہیں۔ کنارے پر نشان لگائیں اور ذخیرہ کرنے کے اصل درجہ حرارت اور بوجھ میں اس کی جگہ دوبارہ دیکھیں۔"
+      ],
+      [
+        "بوتل اور کارٹن پر کون سا کوٹڈ کاغذ آزمائیں؟",
+        "بوتل پر پانی پر مبنی گوند والا HC2900 اور کارٹن پر ہاٹ میلٹ والا MC2799 آزمائیں۔ دونوں کا اوپری کاغذ 80 گرام فی مربع میٹر ہے۔ اصل پیکنگ کی سطح اور کھردرے پن کا اثر دیکھیں۔"
+      ],
+      [
+        "کیا منجمد کرنے سے پہلے اور بعد میں لیبل لگانے میں فرق ہے؟",
+        "لیبل لگاتے وقت سطح کا درجہ حرارت ناپیں۔ کمرے کے درجہ حرارت والی پیکنگ اور برف جمی سطح مختلف ہیں۔ DH5730 کو منجمد کرنے اور پگھلانے کے دوران آزمائیں اور نمی درج کریں۔"
+      ],
+      [
+        "پورا لیبل اتر جائے تو کیا دیکھیں؟",
+        "ایک ہی دباؤ سے اصل پیکنگ اور صاف خشک پیکنگ پر لیبل لگائیں۔ گرد، چکنائی اور نمی دیکھیں اور تصویر لیں کہ گوند کس سطح پر رہ گئی۔"
+      ],
+      [
+        "چھوٹی بوتل پر لیبل کے کنارے کیسے اٹھنے سے روکیں؟",
+        "اسی بوتل پر کم لمبائی کا لیبل آزمائیں۔ بہتری آئے تو مواد کی لچک، لگانے کی سمت اور کناروں کا دباؤ دیکھیں۔ نمی اور درجہ حرارت بدلنے پر دوبارہ جانچیں۔"
+      ],
+      [
+        "دو بیچوں کی گوند کا موازنہ کیسے کریں؟",
+        "سطح، دباؤ اور انتظار کا وقت یکساں رکھیں۔ ابتدائی گرفت، بوجھ میں سرکنے اور اتارنے کی قوت الگ درج کریں۔ پٹی کی چوڑائی، زاویہ اور رفتار برابر رکھیں۔"
+      ],
+      [
+        "ہلکے لائنر پر ڈائی کٹنگ کی پرانی سیٹنگ چل سکتی ہے؟",
+        "WD7040 اور WD7060 دونوں کا تھرمل کاغذ 70 گرام فی مربع میٹر ہے۔ سفید گلاسین بالترتیب 40 اور 60 گرام فی مربع میٹر ہے۔ تھوڑا رول چلا کر لائنر پر کٹ، جالی ہٹانے اور دوبارہ لپیٹنے کا عمل دیکھیں۔"
+      ],
+      [
+        "کیا لائنر سے لیبل جتنا آسانی سے اترے اتنا بہتر ہے؟",
+        "کم قوت پر لیبل وقت سے پہلے اتر سکتا ہے اور زیادہ قوت پر لائنر کے ساتھ مڑ سکتا ہے۔ مشین کی اصل رفتار اور علیحدگی کے زاویے پر آزمائیں۔"
+      ],
+      [
+        "فالتو جالی کے ساتھ لیبل کیوں اٹھ جاتے ہیں؟",
+        "جالی ہٹانے سے پہلے نمونہ محفوظ کریں۔ دیکھیں کہ اوپری تہہ اور گوند پوری کٹی ہوں اور لائنر سلامت ہو۔ رفتار یکساں رکھ کر زاویہ اور کھنچاؤ باری باری بدلیں۔"
+      ]
+    ]
+  }
+}

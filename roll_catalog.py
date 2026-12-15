@@ -7,6 +7,7 @@ from html import escape, unescape
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit, urlencode
 
+from guide_faq import publish_faq
 from label_selection import HOMES, WOODFREE
 from one_page import COMPANY, LANDING, build_landings, company_and_guide_links
 from news_library import (CATALOG, REQUEST, CODES, COLD, article_path, file_for,
@@ -297,6 +298,7 @@ def publish(dist, origin):
         html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=20261214-rolls"',html)
         html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=multi1"><script defer src="/one-page.js?v=multi1"></script></head>')
         p.write_text(html)
+    publish_faq(dist, paths, GROUPS, COPY, sample)
     xml = re.sub(r'<url><loc>(.*?)</loc>.*?</url>',lambda m:'' if m[1].removeprefix(origin) in redirects else re.sub(
         r'<lastmod>.*?</lastmod>','<lastmod>2026-12-15</lastmod>',m[0]),xml,flags=re.S)
     additions = ''.join(f'<url><loc>{origin}{url}</loc><lastmod>2026-12-15</lastmod></url>'

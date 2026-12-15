@@ -1,0 +1,35 @@
+.unified-site .site-main .guide-faq { margin:0 0 32px; color:#123354; overflow-wrap:anywhere }
+.guide-faq [hidden], .faq-ready .faq-group h3 { display:none }
+.guide-faq .faq-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px; margin-bottom:15px }
+.unified-site .guide-faq h2 { color:#102e50; margin:0; font-size:clamp(21px,2vw,27px); line-height:1.3 }
+.guide-faq a { color:#1c548d; font-size:14px; font-weight:650; text-decoration:none }
+.guide-faq a:hover,.guide-faq a:focus-visible { text-decoration:underline; text-underline-offset:4px }
+.guide-faq .faq-switch:not([hidden]) { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin-bottom:6px }
+.guide-faq .faq-switch button { min-height:44px; padding:10px 6px; font:inherit; font-weight:700; line-height:1.4; cursor:pointer; color:#1a4c80; background:#edf4fa; border:1px solid #d2dfed; border-radius:5px; overflow-wrap:anywhere }
+.guide-faq button[aria-pressed=true] { color:white; background:#1d568e; border-color:#1d568e }
+.guide-faq button:hover { border-color:#1d568e }
+.guide-faq details { border-bottom:1px solid #d1dfed; margin:0; padding:0; background:white }
+.guide-faq summary { display:flex; justify-content:space-between; align-items:center; gap:12px; cursor:pointer; padding:13px 3px; color:#132f50; font-size:16px; font-weight:700; line-height:1.5; list-style:none }
+.guide-faq summary::-webkit-details-marker { display:none }
+.guide-faq summary::after { content:"+"; font:22px/1 Arial; color:#1d568e }
+.guide-faq details[open] summary::after { content:"−" }
+.guide-faq details[open] summary { color:#1d568e }
+.guide-faq .faq-answer { padding:0 3px 15px }
+.unified-site .guide-faq .faq-answer p { font-size:15px; line-height:1.75; margin:0 0 8px; max-width:78ch; color:#334d69 }
+.faq-model { display:flex; flex-wrap:wrap; align-items:center; gap:0 18px; padding:3px 12px; background:#f1f6fb; margin-block:4px; border-radius:4px }
+.faq-model bdi { font-weight:700; font-size:14px; min-width:68px }
+.faq-model a,.faq-reading { display:inline-block; padding-block:7px; line-height:1.55 }
+.guide-faq :focus-visible { outline:3px solid #4182bb; outline-offset:2px }
+@media(max-width:760px) {
+ .unified-site .site-main .guide-faq { margin-block:0 22px }
+ .guide-faq .faq-switch button { font-size:14px; padding-inline:3px }
+ .guide-faq summary { font-size:15px }
+ .faq-model a,.faq-reading,.faq-head a { padding-block:11px }
+ .guide-faq .faq-head { margin-bottom:6px }
+ .faq-model { gap:0 12px; padding:2px 8px }
+ .faq-group details { scroll-margin-block-start:94px }
+}
+@media print {
+ .guide-faq .faq-switch { display:none!important }
+ .guide-faq .faq-group[hidden], .faq-ready .faq-group h3 { display:block }
+}
