@@ -27,7 +27,7 @@ QUESTIONS = (
     ('release', 'choose-labelstock'),
     ('matrix', 'die-cut-matrix-stripping'),
 )
-ASSETS = ('<link rel="stylesheet" href="/guide-faq.css?v=1">'
+ASSETS = ('<link rel="stylesheet" href="/guide-faq.css?v=2">'
           '<script defer src="/guide-faq.js?v=1"></script>')
 
 

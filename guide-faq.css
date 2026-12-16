@@ -33,3 +33,40 @@
  .guide-faq .faq-switch { display:none!important }
  .guide-faq .faq-group[hidden], .faq-ready .faq-group h3 { display:block }
 }
+
+/* Compact article list on the selection guide only. */
+#technology.news-grid {
+  grid-template-columns:minmax(0,1fr);
+  gap:14px;
+}
+#technology .news-card {
+  display:grid;
+  grid-template-columns:clamp(128px,12vw,152px) minmax(0,1fr);
+  grid-template-rows:1fr auto auto auto 1fr auto;
+  grid-template-areas:"thumb ." "thumb meta" "thumb title" "thumb summary" "thumb ." "topics topics";
+  column-gap:20px;
+  padding:16px;
+  border-block-start:1px solid var(--line);
+  overflow-wrap:anywhere;
+}
+#technology .news-card:is(:hover,:focus-within) { border-color:var(--forest) }
+#technology .news-cover {
+  grid-area:thumb;
+  align-self:center;
+  margin:0;
+  aspect-ratio:3/2;
+  border-radius:5px;
+}
+#technology .news-meta { grid-area:meta }
+#technology .news-card h2 { grid-area:title; align-self:end; margin:0; font-size:19px; line-height:1.45 }
+#technology .news-card p { grid-area:summary; text-wrap:pretty; margin:6px 0 0; font-size:15px; line-height:1.7 }
+#technology .guide-topics { grid-area:topics }
+@media (max-width:760px) {
+  #technology.news-grid { gap:10px }
+  #technology .news-card { grid-template-columns:clamp(72px,22vw,112px) minmax(0,1fr); column-gap:12px; padding:12px }
+  #technology .news-cover { align-self:start; aspect-ratio:4/3 }
+  #technology .news-card h2 { font-size:16px }
+  #technology .news-card p { font-size:14px; line-height:1.6 }
+  #technology .guide-topics { display:flex; gap:0 16px; flex-wrap:wrap; border-top:1px solid var(--line); margin-top:10px }
+  #technology .guide-topics a { border:0; padding:10px 0 4px; font-size:14px }
+}

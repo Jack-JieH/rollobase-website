@@ -101,6 +101,7 @@ def finder(lang, paths):
 def detail(lang, paths, group):
     t = COPY[lang]
     rows = GROUPS[group]
+    intro = escape(t['thermalUses']) if group == 'thermal' else overview(group)
     cols = specs(t, rows[0])
     head = ''.join(f'<th scope="col">{t[key]}</th>' for key in cols)
     body = []
@@ -112,7 +113,7 @@ def detail(lang, paths, group):
  aria-label="{t['sample']} · {model or t[group]}">{t['sample']}</a></td></tr>''')
     return f'''<main class="site-main roll-detail">
 <a class="roll-back" href="{CATALOG[lang]}#product-finder">← {t['catalog']}</a>
-<div class="roll-head"><div><h1>{t[group]}</h1><p>{overview(group)}</p></div><img src="{photo(group)}" alt=""></div>
+<div class="roll-head"><div><h1>{t[group]}</h1><p>{intro}</p></div><img src="{photo(group)}" alt=""></div>
 <table id="specs" class="roll-table"><caption>{t['spec']} ({len(rows)})</caption>
 <thead><tr>{head}<th scope="col">{t['sample']}</th></tr></thead>
 <tbody>{''.join(body)}</tbody></table></main>'''

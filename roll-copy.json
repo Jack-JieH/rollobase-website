@@ -1,6 +1,7 @@
 {
   "zh-Hant": {
     "thermal": "熱敏不乾膠",
+    "thermalUses": "熱敏紙常用於物流面單、倉儲分揀標籤、超市秤重價籤、食品包裝及外送餐點標籤。",
     "film": "膜類不乾膠",
     "thermal-film": "熱敏膜不乾膠",
     "coated": "銅版不乾膠",
@@ -71,6 +72,7 @@
   },
   "zh-Hans": {
     "thermal": "热敏不干胶",
+    "thermalUses": "热敏纸常用于快递面单、仓储分拣标签、超市称重价签、食品包装和外卖餐品标签。",
     "film": "膜类不干胶",
     "thermal-film": "热敏膜不干胶",
     "coated": "铜版不干胶",
@@ -141,6 +143,7 @@
   },
   "en": {
     "thermal": "Direct thermal labelstock",
+    "thermalUses": "Direct thermal paper is used for shipping labels, warehouse sorting, supermarket scale labels, food packaging and takeaway orders.",
     "film": "Film labelstock",
     "thermal-film": "Thermal film labelstock",
     "coated": "Coated paper labelstock",
@@ -211,6 +214,7 @@
   },
   "es-419": {
     "thermal": "Papel térmico autoadhesivo",
+    "thermalUses": "El papel térmico se usa para imprimir etiquetas de envío, clasificación en almacenes, pesaje en supermercados, envases de alimentos y pedidos para llevar.",
     "film": "Películas autoadhesivas",
     "thermal-film": "Película térmica autoadhesiva",
     "coated": "Papel couché autoadhesivo",
@@ -281,6 +285,7 @@
   },
   "ja": {
     "thermal": "感熱粘着紙",
+    "thermalUses": "感熱紙は、配送伝票、倉庫での仕分けラベル、スーパーの計量値札、食品包装やテイクアウト用のラベルに使われます。",
     "film": "粘着フィルム",
     "thermal-film": "感熱粘着フィルム",
     "coated": "コート粘着紙",
@@ -351,6 +356,7 @@
   },
   "ko": {
     "thermal": "감열 점착지",
+    "thermalUses": "감열지는 택배 운송장, 물류창고 분류 라벨, 마트의 중량별 가격표, 식품 포장 및 배달 주문 라벨에 쓰입니다.",
     "film": "점착 필름",
     "thermal-film": "감열 점착 필름",
     "coated": "코팅 점착지",
@@ -421,6 +427,7 @@
   },
   "pt-PT": {
     "thermal": "Papel térmico autoadesivo",
+    "thermalUses": "O papel térmico é utilizado em etiquetas de expedição, triagem em armazém, pesagem em supermercados, embalagens alimentares e refeições para levar.",
     "film": "Filmes autoadesivos",
     "thermal-film": "Filme térmico autoadesivo",
     "coated": "Papel revestido autoadesivo",
@@ -491,6 +498,7 @@
   },
   "de": {
     "thermal": "Thermohaftpapier",
+    "thermalUses": "Thermopapier wird für Versand- und Sortieretiketten, Preisetiketten aus Supermarktwaagen sowie Etiketten für Lebensmittelverpackungen und Liefergerichte verwendet.",
     "film": "Haftfolien",
     "thermal-film": "Thermohaftfolien",
     "coated": "Gestrichenes Haftpapier",
@@ -561,6 +569,7 @@
   },
   "it": {
     "thermal": "Carta termica autoadesiva",
+    "thermalUses": "La carta termica si usa per le etichette di spedizione, smistamento in magazzino, pesatura al supermercato, confezioni alimentari e ordini da asporto.",
     "film": "Film autoadesivi",
     "thermal-film": "Film termico autoadesivo",
     "coated": "Carta patinata autoadesiva",
@@ -631,6 +640,7 @@
   },
   "ru": {
     "thermal": "Самоклеящаяся термобумага",
+    "thermalUses": "Термобумагу используют для печати транспортных и сортировочных этикеток, ценников на весах в супермаркетах и наклеек для упаковки продуктов и доставки еды.",
     "film": "Самоклеящиеся плёнки",
     "thermal-film": "Самоклеящаяся термоплёнка",
     "coated": "Самоклеящаяся мелованная бумага",
@@ -701,6 +711,7 @@
   },
   "ur-PK": {
     "thermal": "خود چپکنے والا تھرمل کاغذ",
+    "thermalUses": "تھرمل کاغذ پارسل کی ترسیل، گودام میں چھانٹی، سپر مارکیٹ میں وزن کے حساب سے قیمت درج کرنے، خوراک کی پیکنگ اور کھانے کی ڈیلیوری کے لیبل چھاپنے کے لیے استعمال ہوتا ہے۔",
     "film": "خود چپکنے والی فلم",
     "thermal-film": "خود چپکنے والی تھرمل فلم",
     "coated": "خود چپکنے والا کوٹڈ کاغذ",
