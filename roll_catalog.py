@@ -297,7 +297,7 @@ def publish(dist, origin):
         html = clean_content(html,lang,paths,page,origin)
         html = company_and_guide_links(html, lang, menus[lang])
         html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=20261214-rolls"',html)
-        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=multi1"><script defer src="/one-page.js?v=multi1"></script></head>')
+        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=multi2"><script defer src="/one-page.js?v=multi1"></script></head>')
         p.write_text(html)
     publish_faq(dist, paths, GROUPS, COPY, sample)
     xml = re.sub(r'<url><loc>(.*?)</loc>.*?</url>',lambda m:'' if m[1].removeprefix(origin) in redirects else re.sub(
