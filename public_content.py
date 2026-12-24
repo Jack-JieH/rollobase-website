@@ -166,7 +166,14 @@ def publish_image_licenses(dist):
             continue
         lang = LANGUAGE.search(html)[1]
         entries.setdefault(lang, {}).update(dict.fromkeys(notices))
-        link = f'<p class="wrap"><a href="/image-licenses/{lang}.htm">{IMAGE_LICENSE_LABELS[lang]}</a></p>'
+        label = escape(IMAGE_LICENSE_LABELS[lang], quote=True)
+        link = (
+            f'<a class="image-license-link" href="/image-licenses/{lang}.htm" '
+            f'aria-label="{label}" title="{label}">'
+            '<svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" '
+            'fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">'
+            '<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></a>'
+        )
         updated = PHOTO_NOTICE.sub('', footer[0]).replace('</footer>', link + '</footer>', 1)
         page.write_text(html[:footer.start()] + updated + html[footer.end():], encoding='utf-8')
 

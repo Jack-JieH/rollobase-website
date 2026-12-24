@@ -54,9 +54,17 @@
 .brand-banner--solutions .section-banner-backdrop img { object-position:center 63% }
 .brand-banner--request .section-banner-backdrop img,.solution-detail-page .section-banner-backdrop img:not([src*="catalog-jumbo"]) { object-fit:contain; object-position:55% 50% }
 .brand-banner--request .section-banner-backdrop:after,.solution-detail-page .section-banner-backdrop:after { background:linear-gradient(var(--shade-direction),#f3faff,transparent 38%) }
-.unified-site footer { background:#f2f8fc; color:#163b5b; border-top:1px solid #dceaf2 }
-.unified-site footer :is(p,h3,a,.brand,.footer-brand,.coater-photo-credit,.rolls-photo-credit),.unified-site footer .coater-photo-credit a { color:#1c4567 }
-.unified-site footer a:hover { color:#175c98; text-decoration:underline }
+.unified-site footer { position:relative; background:#10365b; color:#fff; border-top:0 }
+.unified-site footer :is(p,h3,a,.brand,.footer-brand) { color:inherit }
+.unified-site footer .footer-brand p { opacity:1 }
+.unified-site footer a:hover { color:#fff; text-decoration:underline }
+.unified-site footer a:focus-visible { outline:2px solid #fff; outline-offset:2px }
+.unified-site footer .image-license-link {
+  position:absolute; inset-block-start:4px; inset-inline-end:12px;
+  display:grid; place-items:center; width:32px; height:32px; border-radius:50%;
+}
+.unified-site footer .image-license-link:hover { background:#ffffff26 }
+
 
 /* Category navigation */
 .unified-site .sidebar :is(.sidebar-contact,.shared-tech,.category-menu) { border:1px solid #dce8ef; border-radius:8px; overflow:hidden }

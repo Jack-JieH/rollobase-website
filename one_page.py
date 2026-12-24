@@ -204,5 +204,6 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview):
         entry = home.read_text() if lang in HOMES else template
         main = homepage(dist,lang,menu,t,headline,featured)
         html = make(entry, LANDING, main, headline, FACTORY_PHOTO[0])
-        home.write_text(add_coater_credit(html,NOTES[lang]['cropNote']))
+        # The template already links to the localized image licenses.
+        home.write_text(html)
     return menus
