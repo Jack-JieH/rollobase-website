@@ -20,10 +20,12 @@
 .roll-link img,.roll-head img { display:block; width:100%; height:165px; background:#eef0f2; object-fit:contain; margin:0 }
 .roll-link img[src*=".jpg"],.roll-link img[src*="catalog-jumbo"] { object-fit:cover }
 .roll-link div { padding:18px }
-/* Keep the full card clickable and the thumbnail centered on light grey. */
-.roll-index .roll-link { background:#eef0f2 }
-.roll-index .roll-link div { background:white }
-.roll-index .roll-link img { width:70%; height:115.5px; margin-inline:auto }
+/* Keep the space around catalog thumbnails white. */
+.roll-index .roll-link img { width:70%; height:115.5px; margin-inline:auto; background:white; border-radius:6px }
+@media(min-width:681px) {
+ .roll-index .roll-link { padding-top:14px }
+ .roll-index .roll-link div { padding-top:12px }
+}
 .roll-grid .roll-link h3 { display:flex; justify-content:space-between; margin:0; font-size:19px; line-height:1.35; color:#123759 }
 .roll-grid .roll-link p,.roll-head p { color:#425d79; font-size:14px; margin:9px 0 14px; line-height:1.6 }
 .roll-link strong,.roll-link span,.roll-back { color:#1d568c; font-weight:700 }
