@@ -146,9 +146,18 @@ def homepage(dist,lang,menu,t,headline,featured):
         name,w,h = photo
         priority = 'high' if i==0 else 'low'
         state = '' if i==0 else ' inert aria-hidden="true"'
+        lead_html = escape(lead)
+        actions = f'<a href="{target}">{escape(menu[target])} <span aria-hidden="true">→</span></a>'
+        if not i:
+            catalog_label = escape(menu[catalog])
+            if lang == 'zh-Hant':
+                title = headline
+                lead_html = '供應不乾膠母卷、熱敏紙與離型紙。<br>依印刷方式、貼標表面與使用環境選材，索樣試印。'
+                catalog_label = '看產品目錄<span aria-hidden="true">→</span>'
+            actions = f'<div class="rb-actions"><a href="{catalog}">{catalog_label}</a>{actions}</div>'
         slides += f'''<div class="rb-slide"{state}><img src="/photos/{name}" width="{w}" height="{h}" alt="" fetchpriority="{priority}">
-<div class="wrap"><h{1 if not i else 2}>{escape(title)}</h{1 if not i else 2}><p>{escape(lead)}</p>
-<a href="{target}">{escape(menu[target])} <span aria-hidden="true">→</span></a></div></div>'''
+<div class="wrap"><h{1 if not i else 2}>{escape(title)}</h{1 if not i else 2}><p>{lead_html}</p>
+{actions}</div></div>'''
     def shelf(title,path,body,kind):
         return f'''<section class="wrap rb-shelf"><div class="rb-heading"><h2>{title}</h2>
 <a href="{path}">{escape(menu[path])} <span aria-hidden="true">→</span></a></div>
@@ -158,8 +167,8 @@ def homepage(dist,lang,menu,t,headline,featured):
 <div class="wrap rb-controls" hidden><button type="button" aria-label="{prev}">←</button>
 <span dir="ltr">01 / 03</span><button type="button" aria-label="{nxt}">→</button>
 <button type="button" aria-label="{pause}" data-play="{play}" data-pause="{pause}">Ⅱ</button></div></section>
-{shelf(news, hub, news_items(dist,lang),'news')}
-{shelf(popular,catalog,featured,'products')}</main>'''
+{shelf(popular,catalog,featured,'products')}
+{shelf(news, hub, news_items(dist,lang),'news')}</main>'''
 
 
 def build_landings(dist,origin,paths,copy,metadata,photo,overview):

@@ -1,0 +1,132 @@
+/* Light theme: home carousel, controls and product shelves. */
+:root { --sand:#f2f8fc; --line:#d7e6f0; --muted:#425a6e }
+.unified-site .purchase-header { border-bottom:1px solid #dce9ee }
+.rb-home > .rb-show { background:#f0f8fc; border-bottom:1px solid #e4eff4 }
+.rb-slide img { width:64%; inset-inline-start:auto; object-position:52% 45% }
+.rb-slide::before { background:linear-gradient(90deg,#f3faff 36%,rgba(243,250,255,.9) 41%,transparent 61%) }
+.rb-home .rb-slide :is(h1,h2,p) { color:#113454; text-wrap:initial }
+.rb-home .rb-slide p { color:#344f65; font-size:17px; min-height:0; height:auto; padding:0 }
+.rb-slide:first-child .wrap p { max-width:46% }
+.rb-slide:not(:first-child) .wrap :is(p,h2) { max-width:43%; text-wrap:pretty }
+.unified-site .rb-home .rb-slide h1 { font-size:clamp(32px,3.5vw,54px); letter-spacing:-.02em }
+.rb-home .rb-slide a { background:#205891; color:white; padding:11px 20px }
+.rb-home .rb-slide a:hover { background:#163f69 }
+.rb-actions { display:flex; align-items:center; gap:10px; flex-wrap:wrap }
+.rb-home .rb-actions a:first-child { gap:1em }
+.rb-home .rb-actions a + a { background:transparent; color:#205891 }
+.rb-home .rb-actions a + a:hover { background:#e1f0ff }
+.rb-show .rb-controls:not([hidden]) { color:#205891; bottom:18px }
+.rb-controls button { background:white; border:1px solid #c1d9e8; color:#205891; width:38px; height:38px }
+.rb-show .rb-controls button:hover { background:#205891; color:white }
+.rb-show :focus-visible { outline-color:#205891 }
+.rb-home .rb-shelf { padding-block:32px }
+.rb-products img,.rb-news img { background:white }
+.rb-products img { aspect-ratio:1.7 }
+.rb-home .rb-heading h2 { font-size:26px }
+@media (max-width:680px) {
+  .rb-slide { padding:25px 0 135px; align-items:flex-start }
+  .rb-slide img { width:100%; height:155px; inset:auto 0 0; object-position:center 57% }
+  .rb-slide::before { background:linear-gradient(0deg,transparent 73px,#f3faff 155px) }
+  .rb-slide:first-child .wrap p,.rb-slide:not(:first-child) .wrap :is(p,h2) { max-width:100% }
+  .rb-home .rb-slide p { font-size:14px }
+  .rb-home .rb-slide a { font-size:14px; padding:10px 14px; background:#1d568c }
+  .rb-home .rb-actions a + a { background:#f3faffed; color:#205891 }
+  .rb-show .rb-controls:not([hidden]) { bottom:9px; gap:8px }
+  .rb-controls span { background:white; min-width:56px; border-radius:20px; padding:5px 2px; font-size:11px }
+  .rb-controls button { width:40px; height:40px }
+  .rb-home .rb-shelf { padding-block:22px }
+  .rb-home .rb-heading h2 { font-size:22px }
+  .rb-products img { aspect-ratio:1.25 }
+}
+
+/* Compact page headers and footer */
+.unified-site .brand-banner.brand-banner--section { background:#f3faff; border-block-end:1px solid #ddebf4; color:#123554; min-height:0; overflow:hidden }
+.unified-site .brand-banner.brand-banner--section .section-intro { padding-block:20px; min-height:124px; inline-size:min(1180px,100% - 32px); max-inline-size:1180px; margin-inline:auto }
+.unified-site .brand-banner.brand-banner--section .section-intro-copy { max-inline-size:60% }
+.unified-site .brand-banner.brand-banner--section .section-intro-copy :is(h1,h2) { color:#113454; letter-spacing:-.02em }
+.unified-site .brand-banner.brand-banner--section .section-intro-copy p { color:#365167; line-height:1.64; max-width:640px }
+.unified-site .brand-banner .section-intro-copy .eyebrow { display:none }
+.brand-banner--section .section-banner-backdrop { inset-inline-start:55%; background:#f3faff }
+.brand-banner--section .section-banner-backdrop img { opacity:1; object-position:58% 49% }
+.brand-banner--section .section-banner-backdrop:after { background:linear-gradient(var(--shade-direction),#f3faff 1%,#f3faffed 11%,#f3faff00 52%) }
+.brand-banner--company .section-banner-backdrop img { object-position:center 43% }
+.brand-banner--news .section-banner-backdrop img { object-position:center 50%; object-fit:contain }
+.brand-banner--solutions .section-banner-backdrop img { object-position:center 63% }
+.brand-banner--request .section-banner-backdrop img,.solution-detail-page .section-banner-backdrop img:not([src*="catalog-jumbo"]) { object-fit:contain; object-position:55% 50% }
+.brand-banner--request .section-banner-backdrop:after,.solution-detail-page .section-banner-backdrop:after { background:linear-gradient(var(--shade-direction),#f3faff,transparent 38%) }
+.unified-site footer { background:#f2f8fc; color:#163b5b; border-top:1px solid #dceaf2 }
+.unified-site footer :is(p,h3,a,.brand,.footer-brand,.coater-photo-credit,.rolls-photo-credit),.unified-site footer .coater-photo-credit a { color:#1c4567 }
+.unified-site footer a:hover { color:#175c98; text-decoration:underline }
+
+/* Category navigation */
+.unified-site .sidebar :is(.sidebar-contact,.shared-tech,.category-menu) { border:1px solid #dce8ef; border-radius:8px; overflow:hidden }
+.unified-site .sidebar .category-menu summary { background:#f2f8fc; color:#15375a }
+.unified-site .sidebar .category-menu a.all { background:#e6f2fc; color:#185483 }
+.unified-site .sidebar .category-menu a.all span { color:#185483; opacity:1 }
+.unified-site .sidebar .category-menu a:hover { color:#124d7a; background:#e7f4ff }
+.unified-site .sidebar .category-links a { border-color:#e3edf3 }
+.unified-site .sidebar .sidebar-contact { background:#f5fafd; color:#183e60 }
+.unified-site .sidebar-contact :is(h2,h3,p,a:not(.button)) { color:#173d60 }
+
+/* Product listings and specifications */
+.unified-site .roll-tools,.unified-site .catalog-guidance,.unified-site .buy-head,.unified-site .record-callout,.unified-site .faq-head { background:#f2f8fc; border-color:#dae9f3 }
+.unified-site .roll-grid .roll-card { border-color:#dae6ef; border-radius:9px; align-self:stretch; transition:border-color .2s }
+.unified-site .roll-grid .roll-card:hover { border-color:#78a7ca }
+.unified-site .roll-grid .roll-card a.roll-link { height:100%; box-sizing:border-box }
+.unified-site .roll-detail .roll-head { padding:20px 24px; border-radius:8px }
+.unified-site .roll-detail .roll-head h1 { padding:0; border:0; color:#133656 }
+.unified-site .roll-head img { background:transparent; height:128px }
+.unified-site .roll-detail .roll-table th { background:#e9f4fc; color:#123b5c; border-bottom:2px solid #bcd8ed }
+.unified-site .roll-detail .roll-table tr:nth-child(even) { background:#f8fbfd }
+.unified-site .roll-detail .roll-table tr:is(:hover,:target) { background:#edf7ff }
+.unified-site .roll-detail .roll-table td { border-bottom-color:#e1ecf4 }
+.unified-site .roll-detail .roll-table .button { border-radius:5px }
+
+/* Guides and forms */
+.unified-site .news-article h1,.unified-site .buy-head h1 { color:#153651; border:0; padding:0; line-height:1.35 }
+.unified-site .news-article>img.news-cover { max-height:265px; object-fit:contain; background:#fff; margin-block:20px }
+.unified-site :is(.news-grid .news-card,.application-scenarios .application-scenario,.guide-faq,.answer-grid article,.company-featured article) { border-color:#d6e6f1; border-radius:8px }
+.unified-site .news-grid .news-card { border-top-width:1px }
+.unified-site .news-grid .news-card:hover { border-color:#7ba5c7 }
+.unified-site .application-scenario .solution-photo,.unified-site .company-featured .site-photo,.unified-site .news-card img { background:white }
+.unified-site form#inquiry { border-color:#d9e8f3; box-shadow:none }
+.unified-site #inquiry :is(input,select) { border-color:#aec6d8; border-radius:5px }
+.unified-site #inquiry :is(input,select):focus { outline:2px solid #4387be }
+.unified-site .contact-icons a { box-shadow:0 2px 7px #16395312 }
+body:not(.unified-site) { margin:0; font:16px/1.8 system-ui; color:#153651 }
+body:not(.unified-site) main { max-width:960px; margin:auto; padding:36px 5% }
+body:not(.unified-site) a { color:#205891 }
+@media(max-width:760px) {
+  .unified-site .brand-banner.brand-banner--section .section-intro { min-height:110px; padding-block:15px }
+  .unified-site .brand-banner.brand-banner--section .section-intro-copy { max-inline-size:100% }
+  .unified-site .brand-banner.brand-banner--section .section-intro-copy :is(h1,h2) { max-inline-size:78%; font-size:22px; text-wrap:pretty }
+  .unified-site .brand-banner.brand-banner--section .section-intro-copy p { font-size:14px; line-height:1.6 }
+  .unified-site .roll-detail .roll-head { padding:14px; gap:10px }
+  .unified-site .roll-head img { height:98px }
+  .unified-site .roll-detail .roll-head h1 { font-size:22px }
+  .unified-site .roll-head p { margin-bottom:0 }
+}
+.unified-site .section-banner-backdrop { mask-image:linear-gradient(90deg,transparent,#000 35%) }
+[dir=rtl] .unified-site .section-banner-backdrop { mask-image:linear-gradient(-90deg,transparent,#000 35%) }
+.unified-site .roll-index #product-finder>h2 { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; padding:0 }
+.unified-site .roll-index { padding-block:clamp(20px,2.45vw,36px) }
+.unified-site .roll-tools { margin-top:0 }
+
+/* Solutions and trial details */
+.unified-site .material-solutions-panel { background:#ecf6fe; padding:clamp(10px,1.4vw,18px); border:1px solid #d8ebfa; border-radius:12px }
+.unified-site .solutions-content { padding-block:clamp(22px,2.5vw,38px) }
+.unified-site .solutions-page .catalog-guidance { padding:clamp(15px,2vw,25px); background:white; border:1px solid #d9e8f3; border-radius:10px }
+.unified-site .solutions-page .application-guide { padding:0; border:none }
+.unified-site .solutions-page .application-guide article { background:#f5fafd }
+.unified-site .solutions-page .application-scenarios--materials article:focus-within { outline-color:#205891 }
+.unified-site .request-steps { background:#eff7fe; color:#244d70; border-radius:7px }
+.unified-site .buy-head { padding:18px; border-radius:8px }
+.unified-site .company-featured article .site-photo,.unified-site .company-featured article img { background:white }
+.brand-banner--request .section-banner-backdrop,.solution-detail-page .section-banner-backdrop,.brand-banner--news .section-banner-backdrop { background:linear-gradient(90deg,#f3faff 0%,#eef0f2 48%,#eef0f2 75%,#f3faff 100%) }
+.unified-site .roll-detail .roll-head { background:linear-gradient(90deg,#f3faff 0%,#f3faff 55%,#eef0f2 70%) }
+@media(max-width:760px) {
+  .unified-site .brand-banner--section .section-banner-backdrop { inset-inline-start:46% }
+  .unified-site .brand-banner--section .section-banner-backdrop:after { background:linear-gradient(0deg,#f3faff 0%,#f3faffeb 48%,#f3faff22 95%),linear-gradient(var(--shade-direction),#f3faff 0%,#f3faffc0 38%,#f3faff28 100%) }
+  .unified-site .news-article>img.news-cover { max-height:185px }
+  .unified-site .roll-detail .roll-head { background:linear-gradient(90deg,#f3faff 0%,#eef0f2 64%) }
+}
