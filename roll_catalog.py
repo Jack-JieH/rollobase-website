@@ -246,7 +246,7 @@ def publish(dist, origin):
             target = file_for(dist, urls[lang])
             target.parent.mkdir(exist_ok=True, parents=True)
             target.write_text(render_group(template, lang, g, paths, origin))
-    menus = build_landings(dist,origin,paths,COPY,metadata,photo,overview)
+    menus = build_landings(dist,origin,paths,COPY,metadata,photo,overview,GROUPS)
     targets = {file_for(dist, k): v for k,v in redirects.items()}
     by_file = {file_for(dist, p):p for p in [*HOMES.values(), *CATALOG.values(), *REQUEST.values(),
                                            *(url for urls in paths.values() for url in urls.values())]}

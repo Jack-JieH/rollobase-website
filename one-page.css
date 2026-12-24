@@ -59,3 +59,107 @@
   .rb-products p { font-size:12px }
 }
 @media(prefers-reduced-motion:reduce) { .rb-slide { transition:none } }
+
+/* Single-column company profile, with the existing material and inquiry links. */
+.brand-page > .company-profile {
+  max-width:1040px;
+  padding-block:clamp(16px,2vw,32px) 36px;
+}
+.rb-home .rb-highlights {
+  scroll-margin-top:100px;
+  margin:0;
+  text-align:center;
+  color:#10365b;
+}
+.rb-highlights > .wrap {
+  border-top:1px solid #dce9f2;
+  padding-block:clamp(32px,3vw,48px);
+}
+.rb-home .rb-highlights h2 {
+  margin:0;
+  color:#10365b;
+  font-size:clamp(24px,2.3vw,36px);
+  font-weight:780;
+  line-height:1.32;
+  text-wrap:balance;
+}
+.rb-highlights h2::after {
+  content:"";
+  display:block;
+  width:min(240px,55%);
+  height:4px;
+  margin:18px auto 0;
+  background:linear-gradient(#205891 0 0) center / 38px 4px no-repeat,
+             linear-gradient(#aecae1 0 0) center / 100% 1px no-repeat;
+}
+.rb-highlights dl {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin:28px 0 0;
+}
+.rb-highlights dl > div { display:flex; flex-direction:column; align-items:center }
+.rb-highlights dt { order:1; font-size:clamp(16px,1.25vw,20px); font-weight:600; line-height:1.4; text-wrap:balance }
+.rb-highlights dd { margin:0; width:100% }
+.rb-highlights strong {
+  display:block;
+  margin:12px 0 4px;
+  font-size:clamp(34px,3vw,46px);
+  color:#1c5791;
+  line-height:1.15;
+  font-weight:800;
+  font-variant-numeric:tabular-nums;
+}
+.rb-hex {
+  --hex:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  display:block;
+  position:relative;
+  width:min(92%,206px);
+  aspect-ratio:1/1.08;
+  margin:auto;
+  background:linear-gradient(140deg,#a4cee9,#2868a1);
+}
+.rb-hex,.rb-hex::before,.rb-hex img { clip-path:var(--hex) }
+.rb-hex::before,.rb-hex img { position:absolute; inset:0; margin:auto }
+.rb-hex::before { content:""; width:98%; height:98%; background:white }
+.rb-hex img { width:92%; height:92%; object-fit:cover; object-position:70% center }
+.rb-highlights dl > div:nth-child(2) img { object-position:50% 68% }
+.rb-highlights dl > div:last-child img { object-position:38% center }
+.rb-services { background:#205891; padding-block:clamp(24px,2.6vw,42px) }
+.rb-services .wrap { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px }
+.rb-home .rb-services a {
+  display:block;
+  padding:22px 16px;
+  border:1px solid #ffffff9c;
+  border-radius:4px;
+  color:white;
+  text-decoration:none;
+}
+.rb-home .rb-services h3 { color:white; font-size:18px; line-height:1.4; margin:0; text-wrap:balance }
+.rb-home .rb-services p { color:white; font-size:14px; line-height:1.65; margin:8px 0 0; text-wrap:pretty }
+.rb-services h3 span { display:inline-block; font-weight:500 }
+[dir=rtl] .rb-services h3 span { transform:scaleX(-1) }
+.rb-home .rb-services a:hover,.rb-home .rb-services a:focus-visible { background:#143f6d; border-color:white }
+.rb-home .rb-services a:focus-visible { outline:2px solid white; outline-offset:3px }
+@media(max-width:960px) {
+  .rb-services .wrap { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px }
+  .rb-hex { width:min(90%,164px) }
+}
+@media(max-width:600px) {
+  .rb-highlights dl { gap:8px; margin-top:22px }
+  .rb-highlights dt { font-size:14px; hyphens:auto }
+  .rb-highlights strong { font-size:30px; margin-block:9px 3px }
+  .rb-highlights > .wrap { padding-block:28px }
+  .rb-services .wrap { grid-template-columns:1fr; gap:10px; text-align:start }
+  .rb-home .rb-services a { padding:13px 16px }
+  .rb-home .rb-services h3 { display:flex; justify-content:space-between; gap:10px; font-size:16px }
+  .rb-home .rb-services p { margin-top:4px }
+}
+
+@media(max-width:680px) {
+  .company-profile .company-featured > div { grid-template-columns:1fr; gap:10px }
+  .company-profile .home-material-card { flex-direction:row; align-items:stretch }
+  .company-profile .home-material-card > .site-photo { flex:0 0 28%; height:78px; align-self:center }
+  .company-profile .home-material-card > div:last-child { flex:1; align-self:center; padding:10px 32px 10px 14px }
+  .company-profile .home-material-card span { inset-inline-end:12px; inset-block-start:50%; transform:translateY(-50%) }
+}

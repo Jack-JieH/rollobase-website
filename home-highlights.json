@@ -1,0 +1,112 @@
+{
+  "zh-Hant": {
+    "title": "從標籤用途到母卷規格",
+    "stats": ["材料類別", "標籤用途", "母卷規格"],
+    "links": [
+      ["依用途選材", "是物流面單還是冷藏瓶標？先看標籤貼在哪裡。"],
+      ["比對規格", "按型號查面材、膠種、底紙和母卷幅寬。"],
+      ["索取樣品", "填入現用型號，或告訴我們印刷方式和貼標條件。"],
+      ["上機試印", "用同一台設備試印新舊材料，比對條碼和黏著表現。"]
+    ]
+  },
+  "zh-Hans": {
+    "title": "从标签用途到母卷规格",
+    "stats": ["材料类别", "标签用途", "母卷规格"],
+    "links": [
+      ["按用途选材", "是物流面单还是冷藏瓶标？先看标签贴在哪里。"],
+      ["对比规格", "按型号查看面材、胶型、底纸和母卷幅宽。"],
+      ["申请样品", "填写在用型号，或告诉我们印刷方式和贴标条件。"],
+      ["上机试印", "用同一台设备试印新旧材料，对比条码和粘贴效果。"]
+    ]
+  },
+  "en": {
+    "title": "Find the right roll for your label",
+    "stats": ["Material categories", "Label applications", "Roll specifications"],
+    "links": [
+      ["Choose by use", "Shipping cartons and chilled bottles need different labels. Start with the surface."],
+      ["Compare grades", "Look up the face stock, adhesive, liner and roll width by grade."],
+      ["Request samples", "Send your current grade or describe how you print and apply the label."],
+      ["Run a print trial", "Test both stocks on the same press. Compare barcode scans and adhesion."]
+    ]
+  },
+  "es-419": {
+    "title": "Elige la bobina para tu etiqueta",
+    "stats": ["Categorías de materiales", "Usos de las etiquetas", "Especificaciones de bobinas"],
+    "links": [
+      ["Elegir por uso", "¿Una caja de envío o una botella fría? Empieza por la superficie."],
+      ["Comparar materiales", "Consulta el frontal, el adhesivo, el soporte y el ancho por código."],
+      ["Pedir muestras", "Indica el código actual o explica cómo imprimes y aplicas la etiqueta."],
+      ["Probar en máquina", "Usa la misma máquina para comparar la lectura de los códigos y la adhesión."]
+    ]
+  },
+  "pt-PT": {
+    "title": "Escolha a bobina para o seu rótulo",
+    "stats": ["Categorias de materiais", "Aplicações", "Especificações de bobinas"],
+    "links": [
+      ["Escolher por aplicação", "Caixa de transporte ou garrafa fria? Comece pela superfície a rotular."],
+      ["Comparar materiais", "Consulte o frontal, o adesivo, o suporte e a largura por referência."],
+      ["Pedir amostras", "Indique a referência atual ou descreva a impressão e a aplicação."],
+      ["Ensaiar na máquina", "Na mesma máquina, compare a leitura dos códigos de barras e a aderência."]
+    ]
+  },
+  "de": {
+    "title": "Die passende Mutterrolle für Ihr Etikett",
+    "stats": ["Materialgruppen", "Anwendungen", "Rollenspezifikationen"],
+    "links": [
+      ["Nach Einsatz wählen", "Versandkarton oder gekühlte Flasche? Entscheidend ist die Oberfläche."],
+      ["Sorten vergleichen", "Über den Produktcode finden Sie Obermaterial, Klebstoff, Träger und Breite."],
+      ["Muster anfordern", "Nennen Sie die bisherige Sorte oder beschreiben Sie Druck und Etikettierung."],
+      ["Drucktest planen", "Testen Sie beide Sorten auf derselben Maschine. Prüfen Sie Barcode und Haftung."]
+    ]
+  },
+  "it": {
+    "title": "Scegli la bobina per la tua etichetta",
+    "stats": ["Categorie di materiali", "Applicazioni", "Specifiche delle bobine"],
+    "links": [
+      ["Scegli per uso", "Cartone da spedizione o bottiglia fredda? Parti dalla superficie."],
+      ["Confronta i materiali", "Cerca per codice il frontale, l’adesivo, il supporto e la larghezza."],
+      ["Richiedi campioni", "Indica il codice attuale o descrivi come stampi e applichi l’etichetta."],
+      ["Prova di stampa", "Sulla stessa macchina confronta la lettura dei codici a barre e l’adesione."]
+    ]
+  },
+  "ru": {
+    "title": "Как подобрать материал для этикетки",
+    "stats": ["Группы материалов", "Варианты применения", "Спецификации рулонов"],
+    "links": [
+      ["Выбор по применению", "Коробка или охлаждённая бутылка? Начните с поверхности."],
+      ["Сравнение марок", "По коду узнайте тип лицевого материала, клея и подложки, а также ширину."],
+      ["Запрос образцов", "Укажите текущую марку или опишите способ печати и нанесения этикетки."],
+      ["Пробная печать", "На одной машине сравните оба материала. Проверьте штрихкод и адгезию."]
+    ]
+  },
+  "ja": {
+    "title": "ラベルの用途に合う原反を探す",
+    "stats": ["材料の種類", "ラベルの用途", "原反の仕様"],
+    "links": [
+      ["用途から選ぶ", "配送箱や冷蔵ボトルなど、ラベルを貼る面から選びます。"],
+      ["仕様を比較する", "品番から表面基材、粘着剤、剥離紙、原反幅を確認できます。"],
+      ["サンプルを依頼する", "現在の品番、または印刷方法と貼付条件をお知らせください。"],
+      ["実機で試す", "同じ印刷機で新旧の材料を印刷し、バーコードの読み取りと粘着性を比べます。"]
+    ]
+  },
+  "ko": {
+    "title": "라벨 용도에 맞는 원단 찾기",
+    "stats": ["소재 분류", "라벨 용도", "원단 규격"],
+    "links": [
+      ["용도별 선택", "배송 상자와 냉장 병은 표면이 다릅니다. 라벨을 붙일 곳부터 확인하세요."],
+      ["규격 비교", "품번으로 표면지, 점착제, 이형지와 원단 폭을 확인하세요."],
+      ["샘플 요청", "사용 중인 품번이나 인쇄 방식과 부착 조건을 알려 주세요."],
+      ["시험 인쇄", "같은 장비에서 기존 원단과 새 원단의 바코드 인식률과 점착력을 비교하세요."]
+    ]
+  },
+  "ur-PK": {
+    "title": "اپنے لیبل کے لیے مناسب رول منتخب کریں",
+    "stats": ["مواد کی اقسام", "لیبل کے استعمال", "رول کی تفصیلات"],
+    "links": [
+      ["استعمال کے لحاظ سے انتخاب", "پارسل کا ڈبہ ہو یا ٹھنڈی بوتل، پہلے اس سطح کو دیکھیں جس پر لیبل لگے گا۔"],
+      ["اقسام کا موازنہ", "کوڈ سے اوپری تہہ، گوند، لائنر اور رول کی چوڑائی دیکھیں۔"],
+      ["نمونہ منگوائیں", "موجودہ کوڈ یا پرنٹنگ اور لیبل لگانے کا طریقہ بتائیں۔"],
+      ["آزمائشی پرنٹنگ", "ایک ہی مشین پر دونوں مواد آزمائیں۔ بارکوڈ کی پڑھائی اور چپکاؤ کا موازنہ کریں۔"]
+    ]
+  }
+}
