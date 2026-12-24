@@ -1,6 +1,9 @@
 /* Light theme: home carousel, controls and product shelves. */
 :root { --sand:#f2f8fc; --line:#d7e6f0; --muted:#425a6e }
-.unified-site .purchase-header { border-bottom:1px solid #dce9ee }
+.unified-site .purchase-header {
+  border-bottom:3px solid #10365b;
+  border-image:linear-gradient(90deg,#10365b,#6cc5fa 50%,#10365b) 1;
+}
 .rb-home > .rb-show { background:#f0f8fc; border-bottom:1px solid #e4eff4 }
 .rb-slide img { width:64%; inset-inline-start:auto; object-position:52% 45% }
 .rb-slide::before { background:linear-gradient(90deg,#f3faff 36%,rgba(243,250,255,.9) 41%,transparent 61%) }

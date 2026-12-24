@@ -79,7 +79,7 @@ from roll_catalog import publish
 page_count += publish(dist, os.environ["SITE_ORIGIN"])
 # Apply the shared theme after all localized styles, including guide and credit pages.
 copyfile(root/'light-layout.css', dist/'light-layout.css')
-theme = '<link rel="stylesheet" href="/light-layout.css?v=2">'
+theme = '<link rel="stylesheet" href="/light-layout.css?v=3">'
 for page in dist.rglob('*.htm'):
     markup = page.read_text(encoding='utf-8')
     if '<main' in markup:
