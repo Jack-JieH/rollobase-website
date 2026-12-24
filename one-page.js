@@ -2,7 +2,50 @@
   const show = document.querySelector('.rb-show');
   const nav = document.querySelector('.purchase-nav');
   if (!nav) return;
-  const links = nav.querySelectorAll('a');
+  const links = nav.querySelectorAll(':scope > a, :scope > .family-nav > a');
+  const mobile = document.querySelector('.purchase-mobile');
+  const tree = document.querySelector('.family-tree');
+  const narrow = matchMedia('(max-width: 760px)');
+  if (tree) {
+    tree.open = !narrow.matches;
+    narrow.addEventListener('change', () => { tree.open = !narrow.matches; });
+  }
+  for (const menu of document.querySelectorAll('.family-nav')) {
+    const button = menu.querySelector('button');
+    const popup = menu.querySelector('.family-popup');
+    const desktop = nav.contains(menu);
+    function expand(open) {
+      popup.hidden = !open;
+      button.setAttribute('aria-expanded', String(open));
+    }
+    button.hidden = false;
+    button.addEventListener('click', () => expand(popup.hidden));
+    if (desktop) {
+      menu.addEventListener('pointerenter', e => {
+        if (e.pointerType === 'mouse') expand(true);
+      });
+      menu.addEventListener('pointerleave', () => {
+        if (!menu.contains(document.activeElement)) expand(false);
+      });
+    } else {
+      mobile.addEventListener('toggle', () => { if (!mobile.open) expand(false); });
+    }
+    menu.addEventListener('focusout', e => {
+      if (!menu.contains(e.relatedTarget)) expand(false);
+    });
+    document.addEventListener('pointerdown', e => {
+      if (!menu.contains(e.target)) expand(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape' || popup.hidden) return;
+      if (menu.contains(document.activeElement)) button.focus();
+      expand(false);
+    });
+    popup.addEventListener('click', () => expand(false));
+  }
+  mobile?.querySelector('nav').addEventListener('click', e => {
+    if (e.target.closest('a')) mobile.open = false;
+  });
   // Keep bookmarks to sections of the former scrolling homepage working.
   function followBookmark() {
     if (!show && !document.querySelector('.roll-index')) return;

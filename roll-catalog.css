@@ -93,3 +93,103 @@
 #technology, .brand-page [id] { scroll-margin-block-start:110px }
 .unified-site .purchase-mobile nav a { white-space:normal; overflow-wrap:anywhere }
 [dir=rtl] .rb-slide a span,[dir=rtl] .rb-heading a span { display:inline-block; transform:scaleX(-1) }
+
+/* Product navigation shares the catalogue's three section links. */
+.family-nav { display:flex; align-items:center; position:relative; min-width:0 }
+.family-nav [hidden] { display:none }
+.family-nav button {
+  display:grid; place-items:center; width:26px; height:40px; flex:none; cursor:pointer;
+  color:var(--ink); border:0; background:none; padding:0; margin-inline-end:-9px
+}
+.family-nav button::after {
+  content:""; width:7px; height:7px; border:solid currentColor; border-width:0 2px 2px 0;
+  transform:translateY(-2px) rotate(45deg)
+}
+.family-nav button[aria-expanded=true]::after { transform:translateY(2px) rotate(225deg) }
+.family-popup { background:#195b99; z-index:4; text-align:start; overflow-wrap:anywhere }
+.unified-site .purchase-header nav .family-popup a[href] {
+  display:block; color:#fff; padding:12px 18px; line-height:1.45; text-decoration:none;
+  font-weight:580; white-space:normal; font-size:15px; min-height:44px
+}
+.unified-site .purchase-header nav .family-popup a[href]:is(:hover,:focus-visible) {
+  color:#fff; background:#103e70; text-decoration:underline; text-underline-offset:4px
+}
+.unified-site .purchase-header .purchase-nav .family-nav:has(button[aria-expanded=true]) {
+  background:#195b99; box-shadow:-9px 0 #195b99,9px 0 #195b99
+}
+.unified-site .purchase-header .purchase-nav .family-nav:has(button[aria-expanded=true]) > :is(a[href],button) {
+  color:white; text-decoration:none
+}
+.purchase-nav .family-popup {
+  position:absolute; inset-block-start:100%; inset-inline-start:-9px;
+  width:max-content; min-width:calc(100% + 18px); max-width:335px;
+  box-shadow:0 10px 20px #0c335822; border-radius:0 0 5px 5px
+}
+@media(max-width:1040px) {
+  .unified-site .purchase-mobile nav { grid-template-columns:1fr; gap:0; max-height:calc(100dvh - 72px); overflow-y:auto }
+  .purchase-mobile .family-nav { display:grid; grid-template-columns:1fr auto; border-block:1px solid #dce8f2 }
+  .purchase-mobile .family-nav button { height:44px; width:44px; margin:0; color:#195b99 }
+  .purchase-mobile .family-popup { grid-column:1/-1 }
+}
+
+/* The left rail repeats the same order on catalogue and detail pages. */
+.unified-site .sidebar details.family-tree {
+  background:#f7f9fb; border:none; border-radius:0; padding:10px 16px 18px;
+  text-align:start; overflow-wrap:anywhere
+}
+.unified-site .sidebar details.family-tree > summary { display:none }
+.unified-site .sidebar .family-tree .category-links { display:block; padding:0; margin:0 }
+.unified-site .sidebar .family-tree .category-links + .category-links { margin-top:13px }
+.unified-site .sidebar .family-tree .category-links a {
+  position:relative; display:block; margin:0; padding:8px 4px; padding-inline-start:34px;
+  background:none; border:0; color:#25374b; font-weight:500; font-size:14px; line-height:1.45;
+  white-space:normal; text-decoration:none
+}
+.unified-site .sidebar .family-tree .category-links a.family-title {
+  margin-bottom:4px; padding:10px 0; padding-inline-start:23px;
+  color:#122f4a; font-size:16px; font-weight:700; border-bottom:1px solid #ccd8e1
+}
+.family-tree .category-links a::before,.family-tree .family-title::after {
+  content:""; position:absolute; inset-inline-start:16px; top:calc(50% - 4px);
+  width:7px; height:7px; border:solid #92a2b1; border-width:1.5px 1.5px 0 0;
+  transform:rotate(45deg)
+}
+.family-tree .category-links a.family-title::before { inset-inline-start:0 }
+.family-tree .category-links a.family-title::after { inset-inline-start:6px }
+[dir=rtl] .family-tree .category-links a::before,[dir=rtl] .family-tree .family-title::after { transform:rotate(225deg) }
+.unified-site .sidebar .family-tree .category-links a:is(:hover,:focus-visible,[aria-current]) {
+  background:#e3f0fc; color:#145991
+}
+.unified-site .sidebar .family-tree .category-links a[aria-current] { font-weight:700 }
+.roll-index { display:grid; grid-template-columns:240px minmax(0,1fr); gap:30px; align-items:start }
+.roll-index #product-finder { min-width:0 }
+.roll-family { scroll-margin-top:115px; margin-block:22px 32px }
+.roll-family:focus { outline:none }
+.unified-site .roll-family > h2 {
+  display:flex; align-items:center; gap:16px; color:#153a5e; font-size:clamp(19px,1.6vw,24px);
+  margin:0 0 16px; padding:0; border:0; line-height:1.35
+}
+.roll-family > h2::after { content:""; height:1px; background:#dce8f2; flex:1 }
+.roll-family .roll-grid { margin:0; gap:14px }
+.roll-family:not(#paper-labels) .roll-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+.unified-site .roll-family .roll-grid .roll-card:has(ul:not([hidden])) a.roll-link { height:auto }
+@media(max-width:1050px) {
+  .roll-index { grid-template-columns:210px minmax(0,1fr); gap:18px }
+  .roll-index .roll-tools { display:grid; grid-template-columns:1fr auto; gap:10px }
+  .roll-index .roll-tools label { grid-column:1/-1 }
+}
+@media(max-width:760px) {
+  .roll-index { display:block }
+  .unified-site .sidebar details.family-tree { margin:0 0 16px; padding:0 14px; border-radius:6px }
+  .unified-site .sidebar details.family-tree > summary {
+    display:flex; align-items:center; justify-content:space-between; padding:10px 0;
+    min-height:46px; cursor:pointer; background:none; border:none
+  }
+  .family-tree > summary::-webkit-details-marker { display:none }
+  .family-tree[open] > summary span { transform:rotate(180deg) }
+  .unified-site .sidebar .family-tree .category-links a { min-height:44px; padding-block:11px }
+  .roll-family { scroll-margin-top:80px }
+}
+@media(max-width:680px) {
+  .roll-family:not(#paper-labels) .roll-grid { grid-template-columns:minmax(0,1fr) }
+}

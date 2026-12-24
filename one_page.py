@@ -15,6 +15,11 @@ from section_photos import COATER_PHOTO, FACTORY_PHOTO, ROLLS_PHOTO, photo_banne
 from site_design import ANCHOR, plain
 
 SOURCE = Path(__file__).parent
+FAMILIES = {
+    'paper-labels': ('thermal', 'coated', 'writing'),
+    'film-labels': ('film', 'thermal-film'),
+    'print-packaging': ('receipt', 'protected', 'glassine', 'cck'),
+}
 COMPANY = {
     'es-419': '/empresa', 'en': '/about', 'zh-Hant': '/about-zh', 'zh-Hans': '/about-zh-cn',
     'ru': '/about-ru', 'ja': '/about-ja', 'pt-PT': '/pt/empresa.htm',
@@ -62,7 +67,7 @@ def navigation(html, lang):
     }
 
 
-def company_and_guide_links(html, lang, menu):
+def company_and_guide_links(html, lang, menu, t):
     home, company = LANDING[lang], COMPANY[lang]
     tech, hub = TECHNICAL.get(lang), hub_path(lang)
     guide = link(hub, menu[hub])
@@ -76,7 +81,15 @@ def company_and_guide_links(html, lang, menu):
         current = CATALOG[lang]
     elif current.startswith('/solutions/'):
         current = solution_path(lang)
-    links = ''.join(link(url, title, url == current) for url, title in menu.items())
+    def nav_item(url, title):
+        anchor = link(url, 'News' if url == hub else title, url == current)
+        if url != CATALOG[lang]:
+            return anchor
+        sublinks = ''.join(link(url + '#' + key, t[key]) for key in FAMILIES)
+        return (f'<div class="family-nav">{anchor}'
+                f'<button type="button" aria-label="{escape(title)}" aria-expanded="false" hidden></button>'
+                f'<div class="family-popup" hidden>{sublinks}</div></div>')
+    links = ''.join(nav_item(url, title) for url, title in menu.items())
 
     def header(match):
         block = re.sub(r'<a\b(?=[^>]*class="brand")[^>]*>',
@@ -200,7 +213,7 @@ def homepage(dist,lang,menu,t,headline,featured,counts):
 
 def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
     rows = [row for group in groups.values() for row in group]
-    counts = len(groups), len({row['use'] for row in rows}), len(rows)
+    counts = len(FAMILIES), len({row['use'] for row in rows}), len(rows)
     menus = {}
     stylesheet = '<link rel="stylesheet" href="/one-page.css?v=multi2">'
     headlines = json.loads((SOURCE / 'label-selection-copy.json').read_text())

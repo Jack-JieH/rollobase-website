@@ -1,5 +1,8 @@
 {
   "zh-Hant": {
+    "paper-labels": "紙類標籤",
+    "film-labels": "薄膜標籤",
+    "print-packaging": "印刷與包裝材料",
     "thermal": "熱敏不乾膠",
     "thermalUses": "熱敏紙常用於物流面單、倉儲分揀標籤、超市秤重價籤、食品包裝及外送餐點標籤。",
     "film": "膜類不乾膠",
@@ -71,6 +74,9 @@
     "intro": "依標籤用途或型號找材料，比對面材、膠種與底紙。採購熱敏原紙或離型紙時，可直接查看克重與母卷幅寬。"
   },
   "zh-Hans": {
+    "paper-labels": "纸类标签",
+    "film-labels": "薄膜标签",
+    "print-packaging": "印刷与包装材料",
     "thermal": "热敏不干胶",
     "thermalUses": "热敏纸常用于快递面单、仓储分拣标签、超市称重价签、食品包装和外卖餐品标签。",
     "film": "膜类不干胶",
@@ -142,6 +148,9 @@
     "intro": "按标签用途或型号找材料，对比面材、胶种与底纸。采购热敏原纸或离型纸时，可直接查看克重与母卷幅宽。"
   },
   "en": {
+    "paper-labels": "Paper Labels",
+    "film-labels": "Film Labels",
+    "print-packaging": "Printing and Packaging Materials",
     "thermal": "Direct thermal labelstock",
     "thermalUses": "Direct thermal paper is used for shipping labels, warehouse sorting, supermarket scale labels, food packaging and takeaway orders.",
     "film": "Film labelstock",
@@ -213,6 +222,9 @@
     "intro": "Find a grade by application, then compare face materials, adhesives and liners. For thermal paper and release liners, check grammage and roll width."
   },
   "es-419": {
+    "paper-labels": "Etiquetas de papel",
+    "film-labels": "Etiquetas de película",
+    "print-packaging": "Materiales de impresión y empaque",
     "thermal": "Papel térmico autoadhesivo",
     "thermalUses": "El papel térmico se usa para imprimir etiquetas de envío, clasificación en almacenes, pesaje en supermercados, envases de alimentos y pedidos para llevar.",
     "film": "Películas autoadhesivas",
@@ -284,6 +296,9 @@
     "intro": "Busca por uso o modelo y compara el frontal, el adhesivo y el soporte. Consulta los gramajes y anchos de cada bobina."
   },
   "ja": {
+    "paper-labels": "紙ラベル",
+    "film-labels": "フィルムラベル",
+    "print-packaging": "印刷・包装資材",
     "thermal": "感熱粘着紙",
     "thermalUses": "感熱紙は、配送伝票、倉庫での仕分けラベル、スーパーの計量値札、食品包装やテイクアウト用のラベルに使われます。",
     "film": "粘着フィルム",
@@ -355,6 +370,9 @@
     "intro": "用途や品番から表面基材、粘着剤、剥離紙を比較できます。感熱紙と剥離紙は坪量と原反幅をご確認ください。"
   },
   "ko": {
+    "paper-labels": "종이 라벨",
+    "film-labels": "필름 라벨",
+    "print-packaging": "인쇄 및 포장재",
     "thermal": "감열 점착지",
     "thermalUses": "감열지는 택배 운송장, 물류창고 분류 라벨, 마트의 중량별 가격표, 식품 포장 및 배달 주문 라벨에 쓰입니다.",
     "film": "점착 필름",
@@ -426,6 +444,9 @@
     "intro": "용도나 품번으로 표면재, 점착제, 이형지를 비교하세요. 감열지와 이형지는 평량과 폭을 확인하세요."
   },
   "pt-PT": {
+    "paper-labels": "Etiquetas de papel",
+    "film-labels": "Etiquetas de filme",
+    "print-packaging": "Materiais de impressão e embalagem",
     "thermal": "Papel térmico autoadesivo",
     "thermalUses": "O papel térmico é utilizado em etiquetas de expedição, triagem em armazém, pesagem em supermercados, embalagens alimentares e refeições para levar.",
     "film": "Filmes autoadesivos",
@@ -497,6 +518,9 @@
     "intro": "Pesquise por aplicação ou referência e compare frontais, adesivos e suportes. Consulte a gramagem e a largura de cada bobina."
   },
   "de": {
+    "paper-labels": "Papieretiketten",
+    "film-labels": "Folienetiketten",
+    "print-packaging": "Druck- und Verpackungsmaterialien",
     "thermal": "Thermohaftpapier",
     "thermalUses": "Thermopapier wird für Versand- und Sortieretiketten, Preisetiketten aus Supermarktwaagen sowie Etiketten für Lebensmittelverpackungen und Liefergerichte verwendet.",
     "film": "Haftfolien",
@@ -568,6 +592,9 @@
     "intro": "Suchen Sie nach Typ oder Einsatz und vergleichen Sie Obermaterial, Klebstoff und Träger. Für Papiere finden Sie Grammatur und Rollenbreite."
   },
   "it": {
+    "paper-labels": "Etichette in carta",
+    "film-labels": "Etichette in film",
+    "print-packaging": "Materiali per stampa e imballaggio",
     "thermal": "Carta termica autoadesiva",
     "thermalUses": "La carta termica si usa per le etichette di spedizione, smistamento in magazzino, pesatura al supermercato, confezioni alimentari e ordini da asporto.",
     "film": "Film autoadesivi",
@@ -639,6 +666,9 @@
     "intro": "Cerca per uso o codice e confronta frontali, adesivi e supporti. Controlla la grammatura e la larghezza di ogni bobina."
   },
   "ru": {
+    "paper-labels": "Бумажные этикетки",
+    "film-labels": "Плёночные этикетки",
+    "print-packaging": "Материалы для печати и упаковки",
     "thermal": "Самоклеящаяся термобумага",
     "thermalUses": "Термобумагу используют для печати транспортных и сортировочных этикеток, ценников на весах в супермаркетах и наклеек для упаковки продуктов и доставки еды.",
     "film": "Самоклеящиеся плёнки",
@@ -710,6 +740,9 @@
     "intro": "Найдите материал по артикулу или применению. Сравните лицевой слой, клей и подложку, проверьте плотность бумаги и ширину рулона."
   },
   "ur-PK": {
+    "paper-labels": "کاغذی لیبل",
+    "film-labels": "فلمی لیبل",
+    "print-packaging": "پرنٹنگ اور پیکیجنگ کا سامان",
     "thermal": "خود چپکنے والا تھرمل کاغذ",
     "thermalUses": "تھرمل کاغذ پارسل کی ترسیل، گودام میں چھانٹی، سپر مارکیٹ میں وزن کے حساب سے قیمت درج کرنے، خوراک کی پیکنگ اور کھانے کی ڈیلیوری کے لیبل چھاپنے کے لیے استعمال ہوتا ہے۔",
     "film": "خود چپکنے والی فلم",

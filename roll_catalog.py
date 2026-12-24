@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlsplit, urlencode
 
 from guide_faq import publish_faq
 from label_selection import HOMES, WOODFREE
-from one_page import COMPANY, LANDING, build_landings, company_and_guide_links
+from one_page import COMPANY, LANDING, FAMILIES, build_landings, company_and_guide_links
 from news_library import (CATALOG, REQUEST, CODES, COLD, article_path, file_for,
                           alternatives, news_picker)
 
@@ -70,26 +70,30 @@ def overview(group):
 
 def cards(lang, paths, search=True):
     t = COPY[lang]
-    blocks = []
-    for i, (group, rows) in enumerate(GROUPS.items(), 1):
+    blocks = {}
+    for group, rows in GROUPS.items():
         matches = []
         for r in rows:
             fields = ' · '.join(specs(t, r).values())
             target = paths[group][lang] + '#' + (r['model'] or 'specs')
             matches.append(f'<li><a href="{target}">{fields}</a></li>')
         results = '<ul hidden>' + ''.join(matches) + '</ul>' if search else ''
-        blocks.append(f'''<article class="roll-card" data-roll="{group}">
+        blocks[group] = f'''<article class="roll-card" data-roll="{group}">
 <a class="roll-link" href="{paths[group][lang]}"><img src="{photo(group)}" alt="" loading="lazy">
 <div><h3>{t[group]} <span>↗</span></h3><p>{overview(group)}</p>
-<strong>{t['spec']} ({len(rows)})</strong></div></a>{results}</article>''')
-    return '<div class="roll-grid">' + ''.join(blocks) + '</div>'
+<strong>{t['spec']} ({len(rows)})</strong></div></a>{results}</article>'''
+    return ''.join(
+        f'<section class="roll-family" id="{key}" tabindex="-1"><h2>{escape(t[key])}</h2>'
+        f'<div class="roll-grid">{"".join(blocks[g] for g in members)}</div></section>'
+        for key, members in FAMILIES.items())
 
 
 def finder(lang, paths):
     t = COPY[lang]
     choices = ''.join(f'<option value="{t[key]}">{t[key]}</option>' for key in dict.fromkeys(
         r['use'] for rows in GROUPS.values() for r in rows))
-    return f'''<section class="wrap roll-index" id="select-by-use"><div id="product-finder">
+    return f'''<section class="wrap roll-index" id="select-by-use">
+<aside class="sidebar">{category_menu(lang, paths, CATALOG[lang])}</aside><div id="product-finder">
 <h2>{t['catalog']}</h2>
 <div class="roll-tools" hidden><label>{t['search']}<input type="search" placeholder="WD7060, BOPP, 75 µm"></label>
 <label>{t['use']}<select><option value="">—</option>{choices}</select></label>
@@ -140,7 +144,9 @@ def form_controls(html, t):
     def choices(m):
         field, first = m.groups()
         if field == 'material':
-            options = ''.join(f'<option value="{g}">{t[g]}</option>' for g in GROUPS)
+            options = ''.join(f'<optgroup label="{escape(t[key])}">' +
+                              ''.join(f'<option value="{g}">{t[g]}</option>' for g in members) +
+                              '</optgroup>' for key, members in FAMILIES.items())
             label = t['catalog']
         else:
             options = ''.join(f'<option data-group="{g}" value="{r["model"]}">{r["model"]}</option>'
@@ -153,11 +159,16 @@ def form_controls(html, t):
 
 def category_menu(lang, paths, current):
     t = COPY[lang]
-    links = ''.join(f'<a href="{urls[lang]}"' + (' aria-current="page"' if urls[lang] == current else '') +
-                    f'>{t[g]}</a>' for g, urls in paths.items())
-    return f'''<details class="category-menu" open><summary>{t['catalog']}<span>⌄</span></summary>
-<a class="all active" href="{CATALOG[lang]}">{t['spec']} <span>{len(paths)}</span></a>
-<div class="category-links">{links}</div></details>'''
+    blocks = []
+    for key, members in FAMILIES.items():
+        children = ''.join(f'<a href="{paths[g][lang]}"' +
+                           (' aria-current="page"' if paths[g][lang] == current else '') +
+                           f'>{escape(t[g])}</a>' for g in members)
+        blocks.append(f'<div class="category-links"><a class="family-title" '
+                      f'href="{CATALOG[lang]}#{key}">{escape(t[key])}</a>{children}</div>')
+    return f'''<details class="category-menu family-tree" open>
+<summary>{t['catalog']}<span aria-hidden="true">⌄</span></summary>
+{''.join(blocks)}</details>'''
 
 
 def update_links(html, lang, paths, redirects):
@@ -236,6 +247,7 @@ def render_group(template, lang, group, paths, origin):
 
 
 def publish(dist, origin):
+    assert sorted(g for members in FAMILIES.values() for g in members) == sorted(GROUPS)
     assert list(map(len, GROUPS.values())) == [28, 10, 5, 2, 2, 2, 4, 1, 1]
     assert len({r['model'] for rows in GROUPS.values() for r in rows if r['model']}) == 53
     paths, redirects = routes(dist)
@@ -278,7 +290,7 @@ def publish(dist, origin):
             html = html[:banner.start(2)] + t['intro'] + html[banner.end(2):]
             url = origin + ('/' if page == '/index' else page)
             html = metadata(html, title+' | RolloBase',t['intro'],url,origin+'/photos/catalog-jumbo-rolls.webp',
-                            [(t[g],origin+urls[lang]) for g,urls in paths.items()])
+                            [(t[g],origin+paths[g][lang]) for members in FAMILIES.values() for g in members])
             html = re.sub(r'<script [^>]*src="/(?:product-finder|label-selection)\.js[^"]*"></script>', '', html)
             if 'src="/buyer.js' not in html:
                 html = html.replace('</head>','<script defer src="/buyer.js"></script></head>')
@@ -295,9 +307,9 @@ def publish(dist, origin):
         html = re.sub(r'<article class="news-card".*?</article>',lambda m: '' if any(f'href="{k}"' in m[0] for k in redirects) else m[0],html,flags=re.S)
         html = update_links(html,lang,paths,redirects)
         html = clean_content(html,lang,paths,page,origin)
-        html = company_and_guide_links(html, lang, menus[lang])
-        html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=20261214-rolls"',html)
-        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=multi4"><script defer src="/one-page.js?v=multi1"></script></head>')
+        html = company_and_guide_links(html, lang, menus[lang], t)
+        html = re.sub(r'src="/buyer.js[^"]*"', 'src="/buyer.js?v=families1"',html)
+        html = html.replace('</head>','<link rel="stylesheet" href="/roll-catalog.css?v=families1"><script defer src="/one-page.js?v=families1"></script></head>')
         p.write_text(html)
     publish_faq(dist, paths, GROUPS, COPY, sample)
     xml = re.sub(r'<url><loc>(.*?)</loc>.*?</url>',lambda m:'' if m[1].removeprefix(origin) in redirects else re.sub(
@@ -325,8 +337,8 @@ def clean_content(html,lang,paths,page,origin):
     t = COPY[lang]
     html = html.replace('選材料與組合','選材料與型號').replace('选材料与组合','选材料与型号')
     html = html.replace('jumbo-color-coated.webp','jumbo-coated.webp').replace('coloured-paper-rolls.webp','catalog-jumbo-rolls.webp')
-    if 'class="category-menu"' not in html:
-        html = html.replace("document.querySelector('.category-menu').open=false;",'{}')
+    # The shared navigation handles opening the tree on viewport changes.
+    html = html.replace("<script>if(matchMedia('(max-width:760px)').matches)document.querySelector('.category-menu').open=false;</script>", '')
     for term in ('或 PET 離型膜','或 PET 离型膜',' or PET film',' o la película PET',
                  ' ou a película de PET',' или плёнка PET','またはPETフィルム'):
         html = html.replace(term,'')

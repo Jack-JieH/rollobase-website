@@ -113,7 +113,8 @@ if (tools) {
   const use = tools.querySelector('select')
   const categories = [...document.querySelectorAll('.roll-index [data-roll]')]
   const normalize = text => text.normalize('NFKC').toLowerCase().replace(/\s+/g, '')
-  const total = document.querySelectorAll('.roll-index li').length
+  const families = document.querySelectorAll('.roll-index .roll-family')
+  const total = document.querySelectorAll('.roll-index .roll-card li').length
   function filterGrades() {
     const terms = search.value.trim().split(/\s+/).map(normalize)
     let count = 0
@@ -130,18 +131,29 @@ if (tools) {
       list.hidden = !search.value.trim() && !use.value
       count += matches
     }
+    for (const family of families) family.hidden = !family.querySelector('.roll-card:not([hidden])')
     tools.querySelector('output').textContent = count + ' / ' + total
     document.querySelector('.roll-empty').hidden = count !== 0
   }
   tools.hidden = false
   search.addEventListener('input', filterGrades)
   use.addEventListener('change', filterGrades)
-  tools.querySelector('button').addEventListener('click', () => {
+  function clearFilters() {
     search.value = use.value = ''
     filterGrades()
+  }
+  tools.querySelector('button').addEventListener('click', () => {
+    clearFilters()
     search.focus()
   })
+  document.addEventListener('click', e => {
+    const link = e.target.closest('.family-title, .family-popup a')
+    if (!link || !document.getElementById(link.hash.slice(1))) return
+    clearFilters()
+    if (matchMedia('(max-width:760px)').matches) document.querySelector('.roll-index .family-tree').open = false
+  })
   search.value = new URLSearchParams(location.search).get('q') || ''
+  if (document.getElementById(location.hash.slice(1))?.matches('.roll-family')) search.value = ''
   filterGrades()
 }
 
