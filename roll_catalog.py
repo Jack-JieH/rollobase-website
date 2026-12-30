@@ -296,9 +296,8 @@ def publish(dist, origin):
                 html = html.replace('</head>','<script defer src="/buyer.js"></script></head>')
         html = re.sub(r'<details class="category-menu"[^>]*>.*?</details>(?=<div class="sidebar-contact"|</aside>|<div class="shared-tech")',
                       category_menu(lang,paths,page),html, flags=re.S)
-        html = re.sub(r'(<div class="footer-brand"><b>RolloBase</b><p>|<h1 id="company-title">.*?</h1><p>|<section class="brand-banner brand-banner--company[^>]*>.*?</h1><p>).*?</p>',
+        html = re.sub(r'(<div class="footer-brand"><b>RolloBase</b><p>).*?</p>',
                       lambda m: m[1]+t['about']+'</p>', html, flags=re.S)
-        html = re.sub(r'(<section class="company-story"><p>).*?</p>', lambda m:m[1]+t['intro']+'</p>',html,flags=re.S)
         if 'id="inquiry"' in html:
             html = form_controls(html, t)
         if 'id="materials"' in html:

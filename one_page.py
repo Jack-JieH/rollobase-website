@@ -152,15 +152,16 @@ HIGHLIGHTS = json.loads((SOURCE / 'home-highlights.json').read_text(encoding='ut
 
 def home_highlights(lang, counts):
     text = HIGHLIGHTS[lang]
-    photos = (ROLLS_PHOTO[0], 'color-bottles.jpg', COATER_PHOTO[0])
+    photos = (COATER_PHOTO[0], 'color-bottles.jpg', ROLLS_PHOTO[0])
+    counts = (escape(text['years']), *counts)
     numbers = ''.join(
         f'<div><dt>{escape(label)}</dt><dd><span class="rb-hex">'
         f'<img loading="lazy" decoding="async" src="/photos/{photo}" alt=""></span>'
         f'<strong>{number}</strong></dd></div>'
         for label, photo, number in zip(text['stats'], photos, counts, strict=True)
     )
-    urls = (solution_path(lang), CATALOG[lang] + '#product-finder',
-            REQUEST[lang] + '?mode=sample', hub_path(lang) + '#faq')
+    urls = (COMPANY[lang], COMPANY[lang] + '#quality',
+            CATALOG[lang] + '#product-finder', REQUEST[lang] + '?mode=sample')
     links = ''.join(
         f'<a href="{escape(url)}"><h3>{escape(title)} <span aria-hidden="true">→</span></h3>'
         f'<p>{escape(description)}</p></a>'
@@ -178,7 +179,7 @@ def homepage(dist,lang,menu,t,headline,featured,counts):
     company, catalog, hub = COMPANY[lang], CATALOG[lang], hub_path(lang)
     slides = ''
     for i,(photo,target,title,lead) in enumerate([
-        (FACTORY_PHOTO,company,'RolloBase',t['about']),
+        (FACTORY_PHOTO,company,'RolloBase',HIGHLIGHTS[lang]['lead']),
         (ROLLS_PHOTO,catalog,headline,t['intro']),
         (COATER_PHOTO,hub,menu[hub],HEADERS[lang][1]),
     ]):
@@ -191,7 +192,6 @@ def homepage(dist,lang,menu,t,headline,featured,counts):
             catalog_label = escape(menu[catalog])
             if lang == 'zh-Hant':
                 title = headline
-                lead_html = '供應不乾膠母卷、熱敏紙與離型紙。<br>依印刷方式、貼標表面與使用環境選材，索樣試印。'
                 catalog_label = '看產品目錄<span aria-hidden="true">→</span>'
             actions = f'<div class="rb-actions"><a href="{catalog}">{catalog_label}</a>{actions}</div>'
         slides += f'''<div class="rb-slide"{state}><img src="/photos/{name}" width="{w}" height="{h}" alt="" fetchpriority="{priority}">
@@ -213,12 +213,17 @@ def homepage(dist,lang,menu,t,headline,featured,counts):
 
 def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
     rows = [row for group in groups.values() for row in group]
-    counts = len(FAMILIES), len({row['use'] for row in rows}), len(rows)
+    counts = len(FAMILIES), len(rows)
     menus = {}
-    stylesheet = '<link rel="stylesheet" href="/one-page.css?v=multi2">'
+    stylesheet = '<link rel="stylesheet" href="/one-page.css?v=profile1">'
     headlines = json.loads((SOURCE / 'label-selection-copy.json').read_text())
     for lang, route in CATALOG.items():
         t = copy[lang]
+        profile = HIGHLIGHTS[lang]
+        story = '<section class="company-story">' + ''.join(
+            f'<p{attr}>{escape(paragraph)}</p>'
+            for attr, paragraph in zip(('', '', ' id="quality"', ''), profile['story'], strict=True)
+        ) + '</section>'
         template = file_for(dist,route).read_text()
         menus[lang] = menu = navigation(template,lang)
         headline = headlines['es' if lang=='es-419' else lang]['headline']
@@ -232,10 +237,10 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
             html = re.sub(r'<script [^>]*src="/(?:product-finder|label-selection|buyer)\.js[^"]*"></script>', '', html)
             html = news_picker(html, urls, lang)
             html = html.replace('</head>', alternatives(urls,origin) + stylesheet + '</head>')
-            return metadata(html,title+' | RolloBase',t['about'],origin+urls[lang],origin+'/photos/'+image)
+            return metadata(html,title+' | RolloBase',profile['lead'],origin+urls[lang],origin+'/photos/'+image)
         if lang not in HOMES:
-            banner = photo_banner('company',f'<h1>{menu[COMPANY[lang]]}</h1><p>{t["about"]}</p>',FACTORY_PHOTO)
-            main = f'''<main class="rb-home">{banner}<section class="wrap rb-shelf"><p>{t["intro"]}</p>
+            banner = photo_banner('company',f'<h1>{menu[COMPANY[lang]]}</h1><p>{escape(profile["lead"])}</p>',FACTORY_PHOTO)
+            main = f'''<main class="rb-home">{banner}<section class="wrap rb-shelf">{story}
 <div class="rb-heading"><h2>{TEXT[lang][2]}</h2>{link(route,menu[route])}</div>
 <div class="rb-products">{featured}</div></section></main>'''
             file_for(dist,COMPANY[lang]).write_text(make(template,COMPANY,main,menu[COMPANY[lang]],FACTORY_PHOTO[0]))
@@ -245,6 +250,8 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
             # Company pages keep featured materials and the contact block in the main column.
             markup = re.sub(r'<aside class="sidebar">.*?</aside>', '', markup, count=1, flags=re.S)
             markup = markup.replace('class="wrap layout unified-layout"', 'class="wrap company-profile"', 1)
+            markup = re.sub(r'<section class="company-story">.*?</section>', lambda _: story, markup, count=1, flags=re.S)
+            markup = re.sub(r'(</h1><p>).*?</p>', lambda m: m[1] + escape(profile['lead']) + '</p>', markup, count=1, flags=re.S)
             about.write_text(news_picker(markup,COMPANY,lang).replace('</head>',alternatives(COMPANY,origin) + stylesheet + '</head>'))
         home = file_for(dist,HOMES.get(lang,LANDING[lang]))
         entry = home.read_text() if lang in HOMES else template

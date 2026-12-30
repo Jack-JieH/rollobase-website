@@ -1,112 +1,200 @@
 {
   "zh-Hant": {
-    "title": "從標籤用途到母卷規格",
-    "stats": ["材料類別", "標籤用途", "母卷規格"],
+    "lead": "RolloBase 與擁有 30 年製造經驗的工廠合作，供應不乾膠母卷、熱敏紙及離型材料。",
+    "story": [
+      "我們為世界各地的標籤印刷廠、加工廠及材料經銷商供應卷材，從選材、索樣到批量採購，協助客戶確認每一卷材料的規格。",
+      "產品分為紙類標籤、薄膜標籤及印刷與包裝材料三大類，應用涵蓋物流面單、食品包裝、日用品瓶標、零售價籤及工業識別。",
+      "從原料選擇、塗布加工到成品檢驗，我們與合作工廠重視每批材料的品質一致性。選材時，我們會先了解客戶的印刷設備、加工條件與貼標環境，再建議面材、膠種及底紙的搭配，安排樣品試印。",
+      "從第一次打樣到長期供貨，我們會與客戶確認母卷幅寬、卷長、包裝與交期，並依照核准的樣品及規格安排後續訂單。我們致力於提供穩定的品質、具競爭力的價格與可靠的交付服務。"
+    ],
+    "title": "30 年製造經驗，專注每一卷材料",
+    "years": "30 年",
+    "stats": ["合作工廠製造經驗", "核心產品類別", "母卷規格"],
     "links": [
-      ["依用途選材", "是物流面單還是冷藏瓶標？先看標籤貼在哪裡。"],
-      ["比對規格", "按型號查面材、膠種、底紙和母卷幅寬。"],
-      ["索取樣品", "填入現用型號，或告訴我們印刷方式和貼標條件。"],
-      ["上機試印", "用同一台設備試印新舊材料，比對條碼和黏著表現。"]
+      ["製造經驗", "合作工廠累積 30 年卷材製造經驗。"],
+      ["品質管理", "從塗布到成品檢驗，重視每批材料的性能與一致性。"],
+      ["產品供應", "依照印刷與貼標需求，選配面材、膠種及底紙。"],
+      ["國際服務", "協助海外客戶選材、索樣及確認出口採購需求。"]
     ]
   },
   "zh-Hans": {
-    "title": "从标签用途到母卷规格",
-    "stats": ["材料类别", "标签用途", "母卷规格"],
+    "lead": "RolloBase 与拥有 30 年制造经验的工厂合作，供应不干胶母卷、热敏纸及离型材料。",
+    "story": [
+      "我们为世界各地的标签印刷厂、加工厂及材料经销商供应卷材，从选材、索样到批量采购，协助客户确认每一卷材料的规格。",
+      "产品分为纸类标签、薄膜标签及印刷与包装材料三大类，应用涵盖物流面单、食品包装、日用品瓶标、零售价签及工业标识。",
+      "从原材料选择、涂布加工到成品检验，我们与合作工厂重视各批次材料的质量一致性。选材时，我们会先了解客户的印刷设备、加工条件和贴标环境，再建议面材、胶型与底纸的搭配，安排样品试印。",
+      "从第一次打样到长期供货，我们会与客户确认母卷幅宽、卷长、包装与交期，并按照确认的样品及规格安排后续订单。我们致力于提供稳定的质量、有竞争力的价格与可靠的交付服务。"
+    ],
+    "title": "30 年制造经验，专注每一卷材料",
+    "years": "30 年",
+    "stats": ["合作工厂制造经验", "核心产品类别", "母卷规格"],
     "links": [
-      ["按用途选材", "是物流面单还是冷藏瓶标？先看标签贴在哪里。"],
-      ["对比规格", "按型号查看面材、胶型、底纸和母卷幅宽。"],
-      ["申请样品", "填写在用型号，或告诉我们印刷方式和贴标条件。"],
-      ["上机试印", "用同一台设备试印新旧材料，对比条码和粘贴效果。"]
+      ["制造经验", "合作工厂积累了 30 年卷材制造经验。"],
+      ["质量管理", "从涂布到成品检验，重视每批材料的性能与一致性。"],
+      ["产品供应", "根据印刷与贴标需求，选配面材、胶型和底纸。"],
+      ["国际服务", "协助海外客户选材、索样并确认出口采购需求。"]
     ]
   },
   "en": {
-    "title": "Find the right roll for your label",
-    "stats": ["Material categories", "Label applications", "Roll specifications"],
+    "lead": "RolloBase supplies self-adhesive jumbo rolls, thermal paper and release liners. Our manufacturing partner has 30 years of experience.",
+    "story": [
+      "We work with label printers, converters and material distributors worldwide. We help buyers match roll specifications to their equipment, from the first sample through to production orders.",
+      "Our range covers paper labels, film labels and materials for printing and packaging. Customers use them for shipping labels, food packaging, household products, retail price tags and industrial identification.",
+      "We work with our manufacturing partner on batch consistency, from raw material selection and coating to final inspection. We review your press, converting process and application conditions before recommending a facestock, adhesive and liner for a print trial.",
+      "For the first order, we confirm roll width, length, packaging and delivery requirements. We use the agreed specifications for repeat orders so buyers can plan costs and lead times."
+    ],
+    "title": "30 years of manufacturing experience behind every roll",
+    "years": "30 years",
+    "stats": ["Our partner’s experience", "Product families", "Roll specs"],
     "links": [
-      ["Choose by use", "Shipping cartons and chilled bottles need different labels. Start with the surface."],
-      ["Compare grades", "Look up the face stock, adhesive, liner and roll width by grade."],
-      ["Request samples", "Send your current grade or describe how you print and apply the label."],
-      ["Run a print trial", "Test both stocks on the same press. Compare barcode scans and adhesion."]
+      ["Manufacturing experience", "Our partner has been producing roll materials for 30 years."],
+      ["Quality control", "We focus on batch consistency from coating to final inspection."],
+      ["Product range", "Choose facestocks, adhesives and liners for your printing and labelling process."],
+      ["International service", "Get help with material selection, samples and export orders."]
     ]
   },
   "es-419": {
-    "title": "Elige la bobina para tu etiqueta",
-    "stats": ["Categorías de materiales", "Usos de las etiquetas", "Especificaciones de bobinas"],
+    "lead": "RolloBase suministra bobinas madre autoadhesivas, papel térmico y soportes siliconados junto con un fabricante con 30 años de experiencia.",
+    "story": [
+      "Trabajamos con imprentas de etiquetas, convertidores y distribuidores de materiales de distintos países. Les ayudamos a definir las especificaciones de cada bobina desde la primera muestra hasta el pedido de producción.",
+      "Ofrecemos etiquetas de papel, etiquetas de película y materiales de impresión y empaque para envíos, alimentos, productos de limpieza, precios en comercios e identificación industrial.",
+      "Junto con el fabricante cuidamos la uniformidad entre lotes, desde la selección de materias primas y el recubrimiento hasta la inspección final. Revisamos los equipos, el proceso de conversión y las condiciones de aplicación para recomendar un frontal, un adhesivo y un soporte para las pruebas de impresión.",
+      "En el primer pedido confirmamos el ancho y la longitud de las bobinas, el empaque y la entrega. En los pedidos posteriores usamos las especificaciones acordadas para facilitar la planificación de costos y plazos."
+    ],
+    "title": "30 años de experiencia en la fabricación de bobinas",
+    "years": "30 años",
+    "stats": ["Experiencia del fabricante asociado", "Familias de productos", "Especificaciones de bobinas"],
     "links": [
-      ["Elegir por uso", "¿Una caja de envío o una botella fría? Empieza por la superficie."],
-      ["Comparar materiales", "Consulta el frontal, el adhesivo, el soporte y el ancho por código."],
-      ["Pedir muestras", "Indica el código actual o explica cómo imprimes y aplicas la etiqueta."],
-      ["Probar en máquina", "Usa la misma máquina para comparar la lectura de los códigos y la adhesión."]
+      ["Experiencia industrial", "Nuestro socio lleva 30 años fabricando materiales en bobinas."],
+      ["Control de calidad", "Cuidamos la uniformidad entre lotes desde el recubrimiento hasta la inspección final."],
+      ["Gama de productos", "Elige el frontal, el adhesivo y el soporte según el uso de la etiqueta."],
+      ["Servicio internacional", "Te ayudamos a elegir materiales, solicitar muestras y preparar pedidos de exportación."]
     ]
   },
   "pt-PT": {
-    "title": "Escolha a bobina para o seu rótulo",
-    "stats": ["Categorias de materiais", "Aplicações", "Especificações de bobinas"],
+    "lead": "A RolloBase fornece bobines-mãe autoadesivas, papel térmico e suportes siliconizados em parceria com um fabricante com 30 anos de experiência.",
+    "story": [
+      "Apoiamos gráficas de etiquetas, transformadores e distribuidores de materiais de vários países. Ajudamos a definir as especificações de cada bobine, desde a primeira amostra até à encomenda para produção.",
+      "A nossa oferta inclui etiquetas de papel, etiquetas de filme e materiais de impressão e embalagem para logística, produtos alimentares, artigos de limpeza, preços no comércio e identificação industrial.",
+      "Em conjunto com o fabricante, acompanhamos a uniformidade entre lotes, desde a escolha das matérias-primas e o revestimento até à inspeção final. Analisamos o equipamento, a transformação e as condições de aplicação para propor uma combinação de frontal, adesivo e suporte para ensaio.",
+      "Na primeira encomenda confirmamos a largura e o comprimento das bobines, a embalagem e as condições de entrega. Nas encomendas seguintes seguimos as especificações acordadas para facilitar o planeamento de custos e prazos."
+    ],
+    "title": "30 anos de experiência no fabrico de bobines",
+    "years": "30 anos",
+    "stats": ["Experiência do fabricante parceiro", "Famílias de produtos", "Especificações de bobines"],
     "links": [
-      ["Escolher por aplicação", "Caixa de transporte ou garrafa fria? Comece pela superfície a rotular."],
-      ["Comparar materiais", "Consulte o frontal, o adesivo, o suporte e a largura por referência."],
-      ["Pedir amostras", "Indique a referência atual ou descreva a impressão e a aplicação."],
-      ["Ensaiar na máquina", "Na mesma máquina, compare a leitura dos códigos de barras e a aderência."]
+      ["Experiência industrial", "O nosso parceiro fabrica materiais em bobine há 30 anos."],
+      ["Controlo de qualidade", "Acompanhamos a regularidade dos lotes do revestimento à inspeção final."],
+      ["Gama de produtos", "Escolha o frontal, o adesivo e o suporte adequados à aplicação."],
+      ["Serviço internacional", "Apoiamos a seleção de materiais, o envio de amostras e as encomendas de exportação."]
     ]
   },
   "de": {
-    "title": "Die passende Mutterrolle für Ihr Etikett",
-    "stats": ["Materialgruppen", "Anwendungen", "Rollenspezifikationen"],
+    "lead": "RolloBase liefert Haftmaterial auf Jumborollen, Thermopapier und Trennpapiere. Unser Produktionspartner verfügt über 30 Jahre Erfahrung.",
+    "story": [
+      "Wir beliefern Etikettendruckereien, Verarbeiter und Materialhändler weltweit. Vom ersten Muster bis zur Serienbestellung stimmen wir die Rollenvarianten mit Ihnen ab.",
+      "Unser Sortiment umfasst Papieretiketten, Folienetiketten sowie Druck- und Verpackungsmaterialien für Versand, Lebensmittel, Haushaltsprodukte, Preisauszeichnung und industrielle Kennzeichnung.",
+      "Mit unserem Produktionspartner achten wir auf gleichbleibende Eigenschaften von Charge zu Charge, von der Rohstoffauswahl über die Beschichtung bis zur Endkontrolle. Für den Probedruck empfehlen wir Obermaterial, Klebstoff und Träger passend zu Ihrer Druckmaschine, der Weiterverarbeitung und den Einsatzbedingungen.",
+      "Bei der ersten Bestellung klären wir Rollenbreite, Lauflänge, Verpackung und Lieferbedingungen. Für Folgeaufträge greifen wir auf die vereinbarten Spezifikationen zurück. Das erleichtert die Kosten- und Terminplanung."
+    ],
+    "title": "30 Jahre Fertigungserfahrung für jede Rolle",
+    "years": "30 Jahre",
+    "stats": ["Erfahrung des Partners", "Produktgruppen", "Rollenvarianten"],
     "links": [
-      ["Nach Einsatz wählen", "Versandkarton oder gekühlte Flasche? Entscheidend ist die Oberfläche."],
-      ["Sorten vergleichen", "Über den Produktcode finden Sie Obermaterial, Klebstoff, Träger und Breite."],
-      ["Muster anfordern", "Nennen Sie die bisherige Sorte oder beschreiben Sie Druck und Etikettierung."],
-      ["Drucktest planen", "Testen Sie beide Sorten auf derselben Maschine. Prüfen Sie Barcode und Haftung."]
+      ["Fertigungserfahrung", "Unser Partner produziert seit 30 Jahren Rollenmaterial."],
+      ["Qualitätskontrolle", "Von der Beschichtung bis zur Endkontrolle achten wir auf einheitliche Chargen."],
+      ["Sortiment", "Wählen Sie Obermaterial, Klebstoff und Träger für Ihre Anwendung."],
+      ["Internationaler Service", "Wir unterstützen Sie bei Materialauswahl, Bemusterung und Exportaufträgen."]
     ]
   },
   "it": {
-    "title": "Scegli la bobina per la tua etichetta",
-    "stats": ["Categorie di materiali", "Applicazioni", "Specifiche delle bobine"],
+    "lead": "RolloBase fornisce bobine madri autoadesive, carta termica e supporti siliconati in collaborazione con un produttore con 30 anni di esperienza.",
+    "story": [
+      "Affianchiamo stampatori di etichette, trasformatori e distributori di materiali in diversi paesi. Definiamo insieme le specifiche delle bobine, dal primo campione agli ordini per la produzione.",
+      "La gamma comprende etichette in carta, etichette in film e materiali per stampa e imballaggio. Le applicazioni includono spedizioni, confezioni alimentari, prodotti per la casa, cartellini dei prezzi e identificazione industriale.",
+      "Con il nostro partner curiamo la costanza tra i lotti, dalla scelta delle materie prime alla spalmatura e al controllo finale. Valutiamo le macchine da stampa, la trasformazione e le condizioni di applicazione per consigliare frontale, adesivo e supporto da provare in macchina.",
+      "Per il primo ordine confermiamo larghezza e lunghezza delle bobine, imballaggio e consegna. Per i riordini utilizziamo le specifiche concordate, così da facilitare la pianificazione dei costi e dei tempi."
+    ],
+    "title": "30 anni di esperienza nella produzione di bobine",
+    "years": "30 anni",
+    "stats": ["Esperienza del partner produttivo", "Famiglie di prodotti", "Specifiche delle bobine"],
     "links": [
-      ["Scegli per uso", "Cartone da spedizione o bottiglia fredda? Parti dalla superficie."],
-      ["Confronta i materiali", "Cerca per codice il frontale, l’adesivo, il supporto e la larghezza."],
-      ["Richiedi campioni", "Indica il codice attuale o descrivi come stampi e applichi l’etichetta."],
-      ["Prova di stampa", "Sulla stessa macchina confronta la lettura dei codici a barre e l’adesione."]
+      ["Esperienza produttiva", "Il nostro partner produce materiali in bobina da 30 anni."],
+      ["Controllo qualità", "Seguiamo la costanza tra i lotti dalla spalmatura al controllo finale."],
+      ["Gamma di prodotti", "Scegli frontale, adesivo e supporto in base alla stampa e all’applicazione."],
+      ["Servizio internazionale", "Ti assistiamo nella scelta dei materiali, nella campionatura e negli ordini per l’esportazione."]
     ]
   },
   "ru": {
-    "title": "Как подобрать материал для этикетки",
-    "stats": ["Группы материалов", "Варианты применения", "Спецификации рулонов"],
+    "lead": "RolloBase поставляет самоклеящиеся материалы в джамбо-рулонах, термобумагу и силиконизированные подложки. У нашего партнёра 30 лет опыта в производстве.",
+    "story": [
+      "Мы работаем с типографиями, переработчиками и дистрибьюторами материалов для этикеток по всему миру. Помогаем согласовать параметры рулонов от первой пробы до серийного заказа.",
+      "В ассортимент входят бумажные и плёночные этикетки, а также материалы для печати и упаковки. Их используют для маркировки грузов, упаковки продуктов питания и бытовой химии, изготовления ценников и промышленной маркировки.",
+      "Вместе с производителем мы следим за стабильностью свойств от партии к партии, от выбора сырья и нанесения покрытия до итоговой проверки. Учитываем оборудование, способ переработки и условия нанесения этикеток, чтобы подобрать лицевой материал, клей и подложку для пробной печати.",
+      "При первом заказе согласуем ширину рулона, длину намотки, упаковку и условия доставки. При повторных заказах опираемся на согласованные параметры, чтобы покупателям было проще планировать расходы и сроки."
+    ],
+    "title": "30 лет опыта в производстве рулонных материалов",
+    "years": "30 лет",
+    "stats": ["Опыт нашего производителя", "Группы продукции", "Спецификации рулонов"],
     "links": [
-      ["Выбор по применению", "Коробка или охлаждённая бутылка? Начните с поверхности."],
-      ["Сравнение марок", "По коду узнайте тип лицевого материала, клея и подложки, а также ширину."],
-      ["Запрос образцов", "Укажите текущую марку или опишите способ печати и нанесения этикетки."],
-      ["Пробная печать", "На одной машине сравните оба материала. Проверьте штрихкод и адгезию."]
+      ["Опыт производства", "Наш партнёр выпускает рулонные материалы уже 30 лет."],
+      ["Контроль качества", "Следим за стабильностью партий от нанесения покрытия до итоговой проверки."],
+      ["Ассортимент", "Подберите лицевой материал, клей и подложку для вашей задачи."],
+      ["Международные поставки", "Поможем выбрать материал, запросить образцы и оформить экспортный заказ."]
     ]
   },
   "ja": {
-    "title": "ラベルの用途に合う原反を探す",
-    "stats": ["材料の種類", "ラベルの用途", "原反の仕様"],
+    "lead": "RolloBase は製造経験 30 年の提携工場と協力し、粘着原反、感熱紙、剥離材を供給しています。",
+    "story": [
+      "世界各地のラベル印刷会社、加工会社、材料販売会社に向けて、サンプルの選定から量産用の発注まで、原反の仕様確認をお手伝いします。",
+      "取扱製品は紙ラベル、フィルムラベル、印刷・包装資材の 3 分野です。配送伝票、食品包装、日用品のボトルラベル、小売店の値札、工業製品の識別表示などに使用されています。",
+      "原材料の選定から塗工、出荷前の検査まで、提携工場とともにロット間の品質の安定に取り組んでいます。印刷機や加工条件、貼付環境を伺い、試し刷りに適した表面基材、粘着剤、剥離紙の組み合わせをご提案します。",
+      "初回のご注文時に原反幅、巻長、梱包、納品条件を確認します。再注文時には合意した仕様をもとに手配し、コストや納期の見通しを立てやすくします。"
+    ],
+    "title": "一巻ごとに生きる、提携工場の 30 年の製造経験",
+    "years": "30 年",
+    "stats": ["提携工場の製造経験", "製品分野", "原反の仕様"],
     "links": [
-      ["用途から選ぶ", "配送箱や冷蔵ボトルなど、ラベルを貼る面から選びます。"],
-      ["仕様を比較する", "品番から表面基材、粘着剤、剥離紙、原反幅を確認できます。"],
-      ["サンプルを依頼する", "現在の品番、または印刷方法と貼付条件をお知らせください。"],
-      ["実機で試す", "同じ印刷機で新旧の材料を印刷し、バーコードの読み取りと粘着性を比べます。"]
+      ["製造経験", "提携工場は 30 年にわたり原反を製造しています。"],
+      ["品質管理", "塗工から最終検査まで、ロット間の品質の安定を重視しています。"],
+      ["取扱製品", "印刷方法や用途に合わせて表面基材、粘着剤、剥離紙を選べます。"],
+      ["海外取引", "材料選び、サンプルの手配、輸出条件の確認をお手伝いします。"]
     ]
   },
   "ko": {
-    "title": "라벨 용도에 맞는 원단 찾기",
-    "stats": ["소재 분류", "라벨 용도", "원단 규격"],
+    "lead": "RolloBase는 30년의 제조 경험을 갖춘 협력 공장과 함께 점착 원단 점보롤, 감열지 및 이형 소재를 공급합니다.",
+    "story": [
+      "전 세계 라벨 인쇄사, 가공업체 및 소재 유통업체를 대상으로 첫 샘플 선정부터 양산 발주까지 롤 규격을 확인하고 원단을 공급합니다.",
+      "제품은 종이 라벨, 필름 라벨, 인쇄 및 포장재의 세 가지로 나뉩니다. 배송 송장, 식품 포장, 생활용품 용기 라벨, 소매 가격표, 산업용 식별 라벨 등에 쓰입니다.",
+      "원재료 선정부터 코팅, 완제품 검사까지 협력 공장과 함께 생산 로트 간 품질 편차를 줄이는 데 힘씁니다. 인쇄 장비, 가공 조건과 라벨 부착 환경을 검토한 후 시험 인쇄에 적합한 표면지, 점착제, 이형지 조합을 제안합니다.",
+      "첫 주문 시 롤 폭과 길이, 포장 및 납품 조건을 확인합니다. 재주문 시에는 합의된 규격에 따라 공급하여 고객이 비용과 납기를 계획할 수 있도록 돕습니다."
+    ],
+    "title": "롤 하나하나에 담긴 협력 공장의 30년 제조 경험",
+    "years": "30년",
+    "stats": ["협력 공장의 제조 경험", "제품군", "점보롤 규격"],
     "links": [
-      ["용도별 선택", "배송 상자와 냉장 병은 표면이 다릅니다. 라벨을 붙일 곳부터 확인하세요."],
-      ["규격 비교", "품번으로 표면지, 점착제, 이형지와 원단 폭을 확인하세요."],
-      ["샘플 요청", "사용 중인 품번이나 인쇄 방식과 부착 조건을 알려 주세요."],
-      ["시험 인쇄", "같은 장비에서 기존 원단과 새 원단의 바코드 인식률과 점착력을 비교하세요."]
+      ["제조 경험", "협력 공장은 30년 동안 롤 원단을 생산해 왔습니다."],
+      ["품질 관리", "코팅부터 최종 검사까지 로트별 품질의 일관성을 중시합니다."],
+      ["제품 공급", "인쇄 및 부착 조건에 맞는 표면지, 점착제와 이형지를 선택하세요."],
+      ["해외 고객 지원", "소재 선정, 샘플 신청과 수출 주문을 지원합니다."]
     ]
   },
   "ur-PK": {
-    "title": "اپنے لیبل کے لیے مناسب رول منتخب کریں",
-    "stats": ["مواد کی اقسام", "لیبل کے استعمال", "رول کی تفصیلات"],
+    "lead": "رولو بیس خود چپکنے والے جمبو رول، تھرمل کاغذ اور ریلیز لائنر فراہم کرتا ہے۔ ہمارے شراکت دار کارخانے کو پیداوار کا 30 سال کا تجربہ ہے۔",
+    "story": [
+      "ہم دنیا بھر میں لیبل پرنٹ کرنے والوں، رول کی پروسیسنگ کرنے والوں اور مواد کے تقسیم کاروں کو سامان فراہم کرتے ہیں۔ پہلے نمونے سے لے کر بڑے آرڈر تک ہم رول کی تفصیلات طے کرنے میں مدد کرتے ہیں۔",
+      "ہماری تین بنیادی اقسام کاغذی لیبل، فلمی لیبل اور پرنٹنگ و پیکیجنگ کا سامان ہیں۔ ان کا استعمال ترسیلی لیبل، کھانے کی پیکنگ، گھریلو مصنوعات کی بوتلوں، قیمت کے ٹیگ اور صنعتی شناخت کے لیے ہوتا ہے۔",
+      "خام مال کے انتخاب اور کوٹنگ سے لے کر تیار مال کی جانچ تک ہم اپنے شراکت دار کارخانے کے ساتھ ہر کھیپ میں یکساں معیار پر توجہ دیتے ہیں۔ مشین، پروسیسنگ اور لیبل لگانے کے حالات دیکھ کر ہم آزمائشی پرنٹنگ کے لیے سطحی مواد، گوند اور لائنر تجویز کرتے ہیں۔",
+      "پہلے آرڈر پر رول کی چوڑائی، لمبائی، پیکنگ اور ترسیل کی ضروریات طے کرتے ہیں۔ اگلے آرڈروں میں انہی تفصیلات کے مطابق سامان فراہم کرتے ہیں تاکہ لاگت اور ترسیل کی منصوبہ بندی آسان ہو۔"
+    ],
+    "title": "ہر رول کے پیچھے پیداوار کا 30 سال کا تجربہ",
+    "years": "30 سال",
+    "stats": ["شراکت دار کارخانے کا تجربہ", "مصنوعات کی اقسام", "جمبو رول کی تفصیلات"],
     "links": [
-      ["استعمال کے لحاظ سے انتخاب", "پارسل کا ڈبہ ہو یا ٹھنڈی بوتل، پہلے اس سطح کو دیکھیں جس پر لیبل لگے گا۔"],
-      ["اقسام کا موازنہ", "کوڈ سے اوپری تہہ، گوند، لائنر اور رول کی چوڑائی دیکھیں۔"],
-      ["نمونہ منگوائیں", "موجودہ کوڈ یا پرنٹنگ اور لیبل لگانے کا طریقہ بتائیں۔"],
-      ["آزمائشی پرنٹنگ", "ایک ہی مشین پر دونوں مواد آزمائیں۔ بارکوڈ کی پڑھائی اور چپکاؤ کا موازنہ کریں۔"]
+      ["پیداواری تجربہ", "ہمارا شراکت دار کارخانہ 30 سال سے رول تیار کر رہا ہے۔"],
+      ["معیار کی جانچ", "کوٹنگ سے حتمی جانچ تک ہر کھیپ میں یکساں معیار پر توجہ دیتے ہیں۔"],
+      ["مصنوعات کی فراہمی", "پرنٹنگ اور استعمال کے مطابق سطحی مواد، گوند اور لائنر منتخب کریں۔"],
+      ["بین الاقوامی خدمات", "مواد کے انتخاب، نمونوں اور برآمدی آرڈروں میں مدد حاصل کریں۔"]
     ]
   }
 }
