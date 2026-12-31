@@ -220,7 +220,8 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
     for lang, route in CATALOG.items():
         t = copy[lang]
         profile = HIGHLIGHTS[lang]
-        story = '<section class="company-story">' + ''.join(
+        story_title = profile.get('story_title', profile['title'])
+        story = f'<section class="company-story"><h2>{escape(story_title)}</h2>' + ''.join(
             f'<p{attr}>{escape(paragraph)}</p>'
             for attr, paragraph in zip(('', '', ' id="quality"', ''), profile['story'], strict=True)
         ) + '</section>'
@@ -237,9 +238,10 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
             html = re.sub(r'<script [^>]*src="/(?:product-finder|label-selection|buyer)\.js[^"]*"></script>', '', html)
             html = news_picker(html, urls, lang)
             html = html.replace('</head>', alternatives(urls,origin) + stylesheet + '</head>')
-            return metadata(html,title+' | RolloBase',profile['lead'],origin+urls[lang],origin+'/photos/'+image)
+            description = profile['story'][0] if urls == COMPANY else profile['lead']
+            return metadata(html,title+' | RolloBase',description,origin+urls[lang],origin+'/photos/'+image)
         if lang not in HOMES:
-            banner = photo_banner('company',f'<h1>{menu[COMPANY[lang]]}</h1><p>{escape(profile["lead"])}</p>',FACTORY_PHOTO)
+            banner = photo_banner('company',f'<h1>{menu[COMPANY[lang]]}</h1>',FACTORY_PHOTO)
             main = f'''<main class="rb-home">{banner}<section class="wrap rb-shelf">{story}
 <div class="rb-heading"><h2>{TEXT[lang][2]}</h2>{link(route,menu[route])}</div>
 <div class="rb-products">{featured}</div></section></main>'''
@@ -251,7 +253,10 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
             markup = re.sub(r'<aside class="sidebar">.*?</aside>', '', markup, count=1, flags=re.S)
             markup = markup.replace('class="wrap layout unified-layout"', 'class="wrap company-profile"', 1)
             markup = re.sub(r'<section class="company-story">.*?</section>', lambda _: story, markup, count=1, flags=re.S)
-            markup = re.sub(r'(</h1><p>).*?</p>', lambda m: m[1] + escape(profile['lead']) + '</p>', markup, count=1, flags=re.S)
+            markup = re.sub(r'</h1><p>.*?</p>', '</h1>', markup, count=1, flags=re.S)
+            title = re.search(r'<h1>(.*?)</h1>', markup)[1]
+            markup = metadata(markup, title+' | RolloBase', profile['story'][0],
+                              origin+COMPANY[lang], origin+'/photos/'+FACTORY_PHOTO[0])
             about.write_text(news_picker(markup,COMPANY,lang).replace('</head>',alternatives(COMPANY,origin) + stylesheet + '</head>'))
         home = file_for(dist,HOMES.get(lang,LANDING[lang]))
         entry = home.read_text() if lang in HOMES else template
