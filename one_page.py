@@ -148,12 +148,13 @@ def news_items(dist, lang):
 
 
 HIGHLIGHTS = json.loads((SOURCE / 'home-highlights.json').read_text(encoding='utf-8'))
+ODM_CUSTOMERS = '200+'
 
 
-def home_highlights(lang, counts):
+def home_highlights(lang, spec_count):
     text = HIGHLIGHTS[lang]
     photos = (COATER_PHOTO[0], 'color-bottles.jpg', ROLLS_PHOTO[0])
-    counts = (escape(text['years']), *counts)
+    counts = (escape(text['years']), f'<bdi dir="ltr">{ODM_CUSTOMERS}</bdi>', spec_count)
     numbers = ''.join(
         f'<div><dt>{escape(label)}</dt><dd><span class="rb-hex">'
         f'<img loading="lazy" decoding="async" src="/photos/{photo}" alt=""></span>'
@@ -174,7 +175,7 @@ def home_highlights(lang, counts):
 </section>'''
 
 
-def homepage(dist,lang,menu,t,headline,featured,counts):
+def homepage(dist,lang,menu,t,headline,featured,spec_count):
     home, news, popular, prev, nxt, pause, play = TEXT[lang]
     company, catalog, hub = COMPANY[lang], CATALOG[lang], hub_path(lang)
     slides = ''
@@ -207,13 +208,12 @@ def homepage(dist,lang,menu,t,headline,featured,counts):
 <span dir="ltr">01 / 03</span><button type="button" aria-label="{nxt}">→</button>
 <button type="button" aria-label="{pause}" data-play="{play}" data-pause="{pause}">Ⅱ</button></div></section>
 {shelf(popular,catalog,featured,'products')}
-{home_highlights(lang, counts)}
+{home_highlights(lang, spec_count)}
 {shelf(news, hub, news_items(dist,lang),'news')}</main>'''
 
 
 def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
-    rows = [row for group in groups.values() for row in group]
-    counts = len(FAMILIES), len(rows)
+    spec_count = sum(len(group) for group in groups.values())
     menus = {}
     stylesheet = '<link rel="stylesheet" href="/one-page.css?v=profile1">'
     headlines = json.loads((SOURCE / 'label-selection-copy.json').read_text())
@@ -260,7 +260,7 @@ def build_landings(dist,origin,paths,copy,metadata,photo,overview,groups):
             about.write_text(news_picker(markup,COMPANY,lang).replace('</head>',alternatives(COMPANY,origin) + stylesheet + '</head>'))
         home = file_for(dist,HOMES.get(lang,LANDING[lang]))
         entry = home.read_text() if lang in HOMES else template
-        main = homepage(dist,lang,menu,t,headline,featured,counts)
+        main = homepage(dist,lang,menu,t,headline,featured,spec_count)
         html = make(entry, LANDING, main, headline, FACTORY_PHOTO[0])
         # The template already links to the localized image licenses.
         home.write_text(html)
